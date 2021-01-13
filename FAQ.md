@@ -1,6 +1,6 @@
-Q: After git clone nothing works if I start emba?
+Q: After downloading emba nothing works if I try to start it?
 
-A: Run the installer (sudo ./installer.sh)
+A: First, run the installer (sudo ./installer.sh)
 
 ***
 
