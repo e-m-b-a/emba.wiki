@@ -19,6 +19,11 @@ With the version detection strings from _config/bin_version_strings.cfg_ it is p
 
 **Typical problems:**
 * **Versions are not identified:** Check the version configuration file and include the needed version identifier.
+* **Host reboots during emulation:** Check the log file _s115_usermode_emulator.txt_ for last emulated process. 
+
+`[*] Initial strace run on command XYZ for identifying missing areas`
+
+If the last line is something like the shown, probably this binary reboots or crashes your host. Include this binary in the blacklist (_config/emulation_blacklist.cfg_)
 * **A wrong emulation root directory is identified:**
 On every emulation process the identified root directory is shown with the following output:
 
