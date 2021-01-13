@@ -1,6 +1,6 @@
 # Overview of some emba features:
 
-### static version detection
+### Static version detection
 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_static_version_detection.png)
 
