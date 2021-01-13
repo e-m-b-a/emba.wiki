@@ -19,6 +19,8 @@
 
 ### Idenification of the kernel version and possible exploits
 
+![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba-kernel_check.png)
+
 ### Version detection of binaries with emulation
 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_emulator-results.png)
