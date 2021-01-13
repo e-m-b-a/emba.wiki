@@ -17,9 +17,11 @@ A: We only test emba on Kali Linux. We have heard rumors that emba runs quite go
 ***
 
 Q: Is there a timeline for the first stable release?
+
 A: Nope
 
 ***
 
 Q: I found a bug in emba. How can I report it?
+
 A: Great. Fix it yourself or open an Issue [here](https://github.com/e-m-b-a/emba/issues)
