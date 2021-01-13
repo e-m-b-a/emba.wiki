@@ -40,6 +40,12 @@ A: As the version identifier strings are all different we have to parse it. Go t
 
 ***
 
+Q: Your code is ugly!
+
+A: It works on my machine!
+
+***
+
 Q: I found a bug in emba. How can I report it?
 
 A: Great. Fix it yourself or open an Issue [here](https://github.com/e-m-b-a/emba/issues)
