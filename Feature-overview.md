@@ -2,6 +2,8 @@
 
 ### static version detection
 
+![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_static_version_detection.png)
+
 ### Firmware extraction via binwalk
 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_binwalker.png)
