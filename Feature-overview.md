@@ -31,6 +31,8 @@
 
 ### Exploit detection
 
+![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_cve_exploits.png)
+
 ### Reporter
 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_reporter.png)
