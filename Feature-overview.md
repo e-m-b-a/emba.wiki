@@ -29,3 +29,4 @@
 
 ### Reporter
 
+![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_reporter.png)
