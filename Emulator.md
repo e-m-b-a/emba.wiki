@@ -1,4 +1,4 @@
-**Warning:** Currently this is an experimental module and you need to activate it manually with the “-E” switch.
+**Warning:** Currently this is an experimental module and you need to activate it manually with the _-E_ switch.
 
 **Warning:** Emba needs root privileges for running in emulation mode.
 
