@@ -1,26 +1,31 @@
-Overview of some emba features:
+# Overview of some emba features:
 
-static version detection
+### static version detection
 
-Firmware extraction via binwalk
+### Firmware extraction via binwalk
 
-Analysis of shellscripts via shellcheck
+![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_binwalker.png)
+
+### Analysis of shellscripts via shellcheck
 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_04.png)
 
-Idenfication of potential weak binary functions
+### Idenfication of potential weak binary functions
 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_03.png)
+![](https://github.com/e-m-b-a/emba/blob/master/documentation/top10-strcpy.png)
 
-Idenification of the kernel version and possible exploits
+### Idenification of the kernel version and possible exploits
 
-Version detection of binaries with emulation
+### Version detection of binaries with emulation
 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_emulator-results.png)
 
-CVE detection
+### CVE detection
 
-Exploit detection
+![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_detected_CVEs.png)
 
-Reporter
+### Exploit detection
+
+### Reporter
 
