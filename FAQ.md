@@ -22,6 +22,12 @@ A: Nope
 
 ***
 
+Q: O my god, you are using bash. What the hell have you done?
+
+A: Yes.
+
+***
+
 Q: I found a bug in emba. How can I report it?
 
 A: Great. Fix it yourself or open an Issue [here](https://github.com/e-m-b-a/emba/issues)
