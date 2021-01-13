@@ -28,6 +28,18 @@ A: Yes.
 
 ***
 
+Q: Emba does not detect a lot versions, CVEs and exploits. What can I do?
+
+A: You can include missing version identifiers in the config (config/bin_version_strings.cfg)
+
+***
+
+Q: Ok, I have included some new versions in the config and now what?
+
+A: As the version identifier strings are all different we have to parse it. Go to the modules directory and check the current parsing in the module _F19_cve_aggregator.sh_. If you are running into issues open an Issue [here](https://github.com/e-m-b-a/emba/issues)
+
+***
+
 Q: I found a bug in emba. How can I report it?
 
 A: Great. Fix it yourself or open an Issue [here](https://github.com/e-m-b-a/emba/issues)
