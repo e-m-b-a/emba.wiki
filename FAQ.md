@@ -1,4 +1,4 @@
-Q: After downloading emba nothing works if I try to start it?
+Q: After downloading emba nothing works if I try to start it.
 
 A: First, run the installer (sudo ./installer.sh)
 
