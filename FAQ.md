@@ -1,5 +1,3 @@
-# FAQ
-
 Q: After git clone nothing works if I start emba?
 
 A: Run the installer (sudo ./installer.sh)
