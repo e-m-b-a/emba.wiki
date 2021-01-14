@@ -13,7 +13,7 @@ With the version detection strings from _config/bin_version_strings.cfg_ it is p
 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_emulator-results.png)
  
-**Hint:** If there are some version identification strings missing, it is quite easy to include them into the “bin_version_strings.cfg” configuration file. The next time you run emba they will get identified correctly. Do not forget to make a pull request with the new version identifier.
+**Hint:** If there are some version identification strings missing, it is quite easy to include them into the “bin_version_strings.cfg” configuration file. The next time you run emba they will get identified correctly. _Do not forget to make a pull request with the new version identifier._
 
 **Installation:** For using the emulation module the installer of emba should be run.
 
