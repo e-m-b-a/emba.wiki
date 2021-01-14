@@ -26,7 +26,7 @@ The installation is quite straight:
 
 `cd external/cve-search`
 
-`pip3 install -r requirements.txt`
+`sudo pip3 install -r requirements.txt` - you have to use `sudo` here, otherwise cve-search won't find the modules if emba is executed with root privileges.
 
 `xargs sudo apt-get install -y < requirements.system`
 
