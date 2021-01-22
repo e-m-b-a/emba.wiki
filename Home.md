@@ -1,6 +1,6 @@
 Welcome to the emba wiki!
 
-Check the current documentaion:
+Check the current documentation:
 * [Feature overview](https://github.com/e-m-b-a/emba/wiki/Feature-overview)
 * [Dependencies](https://github.com/e-m-b-a/emba/wiki/Dependencies)
 * [Structure of the emba directory](https://github.com/e-m-b-a/emba/wiki/Structure-of-the-emba-directory)
