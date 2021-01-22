@@ -6,4 +6,5 @@ Check the current documentaion:
 * [Docker](https://github.com/e-m-b-a/emba/wiki/Docker-Container)
 * [Emulator](https://github.com/e-m-b-a/emba/wiki/Emulator)
 * [Aggregator](https://github.com/e-m-b-a/emba/wiki/Aggregator)
+* [Write modules}(https://github.com/e-m-b-a/emba/wiki/How-to-write-own-modules)
 * [FAQ](https://github.com/e-m-b-a/emba/wiki/FAQ)
