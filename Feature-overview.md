@@ -12,8 +12,7 @@ Analyze firmware with [binwalk](https://github.com/ReFirmLabs/binwalk) check ent
 If no Linux filesystem is found in the binary, it will check for other operating systems like `VxWorks` or `FreeRTOS`.
 
 - P09 Binary firmware versions detection   
-Iterate through a static list with version details layout (e.g. busybox:binary:"BusyBox\ v[0-9]\.[0-9][0-9]\.[0-9]\ .*\ multi-call\ binary"
-) of many binaries and checks, if these fit on a binary in the firmware.
+Iterate through a static list with version details layout (e.g. `busybox:binary:"BusyBox\ v[0-9]\.[0-9][0-9]\.[0-9]\ .*\ multi-call\ binary"`) of many binaries and checks, if these fit on a binary in the firmware.
 
 #### Standard modules: These are the core modules of emba. Here are all possible checks for possible vulnerabilities.    
 
