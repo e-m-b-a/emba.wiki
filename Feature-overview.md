@@ -1,5 +1,3 @@
-# Feature overview
-
 It's quite difficult to summarize all features of emba, because there are to many of them. Therefore, all modules (which are the core of emba) will be listed in the right order of execution and briefly described. 
 
 #### Pre-modules: These will be loaded and called before everything else, but only if the provided firmware is a binary. Their primary task is to extract firmware out of binaries and search for information like version numbers in the executables of the firmware. If the firmware is already extracted, emba will skip these modules.   
