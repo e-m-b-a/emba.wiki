@@ -7,20 +7,18 @@ The aggregator is part of the finishing modules within emba. After the firmware 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_reporter.png)
 
 ## Installation:
-To get all of this up and running some requirements are needed. First, run the installer. It will setup the basic environment:
+
+To get all of this up and running some requirements are needed. First, run the installer script. It will setup the basic environment:
 
 `sudo apt-get install bc`
-
 `sudo pip3 install cve-searchsploit`
-
-`copy repository of https://github.com/cve-search/cve-search into external directory.`
+`git clone https://github.com/cve-search/cve-search.git`
 
 If everything works fine, you should be able to use cve_searchsploit as root:
 
 `sudo cve_searchsploit CVE-2014-1912`
 
-The next step is cve-search: To get cve-search up and running you have to fulfill some [dependencies](https://cve-search.github.io/cve-search/getting_started/installation.html#dependencies):
-
+The next step is cve-search: To get cve-search up and running you have to fulfill some [dependencies](https://cve-search.github.io/cve-search/getting_started/installation.html#dependencies). 
 
 The installation is quite straight:
 
@@ -30,6 +28,9 @@ The installation is quite straight:
 
 `xargs sudo apt-get install -y < requirements.system`
 
+----
+#### HERE STARTS THE MANUAL POPULATION PROCESS:
+     
 ### Install MongoDB:
 
 `wget -qO - https://www.mongodb.org/static/pgp/server-4.4.asc | sudo apt-key add -`
@@ -44,21 +45,21 @@ The installation is quite straight:
 
 `sudo systemctl start mongod`
 
-`# Verify status of mongodb`
+Verify status of mongodb:
 
 `sudo systemctl status mongod`
 
-`# if all is ok, enable mongodb to start on system startup`
+If everything is ok, enable the mongodb service to start on system boot
 
 `sudo systemctl enable mongod`
 
 And finally, you need to [populate the CVE database](https://cve-search.github.io/cve-search/database/database.html#pop-db ):
 
-`./sbin/db_mgmt_cpe_dictionary.py -p`
+`sudo ./sbin/db_mgmt_cpe_dictionary.py -p`
 
-`./sbin/db_mgmt_json.py -p`
+`sudo ./sbin/db_mgmt_json.py -p`
 
-`./sbin/db_updater.py -c # This will take >45minutes on a decent machine, please be patient`
+`sudo ./sbin/db_updater.py -c` --> This will take >45minutes on a decent machine, please be patient
 
 **Now it should be possible to use cve-search:**
 
