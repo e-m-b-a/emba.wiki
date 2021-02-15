@@ -1,4 +1,4 @@
-It's quite difficult to summarize all features of emba, because there are too many of them. Therefore, all modules (which are the core of emba) will be listed in the right order of execution and briefly described. 
+It's quite difficult to summarize all features of emba, because there are too many of them. Therefore, all modules (which are the core of emba) will be listed in the right order of execution and briefly described. All external tools that emba uses are linked to their source.
 
 #### Pre-modules: These will be loaded and called before everything else, but only if the provided firmware is a file (if it is a directory emba assumes the firmware is already extracted and starts with the core modules, which are listed down below). Their primary task is to extract firmware out of files/archives and search for information like version numbers in the executables of the firmware. If the firmware is already extracted, emba will skip these modules.   
 
@@ -6,7 +6,7 @@ It's quite difficult to summarize all features of emba, because there are too ma
 Give some very basic information about the provided firmware binary.
 
 - P05 Binary firmware extractor   
-Analyze firmware with [binwalk](https://github.com/ReFirmLabs/binwalk) check entropy and extract firmware in the log directory.
+Analyze firmware with [binwalk](https://github.com/ReFirmLabs/binwalk), check entropy and extract firmware in the log directory.
 
 - P07 Binary firmware basic analyzer   
 It tries to identify the operating system. Currently it tries to identify VxWorks, eCos, Adonis, Siprotec, and Linux. If no Linux operating system is found it also tries to identify the target architecture (currently with binwalk only).
