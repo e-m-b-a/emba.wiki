@@ -14,7 +14,7 @@ It tries to identify the operating system. Currently it tries to identify VxWork
 - P09 Binary firmware versions detection   
 Iterate through a static list with version details layout (e.g. `busybox:binary:"BusyBox\ v[0-9]\.[0-9][0-9]\.[0-9]\ .*\ multi-call\ binary"`) of all files and checks, if these fit on a binary in the firmware.
 
-#### Standard modules: These are the core modules of emba. Here are all possible checks for possible vulnerabilities. These modules are currently optimized for Linux systems.    
+#### Core modules: These are the core modules of emba. Here are all possible checks for possible vulnerabilities. These modules are currently optimized for Linux systems.    
 
 - S05 Firmware and testing details   
 Count number of files and executables in firmware and print firmware tree in the log files.
