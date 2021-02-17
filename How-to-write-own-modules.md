@@ -1,3 +1,0 @@
-[Look here](/e-m-b-a/emba/blob/master/modules/template_module.sh) - read this file, copy and modify it. Add your _main_ function, where `module_log_init` 
-and `module_title` are been called to the [_emba_](/e-m-b-a/emba/blob/master/emba.sh) script. That's it. Or if you only want to run a single command:
-Add your command to [_user\_check_](/e-m-b-a/emba/blob/master/modules/user_check.sh) and uncomment `user_check` in the [_emba_](/e-m-b-a/emba/blob/master/emba/emba.sh) script.
