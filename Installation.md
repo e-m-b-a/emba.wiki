@@ -37,25 +37,25 @@ This process is currently still manual, the necessary steps are described below:
 *emba* uses numerous external tools, which are installed with the install script. The applications that the installer needs to compile or parse and install are not listed here.
 
 - bc
-- binwalk
-- checksec
+- [binwalk](https://github.com/ReFirmLabs/binwalk)
+- [checksec](https://github.com/slimm609/checksec.sh)
 - CVE and CVSS databases
   - [cve.mitre.org database](https://cve.mitre.org)
   - [nvd.nist.gov databases](https://nvd.nist.gov)
-- cve-search
-- cve-searchsploit
-- cwe-checker
+- [cve-search](https://github.com/cve-search/cve-search)
+- [cve-searchsploit](https://github.com/andreafioraldi/cve_searchsploit)
+- [cwe-checker](https://github.com/fkie-cad/cwe_checker)
 - docker-compose
 - docker.io
 - fdtdump (device-tree-compiler)
-- linux-exploit-suggester
+- [linux-exploit-suggester](https://github.com/mzet-/linux-exploit-suggester)
 - objdump
-- pylint
+- [pylint](https://github.com/PyCQA/pylint)
 - qemu-user-static
-- shellcheck
+- [shellcheck](https://github.com/koalaman/shellcheck)
 - tree
 - unzip
-- yara
+- [yara](https://github.com/virustotal/yara)
 - yara rules:
   - [ahhh/YARA/crypto_signatures.yar](https://raw.githubusercontent.com/ahhh/YARA/master/crypto_signatures.yar)
   - [DiabloHorn/yara4pentesters/juicy_files.txt](https://raw.githubusercontent.com/DiabloHorn/yara4pentesters/master/juicy_files.txt)
@@ -63,7 +63,7 @@ This process is currently still manual, the necessary steps are described below:
   - [Yara-Rules/rules/packer_compiler_signatures.yar](https://raw.githubusercontent.com/Yara-Rules/rules/master/packers/packer_compiler_signatures.yar)
  
 
-## System Dependencies
+## System tools
 
 The *emba* installer installs all the necessary external tools for smooth operation, but *emba* requires many system-internal tools. During our development on Kali and Ubuntu, these have always been on the system and are therefore not reinstalled. 
 
