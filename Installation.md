@@ -4,17 +4,22 @@ We strongly recommend that you should run *emba* inside a virtual machine, becau
 
 ## Classic installation
 
+To install all necessary applications on the host for *emba*, you only have to run the install script with root permissions:   
+`sudo ./installer.sh`   
+   
+You can use the `-F` switch with the installer to force the installation of all needed applications. We recommend this for the initial installation.
+
 To get the full *emba* experience, you have to [install the database for `cve-search` manually](#cve-search-installation).
 
 ## Docker installation 
 
 *emba* can now also be used with Docker and is therefore very easy to maintain. You only have to install Docker (`apt install docker.io -y`) on your system and then you can run *emba* with the `-D` switch. During the first run, *emba* then builds the Docker container and installs all the necessary applications in it. Please be patient here, it may take a while.   
 
-To get the full *emba* experience, you have to [install the database for `cve-search` manually](#cve-search-installation).
+To get the full *emba* experience, you have to [install the database for `cve-search` manually](#cve-search-installation). The container accesses the host's database here.
 
 ## CVE-Search installation 
 
-To be able to use cve-search, the database with all CVE entries must be installed and populated on the host. If emba is run with Docker, cve-search is currently not supported. `cve-search` will be installed by the install script, you only have to install the database and populate it.
+To be able to use cve-search, the database with all CVE entries must be installed and populated on the host. If *emba* is run with Docker, cve-search is currently not supported. `cve-search` will be installed by the install script, you only have to install the database and populate it.
 This process is currently still manual, the necessary steps are described below:
      
 - Install MongoDB:
