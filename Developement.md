@@ -56,4 +56,4 @@ S42_example_module() {
 
 The function that calls `module_log_init()` and` module_title()` must have the same name as the file itself (without the file extension). In addition, the categorization, e.g. `S42_`, must be correct. *emba* has its modules divided into three groups, you can find out more on the [feature page](https://github.com/e-m-b-a/emba/wiki/Feature-overview).
 
-If you just want to test something and don't want to write a completely new module: Just add your command to [`X150_user_checks.sh`](https://github.com/e-m-b-a/emba/blob/master/modules/X150_user_check.sh) and change the leading` X` to an `S`.
+If you just want to test something and don't want to write a completely new module: Just add your command to [`X150_user_checks.sh`](https://github.com/e-m-b-a/emba/blob/master/modules/X150_user_check.sh) and change the leading `X` to an `S`.
