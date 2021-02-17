@@ -17,7 +17,7 @@ To get the full *emba* experience, you have to [install the database for `cve-se
 
 To get the full *emba* experience, you have to [install the database for `cve-search` manually](#cve-search-installation). The container accesses the host's database here.
 
-## CVE-Search installation 
+## cve-search installation 
 
 To be able to use cve-search, the database with all CVE entries must be installed and populated on the host. If *emba* is run with Docker, cve-search is currently not supported. `cve-search` will be installed by the install script, you only have to install the database and populate it.
 This process is currently still manual, the necessary steps are described below:
@@ -40,9 +40,11 @@ This process is currently still manual, the necessary steps are described below:
 - Test `cve-search`
   - `./external/cve-search/bin/search.py -p busybox`
 
+If there are problems, please check the [documentation of cve-search](https://cve-search.github.io/cve-search/) first, before asking.
+
 ## Dependencies
 
-*emba* uses numerous external tools, which are installed with the install script. The applications that the installer needs to compile or parse and install are not listed here.
+*emba* uses numerous external tools, which are installed with the install script. The applications that the installer needs to compile, parse or install are not listed here.
 
 - bc
 - [binwalk](https://github.com/ReFirmLabs/binwalk)
