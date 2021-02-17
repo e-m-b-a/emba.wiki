@@ -34,6 +34,31 @@ This process is currently still manual, the necessary steps are described below:
 
 ## Dependencies
 
+*emba* uses numerous external tools, which are installed with the install script. Some of these application are only installed, because the installer needed it for itself. 
+
+tree
+yara
+shellcheck
+pylint
+device-tree-compiler
+unzip
+docker-compose
+qemu-user-static
+binwalk
+bc
+docker.io
+cwe-checker
+linux-exploit-suggester
+checksec
+
+yara rules:
+- [Xumeiquer/yara-forensics/compressed.yar](https://raw.githubusercontent.com/Xumeiquer/yara-forensics/master/file/compressed.yar)
+- [DiabloHorn/yara4pentesters/juicy_files.txt](https://raw.githubusercontent.com/DiabloHorn/yara4pentesters/master/juicy_files.txt)
+- [ahhh/YARA/crypto_signatures.yar](https://raw.githubusercontent.com/ahhh/YARA/master/crypto_signatures.yar)
+- [Yara-Rules/rules/packer_compiler_signatures.yar](https://raw.githubusercontent.com/Yara-Rules/rules/master/packers/packer_compiler_signatures.yar)
+
+
+
 
 ## System Dependencies
 
@@ -41,7 +66,6 @@ The *emba* installer installs all the necessary external tools for smooth operat
 
 - awk
 - basename
-- bc
 - cat
 - chmod
 - chown
