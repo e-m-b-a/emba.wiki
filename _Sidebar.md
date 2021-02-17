@@ -6,7 +6,7 @@
 - **[Installation](https://github.com/e-m-b-a/emba/wiki/Installation)**
   - **[Classic](https://github.com/e-m-b-a/emba/wiki/Installation#classic-installation)**
   - **[Docker](https://github.com/e-m-b-a/emba/wiki/Installation#docker-installation)**
-  - **[cve-search](https://github.com/e-m-b-a/emba/wiki/Installation#cve-search-database)**
+  - **[cve-search](https://github.com/e-m-b-a/emba/wiki/Installation#cve-search-installation)**
   - **[Dependencies](https://github.com/e-m-b-a/emba/wiki/Installation#dependencies)**
   - **[System tools](https://github.com/e-m-b-a/emba/wiki/Installation#system-tools)**
 - **[Usage](https://github.com/e-m-b-a/emba/wiki/Usage)**
