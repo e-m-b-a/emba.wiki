@@ -11,6 +11,8 @@ Check the current documentation:
 * [Write modules](https://github.com/e-m-b-a/emba/wiki/How-to-write-own-modules)
 * [FAQ](https://github.com/e-m-b-a/emba/wiki/FAQ)
 
+---
+
 - [Home](https://github.com/e-m-b-a/emba/wiki)
 - [Feature overview](https://github.com/e-m-b-a/emba/wiki/Feature-overview)
   - [Emulator](https://github.com/e-m-b-a/emba/wiki/Emulator)
