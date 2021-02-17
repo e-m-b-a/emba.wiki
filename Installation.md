@@ -36,29 +36,70 @@ This process is currently still manual, the necessary steps are described below:
 
 *emba* uses numerous external tools, which are installed with the install script. Some of these application are only installed, because the installer needed it for itself. 
 
-tree
-yara
-shellcheck
-pylint
-device-tree-compiler
-unzip
-docker-compose
-qemu-user-static
-binwalk
-bc
-docker.io
-cwe-checker
-linux-exploit-suggester
-checksec
-
-yara rules:
-- [Xumeiquer/yara-forensics/compressed.yar](https://raw.githubusercontent.com/Xumeiquer/yara-forensics/master/file/compressed.yar)
-- [DiabloHorn/yara4pentesters/juicy_files.txt](https://raw.githubusercontent.com/DiabloHorn/yara4pentesters/master/juicy_files.txt)
-- [ahhh/YARA/crypto_signatures.yar](https://raw.githubusercontent.com/ahhh/YARA/master/crypto_signatures.yar)
-- [Yara-Rules/rules/packer_compiler_signatures.yar](https://raw.githubusercontent.com/Yara-Rules/rules/master/packers/packer_compiler_signatures.yar)
-
-
-
+- tree
+- yara
+- shellcheck
+- pylint
+- device-tree-compiler
+- unzip
+- docker-compose
+- qemu-user-static
+- bc
+- docker.io
+- cwe-checker
+- linux-exploit-suggester
+- checksec
+- texinfo
+- gcc
+- build-essential
+- objdump
+- jq
+- python3-pip
+- net-tools
+- git
+- cve-search
+- cve-searchsploit
+- yara rules:
+  - [Xumeiquer/yara-forensics/compressed.yar](https://raw.githubusercontent.com/Xumeiquer/yara-forensics/master/file/compressed.yar)
+  - [DiabloHorn/yara4pentesters/juicy_files.txt](https://raw.githubusercontent.com/DiabloHorn/yara4pentesters/master/juicy_files.txt)
+  - [ahhh/YARA/crypto_signatures.yar](https://raw.githubusercontent.com/ahhh/YARA/master/crypto_signatures.yar)
+  - [Yara-Rules/rules/packer_compiler_signatures.yar](https://raw.githubusercontent.com/Yara-Rules/rules/master/packers/packer_compiler_signatures.yar)
+- CVE and CVSS databases
+  - [cve.mitre.org database](cve.mitre.org)
+  - [nvd.nist.gov databases](https://nvd.nist.gov)
+- binwalk:
+  - python3-pip
+    - nose
+    - coverage
+    - pyqtgraph
+    - cstruct
+  - python3-crypto
+  - python3-opengl
+  - python3-pyqt5
+  - python3-pyqt5.qtopengl
+  - python3-numpy
+  - python3-scipy
+  - mtd-utils
+  - gzip
+  - git
+  - bzip2
+  - tar
+  - arj
+  - lhasa
+  - p7zip
+  - p7zip-full
+  - cabextract
+  - cramfsswap
+  - squashfs-tools
+  - sleuthkit
+  - default-jdk
+  - lzop
+  - srecord
+  - build-essential
+  - zlib1g-dev
+  - liblzma-dev
+  - liblzo2-dev
+  - firmware-mod-kit
 
 ## System Dependencies
 
@@ -100,6 +141,7 @@ The *emba* installer installs all the necessary external tools for smooth operat
 - touch
 - tr
 - uniq
+- unzip
 - wc
 
 ##### It is possible that tools that are used in *emba* have been forgotten in this list.
