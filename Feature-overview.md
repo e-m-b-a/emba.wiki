@@ -96,6 +96,7 @@ Check files with [yara](https://virustotal.github.io/yara/) for suspicious patte
 
 - S115 Software component and version detection started via emulation with qemu usermode emulation   
 Emulates executables from the firmware with [qemu](https://www.qemu.org) to get version informations. Currently this is an experimental module and needs to activated separately via the "-E" switch. It is also recommended to only use this technique in a dockerized or virtualized environment.   
+**[Learn more about the emulator.](https://github.com/e-m-b-a/emba/wiki/Emulator)**
 
 - S120 Check binaries with bap and cwe-checker   
 Run a docker container with [cwe-checker on bap](https://github.com/fkie-cad/cwe_checker) (cwe_checker is built on top of Binary Analysis Platform) to check binary for common bug classes such as vicious functions or integer overflows. As the runtime is quite long it needs to be activated separately vie -c switch.
@@ -105,10 +106,11 @@ Run a docker container with [cwe-checker on bap](https://github.com/fkie-cad/cwe
 
 - F19 Final CVE aggregator   
 Aggregate all found version numbers together from P09, S09, S25 and S115 and search with [cve-search](https://github.com/cve-search/cve-search) for all CVEs and exploits which can be possible used for the firmware.
+**[Learn more about the aggregator.](https://github.com/e-m-b-a/emba/wiki/Aggregator)**
 
 - F50 Final aggregator   
 Generate an overview over all modules. 
-
+**[Learn more about the aggregator.](https://github.com/e-m-b-a/emba/wiki/Aggregator)**
 
 # Screenshots of some emba features
 
