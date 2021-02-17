@@ -8,6 +8,9 @@ We strongly recommend that you should run *emba* inside a virtual machine, becau
 ## Docker installation 
 
 
+## CVE-Search installation 
+
+
 ## Dependencies
 
 
