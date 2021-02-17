@@ -28,14 +28,6 @@ Test only a kernel configuration with the kernel checker of [checksec](https://g
 
 There is a simple docker-compose setup added which allows you to run *emba* in a docker container.
 
-To run *emba* manually in docker simply do the following:
-
-- Build it:   
-  `docker-compose build emba`   
-  (you can skip this step, then *emba* will build it at its first run)
-- Run it:   
-  `sudo ./emba.sh -l ./logs/path_log -f ./firmware/path_firmware/ -D`
-
 Run interactive docker container:   
 `FIRMWARE=/absolute/path/to/firmware LOG=/home/n/firmware_log/ docker-compose run emba`   
 This will drop you a shell in the folder where *emba* has been added. The firmware is located at `/firmware` and the log directory at `/log`.   
