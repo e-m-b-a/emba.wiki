@@ -34,7 +34,7 @@ This process is currently still manual, the necessary steps are described below:
 
 ## Dependencies
 
-*emba* uses numerous external tools, which are installed with the install script. Some of these application are only installed, because the installer needed it for itself. 
+*emba* uses numerous external tools, which are installed with the install script. The applications that the installer needs to compile or parse and install are not listed here.
 
 - bc
 - binwalk
