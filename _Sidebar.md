@@ -10,9 +10,10 @@
   - **[Dependencies](https://github.com/e-m-b-a/emba/wiki/Installation#dependencies)**
   - **[System tools](https://github.com/e-m-b-a/emba/wiki/Installation#system-tools)**
 - **[Usage](https://github.com/e-m-b-a/emba/wiki/Usage)**
-  - **[Modes](https://github.com/e-m-b-a/emba/wiki/Usage#modes)**
-  - **[Arguments](https://github.com/e-m-b-a/emba/wiki/Usage#modes)**
-  - **[Live system](https://github.com/e-m-b-a/emba/wiki/Usage#modes)**
+  - **[Classic](https://github.com/e-m-b-a/emba/wiki/Usage#classic)**
+  - **[Docker](https://github.com/e-m-b-a/emba/wiki/Usage#docker)**
+  - **[Arguments](https://github.com/e-m-b-a/emba/wiki/Usage#arguments)**
+  - **[Live system](https://github.com/e-m-b-a/emba/wiki/Usage#live-systems)**
 - **[Development](https://github.com/e-m-b-a/emba/wiki/Developement)**
   - **[Structure](https://github.com/e-m-b-a/emba/wiki/Developement#structure-of-emba)**
   - **[Modules](https://github.com/e-m-b-a/emba/wiki/Developement#development-of-modules)**
