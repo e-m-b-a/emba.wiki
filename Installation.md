@@ -40,7 +40,7 @@ This process is currently still manual, the necessary steps are described below:
 - binwalk
 - checksec
 - CVE and CVSS databases
-  - [cve.mitre.org database](cve.mitre.org)
+  - [cve.mitre.org database](https://cve.mitre.org)
   - [nvd.nist.gov databases](https://nvd.nist.gov)
 - cve-search
 - cve-searchsploit
