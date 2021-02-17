@@ -35,5 +35,47 @@ This process is currently still manual, the necessary steps are described below:
 ## Dependencies
 
 
-[under construction]
+## System Dependencies
 
+The *emba* installer installs all the necessary external tools for smooth operation, but *emba* requires many system-internal tools. During our development on Kali and Ubuntu, these have always been on the system and are therefore not reinstalled. 
+
+- awk
+- basename
+- bc
+- cat
+- chmod
+- chown
+- cp
+- cut
+- date
+- dirname
+- echo
+- find
+- grep
+- head
+- kill
+- ln
+- ls
+- mkdir
+- mknod
+- modinfo
+- mv
+- netstat
+- printf
+- pwd
+- readelf
+- realpath
+- rm
+- rmdir
+- sed
+- seq
+- sleep
+- sort
+- strings
+- tee
+- touch
+- tr
+- uniq
+- wc
+
+##### It is possible that tools that are used in *emba* have been forgotten in this list.
