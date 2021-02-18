@@ -31,7 +31,7 @@ Main script of *emba*: [Usage](https://github.com/e-m-b-a/emba/wiki/usage).
 Script to run [ShellCheck](https://github.com/koalaman/shellcheck) over all shell scripts of *emba*.
 
 #### `installer.sh`
-Install all dependencies of *emba*: [Installation](https://github.com/e-m-b-a/wiki/installation).
+Install all dependencies of *emba*: [Installation](https://github.com/e-m-b-a/emba/wiki/installation).
 
 #### `Dockerfile` and `docker-compose.yml`
 *emba* is able to run itself in a Docker container: [Docker](https://github.com/e-m-b-a/emba/wiki/usage#docker).
