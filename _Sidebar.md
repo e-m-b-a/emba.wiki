@@ -1,4 +1,5 @@
 - **[Home](https://github.com/e-m-b-a/emba/wiki)**
+  - **[Motivation](https://github.com/e-m-b-a/emba/wiki#motivation)**
 - **[Feature overview](https://github.com/e-m-b-a/emba/wiki/Feature-overview)**
   - **[Emulator](https://github.com/e-m-b-a/emba/wiki/Emulator)**
   - **[Aggregator](https://github.com/e-m-b-a/emba/wiki/Aggregator)**
