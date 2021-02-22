@@ -6,15 +6,15 @@ It's quite difficult to summarize all the features of *emba*, simply because the
 Gives some very basic information about the provided firmware binary.
 
 - P05 Binary firmware extractor   
-Analyzes firmware with [binwalk](https://github.com/ReFirmLabs/binwalk), checks entropy and extracts firmware in the log directory. If binwalk fails to extract the firmware, it will be extracted with [FACT-extractor](https://github.com/fkie-cad/fact_extractor).
+Analyzes firmware with [*binwalk*](https://github.com/ReFirmLabs/binwalk), checks entropy and extracts firmware in the log directory. If *binwalk* fails to extract the firmware, it will be extracted with [*FACT-extractor*](https://github.com/fkie-cad/fact_extractor).
 
 - P07 Binary firmware basic analyzer   
-Identifies the operating system. Currently, it tries to identify VxWorks, eCos, Adonis, Siprotec, and Linux. If no Linux operating system is found, then it also tries to identify the target architecture (currently with binwalk only).
+Identifies the operating system. Currently, it tries to identify *VxWorks*, *eCos*, *Adonis*, *Siprotec*, and *Linux*. If no *Linux* operating system is found, then it also tries to identify the target architecture (currently with *binwalk* only).
 
 - P09 Binary firmware versions detection   
 Iterate through a static list with version details layout (e.g. `busybox:binary:"BusyBox\ v[0-9]\.[0-9][0-9]\.[0-9]\ .*\ multi-call\ binary"`) of all files and checks if these fit on a binary in the firmware.
 
-#### Core modules: These are the core modules of *emba*. Here, you will find checks for possible vulnerabilities. These modules are currently optimized for Linux systems.    
+#### Core modules: These are the core modules of *emba*. Here, you will find checks for possible vulnerabilities. These modules are currently optimized for *Linux* systems.    
 
 - S05 Firmware and testing details   
 Counts the number of files and executables in firmware and prints firmware tree in the log files.
@@ -22,38 +22,38 @@ It also searches through possible release files `helpers/release_files.cfg` for 
 
 - S09 Binary firmware version detection   
 Iterates through a static list with version details layout (e.g. `busybox:binary:"BusyBox\ v[0-9]\.[0-9][0-9]\.[0-9]\ .*\ multi-call\ binary"`
-) of all executables and checks if these fit on a binary in the firmware. It is similar to module P09. However, it will only be executed, if the firmware isn't provided as a file.
+) of all executables and checks if these fit on a binary in the firmware. It is similar to module `P09`. However, it will only be executed, if the firmware isn't provided as a file.
 
 - S10 Check binaries   
 This module was the first module that existed in *emba*. The main idea was to identify the binaries that were using weak functions and to establish a ranking of areas to look at first.    
-It iterates through all executables and searches with [objdump](https://sourceware.org/binutils/docs/binutils/objdump.html) for interesting functions like `strcpy` (defined in `helpers.cfg`). It also looks for protection mechanisms in the binaries via [checksec.sh](https://github.com/slimm609/checksec.sh).   
+It iterates through all executables and searches with [*objdump*](https://sourceware.org/binutils/docs/binutils/objdump.html) for interesting functions like `strcpy` (defined in `helpers.cfg`). It also looks for protection mechanisms in the binaries via [*checksec*](https://github.com/slimm609/checksec.sh).   
 
 - S15 Check bootloader and system startup   
 Scans for device tree blobs, bootloader and startup files and checks for the default runlevel.
 
-- S20 Check scripts [(shellchecker)](https://github.com/koalaman/shellcheck)   
+- S20 Check shell scripts with [*shellchecker*](https://github.com/koalaman/shellcheck)   
 Checks for bugs, stylistic errors, etc. in shell scripts, then it lists the found error types.
 
-- S21 Check python scripts with [pylint](https://github.com/PyCQA/pylint)   
+- S21 Check python scripts with [*pylint*](https://github.com/PyCQA/pylint)   
 Checks for bugs, stylistic errors, etc. in python scripts, then it lists the found error types.
 
 - S25 Check kernel   
-Determines kernel version and description and checks for kernel configuration. It uses [linux-exploit-suggester](https://github.com/mzet-/linux-exploit-suggester) to check for possible kernel exploits and analyzes kernel modules to find which license they have and if they are stripped. It also looks for the modprobe.d directory and lists its content.
+Determines kernel version and description and checks for kernel configuration. It uses [*linux-exploit-suggester*](https://github.com/mzet-/linux-exploit-suggester) to check for possible kernel exploits and analyzes kernel modules to find which license they have and if they are stripped. It also looks for the `modprobe.d` directory and lists its content.
 
 - S30 Binary Vulnerability Check   
 Iterates through all binaries and searches for possible version numbers, checks their occurrences in the CVE database (generated by `installer.sh` from [cve.mitre.org](cve.mitre.org)) and looks for CVSS index.
 
 - S35 Check HTTP files   
-Searches for http and webserver (Apache, nginx, Lighttpd, etc.) related files and checks for php.ini.
+Searches for http and webserver (*Apache*, *nginx*, *Lighttpd*, etc.) related files and checks for `php.ini`.
 
 - S40 Search files with weak permissions   
-Scans everything for setuid, setgid, world writable and shadow files and checks if all rc.d and init.d files have weak permissions.
+Scans everything for setuid, setgid, world writable and shadow files and checks if all `rc.d` and `init.d` files have weak permissions.
 
 - S45 Search password files   
 Searches for password related files and tries to extract passwords and root accounts. 
 
 - S50 Check users, groups and authentication   
-Checks for users with UID 0; for non-unique accounts, group IDs, group names; scans all available user accounts and possible NIS(+) authentication support. It looks up sudoers file and analyzes it for possible vulnerabilities. It also searches for PAM authentication files and analyze their usage.
+Checks for users with UID 0; for non-unique accounts, group IDs, group names; scans all available user accounts and possible NIS(+) authentication support. It looks up `sudoers` file and analyzes it for possible vulnerabilities. It also searches for PAM authentication files and analyze their usage.
 
 - S55 Search history files   
 Searches for possible history files like `.bash_history`.
@@ -91,21 +91,21 @@ Searches for files with a private key inside.
 - S108 Check the firmware files against a common dictionary of conventional Linux files   
 Examines all files of firmware against a database of ordinary Linux files (extracted from freshly installed distributions).
 
-- S110 Check for code patterns with yara   
-Checks files with [yara](https://virustotal.github.io/yara/) for suspicious patterns.
+- S110 Check for code patterns with *yara*   
+Checks files with [*yara*](https://virustotal.github.io/yara/) for suspicious patterns.
 
-- S115 Software component and version detection started via emulation with qemu usermode emulation   
-Emulates executables from the firmware with [qemu](https://www.qemu.org) to get version information. Currently this is an experimental module and needs to be activated separately via the "-E" switch. It is also recommended to only use this technique in a dockerized or virtualized environment.   
+- S115 Software component and version detection started via emulation with *qemu* usermode emulation   
+Emulates executables from the firmware with [*qemu*](https://www.qemu.org) to get version information. Currently this is an experimental module and needs to be activated separately via the `-E` switch. It is also recommended to only use this technique in a dockerized or virtualized environment.   
 **[Learn more about the emulator.](https://github.com/e-m-b-a/emba/wiki/Emulator)**
 
-- S120 Check binaries with bap and cwe-checker   
-Runs a docker container with [cwe-checker on bap](https://github.com/fkie-cad/cwe_checker) (cwe_checker is built on top of Binary Analysis Platform) to check binary for common bug classes such as vicious functions or integer overflows. As the runtime is quite long, it needs to be activated separately via -c switch.
+- S120 Check binaries with *bap* and *cwe-checker*   
+Runs a *Docker* container with [*cwe-checker* on *bap*](https://github.com/fkie-cad/cwe_checker) (*cwe_checker* is built on top of *Binary Analysis Platform*) to check binary for common bug classes such as vicious functions or integer overflows. As the runtime is quite long, it needs to be activated separately via `-c` switch.
 
 
 #### Finishing modules: These modules are the last ones in an *emba* run. They are used for summarizing and presenting an overview of the results of previous modules.   
 
 - F19 Final CVE aggregator   
-Aggregates all found version numbers together from P09, S09, S25 and S115 and searches with [cve-search](https://github.com/cve-search/cve-search) for all CVEs, then it lists exploits that could possible be used for the firmware.
+Aggregates all found version numbers together from P09, S09, S25 and S115 and searches with [*cve-search*](https://github.com/cve-search/cve-search) for all CVEs, then it lists exploits that could possible be used for the firmware.
 **[Learn more about the aggregator.](https://github.com/e-m-b-a/emba/wiki/Aggregator)**
 
 - F50 Final aggregator   
@@ -118,20 +118,20 @@ Generates an overview over all modules.
 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_static_version_detection.png)
 
-### P02 & P05 Firmware extraction via binwalk
+### P02 & P05 Firmware extraction via *binwalk*
 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_binwalker.png)
 
-### S15 & S20 Analysis of shellscripts via shellcheck
+### S15 & S20 Analysis of shell scripts via *shellchecker*
 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_04.png)
 
-### S10 Idenfication of potential weak binary functions
+### S10 Identification of potential weak binary functions
 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_03.png)
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/top10-strcpy.png)
 
-### S25 Idenification of the kernel version and possible exploits
+### S25 Identification of the kernel version and possible exploits
 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba-kernel_check.png)
 
