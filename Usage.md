@@ -93,7 +93,7 @@ Help
 
 ## Live systems
 
-For testing a live system with *emba* run it as if you were testing static firmware, but with `/` as firmware path:
+For testing a live system with *emba*, run it as if you were testing static firmware, but with `/` as firmware path:
 ```console
 ./emba.sh -l ./log -f /
 ```
