@@ -1,75 +1,90 @@
-We strongly recommend that you should run *emba* inside a virtual machine, because this software is in alpha state and we cannot guarantee that *emba* will not be responsible for possible data loss or other malfunctions on your system. If you use *emba* with Docker (`-D`) switch, then you should be able to forego the VM (but no guarantee!)
+We strongly recommend that you run *emba* inside a virtual machine, because this software is in alpha state and we cannot guarantee that *emba* will not be responsible for possible data loss or other malfunctions on your system. If you use *emba* with *Docker* (`-D`) switch, then you should be able to forego the VM (but no guarantee!)
 
-*emba* can be executed in two ways, one classic and one with Docker. In the classic variant *emba* runs and all modules on the host and the dependencies of *emba* must be installed on it. With the second variant with Docker, only Docker needs to be installed on the host and *emba* installs everything necessary in the Docker container itself during the first run.
+*Emba* can be executed in two ways, one classic and one with *Docker*. In the classic variant, *emba* runs and all modules on the host and the dependencies of *emba* must be installed on it. With the second variant with *Docker*, only *Docker* needs to be installed on the host and *emba* installs everything necessary in the *Docker* container itself during the first run.
 
 ## Classic installation
 
 To install all necessary applications on the host for *emba*, you only have to run the install script with root permissions:   
-`sudo ./installer.sh`   
+```
+sudo ./installer.sh
+```  
    
-You can use the `-F` switch with the installer to force the installation of all needed applications. We recommend this for the initial installation.
+You can use the `-F` switch with the installer to force the installation of all needed applications. We recommend using this for the initial installation.
 
-To get the full *emba* experience, you have to [install the database for `cve-search` manually](#cve-search-installation).
+To get the full *emba* experience, you have to [install the database for `CVE-Search` manually](#CVE-Search-installation).
 
-## Docker installation 
+## *Docker* installation 
 
-*emba* can now also be used with Docker and is therefore very easy to maintain. You only have to install Docker (`apt install docker.io -y`) on your system and then you can run *emba* with the `-D` switch. During the first run, *emba* then builds the Docker container and installs all the necessary applications in it. Please be patient here, it may take a while.   
+*Emba* can also be used with *Docker*, and therefore is very easy to maintain. You only have to install *Docker* (`apt install docker.io -y`) on your system and then you can run *emba* with the `-D` switch. During the first run, *emba* then builds the *Docker* container and installs all the necessary applications in it. Please be patient here, it may take a while.   
 
 - To build the *emba* container manually:   
-  `docker-compose build emba`   
-  (you can skip this step, then *emba* will build it at its first run)
+  ```
+  docker-compose build emba
+  ```
+  (you can skip this step, then *emba* will build it on its first run)
 
-To get the full *emba* experience, you have to [install the database for `cve-search` manually](#cve-search-installation). The container accesses the host's database here.
+To get the full *emba* experience, you have to [install the database for `CVE-Search` manually](#CVE-Search-installation). The container accesses the host's database here.
 
-## cve-search installation 
+## *CVE-Search* installation 
 
-To be able to use cve-search, the database with all CVE entries must be installed and populated on the host. If *emba* is run with Docker, cve-search is currently not supported. `cve-search` will be installed by the install script, you only have to install the database and populate it.
+To be able to use *CVE-Search*, the database with all CVE entries must be installed and populated on the host. If *emba* is run with *Docker*, *CVE-Search* is currently not supported. *CVE-Search* will be installed by the install script, you only have to install the database and populate it.
 This process is currently still manual, the necessary steps are described below:
      
-- Install MongoDB:
-  - `wget -qO - https://www.mongodb.org/static/pgp/server-4.4.asc | sudo apt-key add -`
-  - `echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/4.4 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.4.list`
-  - `sudo apt-get update`
-  - `sudo apt-get install -y mongodb-org`
-  - `sudo systemctl daemon-reload`
-  - `sudo systemctl start mongod`
-- Verify status of mongodb:
-  - `sudo systemctl status mongod`
-- If everything is ok, enable the mongodb service to start on system boot
-  - `sudo systemctl enable mongod`
-- And finally, you need to [populate the CVE database](https://cve-search.github.io/cve-search/database/database.html#pop-db ):
-  - `sudo ./sbin/db_mgmt_cpe_dictionary.py -p`
-  - `sudo ./sbin/db_mgmt_json.py -p`
-  - `sudo ./sbin/db_updater.py -c` *--> This will take >45minutes on a decent machine, please be patient*
-- Test `cve-search`
-  - `./external/cve-search/bin/search.py -p busybox`
+- Install [*mongoDB*](https://www.mongodb.com/de):
+  ```
+  wget -qO - https://www.mongodb.org/static/pgp/server-4.4.asc | sudo apt-key add -
+  echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/4.4 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.4.list
+  sudo apt-get update
+  sudo apt-get install -y mongodb-org
+  sudo systemctl daemon-reload
+  sudo systemctl start mongod
+  ```
+- Verify status of *mongoDB*:
+  ```
+  sudo systemctl status mongod
+  ```
+- If everything is ok, enable the *mongoDB* service to start on system boot
+  ```
+  sudo systemctl enable mongod
+  ```
+- And finally, you need to [populate the CVE database](https://CVE-Search.github.io/CVE-Search/database/database.html#pop-db ):
+  ```
+  sudo ./sbin/db_mgmt_cpe_dictionary.py -p
+  sudo ./sbin/db_mgmt_json.py -p
+  sudo ./sbin/db_updater.py -c
+  ```
+  --> This will take >45minutes on a decent machine, please be patient
+- Test *CVE-Search*
+  ```
+  ./external/CVE-Search/bin/search.py -p busybox
+  ```
 
-If there are problems, please check the [documentation of cve-search](https://cve-search.github.io/cve-search/) first, before asking.
+If there are problems, please check the [documentation of *CVE-Search*](https://CVE-Search.github.io/CVE-Search/) first, before submitting an issue.
 
 ## Dependencies
 
-*emba* uses numerous external tools, which are installed with the install script. The applications that the installer needs to compile, parse or install are not listed here.
+*Emba* uses numerous external tools, which are installed with the install script. The applications that the installer needs to compile, parse or install are not listed here.
 
-- bc
-- [binwalk](https://github.com/ReFirmLabs/binwalk)
-- [checksec](https://github.com/slimm609/checksec.sh)
+- *bc*
+- [*binwalk*](https://github.com/ReFirmLabs/binwalk)
+- [*checksec*](https://github.com/slimm609/checksec.sh)
 - CVE and CVSS databases
   - [cve.mitre.org database](https://cve.mitre.org)
   - [nvd.nist.gov databases](https://nvd.nist.gov)
-- [cve-search](https://github.com/cve-search/cve-search)
-- [cve-searchsploit](https://github.com/andreafioraldi/cve_searchsploit)
-- [cwe-checker](https://github.com/fkie-cad/cwe_checker)
-- docker-compose
-- docker.io
-- fdtdump (device-tree-compiler)
-- [linux-exploit-suggester](https://github.com/mzet-/linux-exploit-suggester)
-- objdump
-- [pylint](https://github.com/PyCQA/pylint)
-- qemu-user-static
-- [shellcheck](https://github.com/koalaman/shellcheck)
-- tree
-- unzip
-- [yara](https://github.com/virustotal/yara)
+- [*CVE-Search*](https://github.com/CVE-Search/CVE-Search)
+- [*CVE-Searchsploit*](https://github.com/andreafioraldi/cve_searchsploit)
+- [*cwe-checker*](https://github.com/fkie-cad/cwe_checker)
+- *docker-compose*
+- *docker.io*
+- *fdtdump* (device-tree-compiler)
+- [*linux-exploit-suggester*](https://github.com/mzet-/linux-exploit-suggester)
+- [*objdump*](https://ftp.gnu.org/gnu/binutils)
+- [*pylint*](https://github.com/PyCQA/pylint)
+- *qemu-user-static*
+- [*shellcheck*](https://github.com/koalaman/shellcheck)
+- *tree*
+- *unzip*
+- [*yara*](https://github.com/virustotal/yara)
 - yara rules:
   - [ahhh/YARA/crypto_signatures.yar](https://raw.githubusercontent.com/ahhh/YARA/master/crypto_signatures.yar)
   - [DiabloHorn/yara4pentesters/juicy_files.txt](https://raw.githubusercontent.com/DiabloHorn/yara4pentesters/master/juicy_files.txt)
@@ -79,45 +94,45 @@ If there are problems, please check the [documentation of cve-search](https://cv
 
 ## System tools
 
-The *emba* installer installs all the necessary external tools for smooth operation, but *emba* requires many system-internal tools. During our development on Kali and Ubuntu, these have always been on the system and are therefore not reinstalled. 
+The *emba* installer installs all the necessary external tools for smooth operation, but *emba* requires many system-internal tools. During our development on Kali and Ubuntu, these tools have always been on the system, and therefore are not reinstalled. 
 
-- awk
-- basename
-- cat
-- chmod
-- chown
-- cp
-- cut
-- date
-- dirname
-- echo
-- find
-- grep
-- head
-- kill
-- ln
-- ls
-- mkdir
-- mknod
-- modinfo
-- mv
-- netstat
-- printf
-- pwd
-- readelf
-- realpath
-- rm
-- rmdir
-- sed
-- seq
-- sleep
-- sort
-- strings
-- tee
-- touch
-- tr
-- uniq
-- unzip
-- wc
+- *awk*
+- *basename*
+- *cat*
+- *chmod*
+- *chown*
+- *cp*
+- *cut*
+- *date*
+- *dirname*
+- *echo*
+- *find*
+- *grep*
+- *head*
+- *kill*
+- *ln*
+- *ls*
+- *mkdir*
+- *mknod*
+- *modinfo*
+- *mv*
+- *netstat*
+- *printf*
+- *pwd*
+- *readelf*
+- *realpath*
+- *rm*
+- *rmdir*
+- *sed*
+- *seq*
+- *sleep*
+- *sort*
+- *strings*
+- *tee*
+- *touch*
+- *tr*
+- *uniq*
+- *unzip*
+- *wc*
 
-##### It is possible that tools that are used in *emba* have been forgotten in this list.
+##### It is possible that some tools used in *emba* have been forgotten and are not listed.
