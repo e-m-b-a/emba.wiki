@@ -15,7 +15,11 @@ To get the full *emba* experience, you have to [install the database for `CVE-Se
 
 ## *Docker* installation 
 
-*Emba* can also be used with *Docker*, and therefore is very easy to maintain. You only have to install *Docker* (`apt install docker.io -y`) on your system and then you can run *emba* with the `-D` switch. During the first run, *emba* then builds the *Docker* container and installs all the necessary applications in it. Please be patient here, it may take a while.   
+*Emba* can also be used with *Docker*, and therefore is very easy to maintain. You only have to install *Docker* 
+```
+apt install docker.io -y
+```
+on your system and then you can run *emba* with the `-D` switch. During the first run, *emba* then builds the *Docker* container and installs all the necessary applications in it. Please be patient here, it may take a while.   
 
 - To build the *emba* container manually:   
   ```
