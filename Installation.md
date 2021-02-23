@@ -80,6 +80,7 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 - [*cwe-checker*](https://github.com/fkie-cad/cwe_checker)
 - *docker-compose*
 - *docker.io*
+- [*FACT extractor*](https://github.com/fkie-cad/fact_extractor)
 - *fdtdump* (device-tree-compiler)
 - [*linux-exploit-suggester*](https://github.com/mzet-/linux-exploit-suggester)
 - [*objdump*](https://ftp.gnu.org/gnu/binutils)
