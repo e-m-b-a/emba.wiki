@@ -27,7 +27,7 @@ on your system and then you can run *emba* with the `-D` switch. During the firs
   ```
   (you can skip this step, then *emba* will build it on its first run)
 
-To get the full *emba* experience, you have to [install the database for `CVE-Search` manually](#CVE-Search-installation). The container accesses the host's database here.
+To get the full *emba* experience, you have to [install the database for *CVE-Search* manually](#CVE-Search-installation). The container accesses the host's database here.
 
 ## *CVE-Search* installation 
 
