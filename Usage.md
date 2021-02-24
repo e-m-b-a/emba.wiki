@@ -70,6 +70,9 @@ Test firmware / live system
 -D                Runs emba in docker container
 -i                Ignores log path check
 
+Web reporter
+-W                Activates web report creation in log path (overwrites -z)
+
 Dependency check
 -d                Only checks dependencies
 -F                Checks dependencies but ignore errors
