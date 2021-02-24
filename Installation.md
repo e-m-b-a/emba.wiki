@@ -111,6 +111,7 @@ The *emba* installer installs all the necessary external tools for smooth operat
 - *date*
 - *dirname*
 - *echo*
+- *eval*
 - *find*
 - *grep*
 - *head*
