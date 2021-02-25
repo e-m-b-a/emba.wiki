@@ -141,5 +141,6 @@ The *emba* installer installs all the necessary external tools for smooth operat
 - *unzip*
 - *wc*
 - *md5sum*
+- *dpkg-deb*
 
 ##### It is possible that some tools used in *emba* have been forgotten and are not listed.
