@@ -140,5 +140,6 @@ The *emba* installer installs all the necessary external tools for smooth operat
 - *uniq*
 - *unzip*
 - *wc*
+- *md5sum*
 
 ##### It is possible that some tools used in *emba* have been forgotten and are not listed.
