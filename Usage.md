@@ -79,6 +79,7 @@ Dependency check
 
 Special tests
 -k [./config]     Kernel config path
+-x                Enable deep extraction - try to extract every file two times with binwalk (WARNING: Uses a lot of disk space)
 
 Modify output
 -s                Prints only relative paths
