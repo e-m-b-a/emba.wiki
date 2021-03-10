@@ -110,6 +110,7 @@ The *emba* installer installs all the necessary external tools for smooth operat
 - *cut*
 - *date*
 - *dirname*
+- *dpkg-deb*
 - *echo*
 - *eval*
 - *find*
@@ -118,6 +119,7 @@ The *emba* installer installs all the necessary external tools for smooth operat
 - *kill*
 - *ln*
 - *ls*
+- *md5sum*
 - *mkdir*
 - *mknod*
 - *modinfo*
@@ -140,7 +142,5 @@ The *emba* installer installs all the necessary external tools for smooth operat
 - *uniq*
 - *unzip*
 - *wc*
-- *md5sum*
-- *dpkg-deb*
 
 ##### It is possible that some tools used in *emba* have been forgotten and are not listed.
