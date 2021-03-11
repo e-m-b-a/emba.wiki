@@ -15,7 +15,7 @@ Identifies the operating system. Currently, it tries to identify *VxWorks*, *eCo
 
 - **S05 Firmware and testing details**   
 Counts the number of files and executables in firmware and prints firmware tree in the log files.
-It also searches through possible release files `helpers/release_files.cfg` for strings.
+It also searches through possible release files `config/release_files.cfg` for strings.
 
 - **S09 Binary firmware version detection**   
 Iterates through a static list with version details layout (e.g. `busybox:binary:"BusyBox\ v[0-9]\.[0-9][0-9]\.[0-9]\ .*\ multi-call\ binary"`
