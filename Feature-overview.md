@@ -11,9 +11,6 @@ Analyzes firmware with [*binwalk*](https://github.com/ReFirmLabs/binwalk), check
 - **P07 Binary firmware basic analyzer**   
 Identifies the operating system. Currently, it tries to identify *VxWorks*, *eCos*, *Adonis*, *Siprotec*, and *Linux*. If no *Linux* operating system is found, then it also tries to identify the target architecture (currently with *binwalk* only).
 
-- **P09 Binary firmware versions detection**   
-Iterate through a static list with version details layout (e.g. `busybox:binary:"BusyBox\ v[0-9]\.[0-9][0-9]\.[0-9]\ .*\ multi-call\ binary"`) of all files and checks if these fit on a binary in the firmware.
-
 #### Core modules: These are the core modules of *emba*. Here, you will find checks for possible vulnerabilities. These modules are currently optimized for *Linux* systems.    
 
 - **S05 Firmware and testing details**   
@@ -101,6 +98,10 @@ Emulates executables from the firmware with [*qemu*](https://www.qemu.org) to ge
 - **S120 Check binaries with *bap* and *cwe-checker***  
 Runs a *Docker* container with [*cwe-checker* on *bap*](https://github.com/fkie-cad/cwe_checker) (*cwe_checker* is built on top of *Binary Analysis Platform*) to check binary for common bug classes such as vicious functions or integer overflows. As the runtime is quite long, it needs to be activated separately via `-c` switch.
 
+#### Also core modules: These are the core modules of *emba*, but this time for non-Linux firmware. 
+
+- **R09 Binary firmware versions detection**   
+Searches for version strings in the extracted firmware, but this time without the strict version detail database, because these aren't Linux executables.
 
 #### Finishing modules: These modules are the last ones in an *emba* run. They are used for summarizing and presenting an overview of the results of previous modules.   
 
