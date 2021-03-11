@@ -34,6 +34,9 @@ Checks for bugs, stylistic errors, etc. in shell scripts, then it lists the foun
 - **S21 Check python scripts with [*pylint*](https://github.com/PyCQA/pylint)**   
 Checks for bugs, stylistic errors, etc. in python scripts, then it lists the found error types.
 
+- **S22 Check php scripts with *php***   
+Checks for bugs, stylistic errors, etc. in php scripts, then it lists the found error types.
+
 - **S25 Check kernel**   
 Determines kernel version and description and checks for kernel configuration. It uses [*linux-exploit-suggester*](https://github.com/mzet-/linux-exploit-suggester) to check for possible kernel exploits and analyzes kernel modules to find which license they have and if they are stripped. It also looks for the `modprobe.d` directory and lists its content.
 
