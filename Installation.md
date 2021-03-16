@@ -15,9 +15,9 @@ To get the full *emba* experience, you have to [install the database for `CVE-Se
 
 ## *Docker* installation 
 
-*Emba* can also be used with *Docker*, and therefore is very easy to maintain. You only have to install *Docker* 
+*Emba* can also be used with *Docker*, and therefore is very easy to maintain. You only have to install *Docker* in combination with some external images. To get these, you just have to run the installer with the `-d` switch. It will install only all needed dependencies, to run emba inside of *Docker*.
 ```
-apt install docker.io -y
+sudo ./installer.sh -d
 ```
 on your system and then you can run *emba* with the `-D` switch. During the first run, *emba* then builds the *Docker* container and installs all the necessary applications in it. Please be patient here, it may take a while.   
 
