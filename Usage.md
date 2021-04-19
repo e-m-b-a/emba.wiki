@@ -95,7 +95,7 @@ Help
 -h                Prints this help message
 ```
 
-## Live systems
+## Live systems *(Not officially supported)*
 
 For testing a live system with *emba*, run it as if you were testing static firmware, but with `/` as firmware path:
 ```console
