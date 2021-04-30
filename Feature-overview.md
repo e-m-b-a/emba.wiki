@@ -1,25 +1,25 @@
 It's quite difficult to summarize all the features of *emba*, simply because there are too many of them. Therefore, all modules (which are the core of *emba*) will be listed in the correct order of execution and briefly described. All external tools that *emba* uses are linked to their source.
 
-#### Pre-modules: These will be loaded and called before everything else, but only if the provided firmware is a file (if it is a directory, *emba* assumes the firmware is already extracted and starts with the core modules, which are listed below). Their primary task is to extract firmware out of files/archives and to search for information, such as version numbers in the executables of the firmware. If the firmware is already extracted, *emba* then will skip these modules.   
+#### Pre-modules: These will be loaded and called before everything else, but only if the provided firmware is a file (if it is a directory, *emba* assumes the firmware is already extracted and starts with the core modules, which are listed below). Their primary task is to extract firmware out of files/archives and to search for basic information, such as first indicators of the used operating system. If the firmware is already extracted, *emba*  will skip these modules.   
 
 - **P02 Binary firmware file analyzer**   
 Gives some very basic information about the provided firmware binary.
 
 - **P05 Binary firmware extractor**   
-Analyzes firmware with [*binwalk*](https://github.com/ReFirmLabs/binwalk), checks entropy and extracts firmware in the log directory. If *binwalk* fails to extract the firmware, it will be extracted with [*FACT-extractor*](https://github.com/fkie-cad/fact_extractor).
+Analyzes firmware with [*binwalk*](https://github.com/ReFirmLabs/binwalk), checks entropy and extracts firmware to the log directory. If *binwalk* fails to extract the firmware, it will be extracted with [*FACT-extractor*](https://github.com/fkie-cad/fact_extractor).
 
 - **P07 Binary firmware basic analyzer**   
-Identifies the operating system. Currently, it tries to identify *VxWorks*, *eCos*, *Adonis*, *Siprotec*, and *Linux*. If no *Linux* operating system is found, then it also tries to identify the target architecture (currently with *binwalk* only).
+Identifies the operating system. Currently, it tries to identify *VxWorks*, *eCos*, *Adonis*, *Siprotec*, *yC/OS*, and *Linux*. If no *Linux* operating system is found, then it also tries to identify the target architecture (currently with *binwalk* only). On a *Linux* operating system this will be skipped and the core modules will take this task.
 
-#### Core modules: These are the core modules of *emba*. Here, you will find checks for possible vulnerabilities. These modules are currently optimized for *Linux* systems.    
+#### Core modules: These are the core modules of *emba*. This includes checks for possible vulnerabilities, hardening measures or just interesting details of the firmware. These modules are currently optimized for *Linux* systems. For other operating systems (without a Linux-like structure) the RTOS (R**) modules are in place.
 
 - **S05 Firmware and testing details**   
-Counts the number of files and executables in firmware and prints firmware tree in the log files.
-It also searches through possible release files `config/release_files.cfg` for strings.
+Counts the number of files and executables in firmware and stores the firmware structure in the log files.
+It also searches through possible release files `config/release_files.cfg` for operating system identifiers.
 
 - **S09 Binary firmware version detection**   
-Iterates through a static list with version details layout (e.g. `busybox:binary:"BusyBox\ v[0-9]\.[0-9][0-9]\.[0-9]\ .*\ multi-call\ binary"`
-) of all executables and checks if these fit on a binary in the firmware. It is similar to module `P09`. However, it will only be executed, if the firmware isn't provided as a file.
+Iterates through a list with version identifiers (e.g. `busybox:binary:"BusyBox\ v[0-9]\.[0-9][0-9]\.[0-9]\ .*\ multi-call\ binary"`
+) of all binaries and checks if these fit on a binary in the firmware. It is similar to module `R09` for non-Linux operating systems.
 
 - **S10 Check binaries**   
 This module was the first module that existed in *emba*. The main idea was to identify the binaries that were using weak functions and to establish a ranking of areas to look at first.    
@@ -41,7 +41,7 @@ Checks for bugs, stylistic errors, etc. in php scripts, then it lists the found 
 Determines kernel version and description and checks for kernel configuration. It uses [*linux-exploit-suggester*](https://github.com/mzet-/linux-exploit-suggester) to check for possible kernel exploits and analyzes kernel modules to find which license they have and if they are stripped. It also looks for the `modprobe.d` directory and lists its content.
 
 - **S30 Binary Vulnerability Check**   
-Iterates through all binaries and searches for possible version numbers, checks their occurrences in the CVE database (generated by `installer.sh` from [cve.mitre.org](cve.mitre.org)) and looks for CVSS index.
+Iterates through all binaries and searches for possible version numbers, checks their occurrences in the CVE database (generated by `installer.sh` from [cve.mitre.org](cve.mitre.org)) and looks for CVSS index. This module also works if the cve-search database is not installed.
 
 - **S35 Check HTTP files**   
 Searches for http and webserver (*Apache*, *nginx*, *Lighttpd*, etc.) related files and checks for `php.ini`.
@@ -59,7 +59,7 @@ Checks for users with UID 0; for non-unique accounts, group IDs, group names; sc
 Searches for possible history files like `.bash_history`.
 
 - **S60 Search certification files and other critical interesting stuff**   
-Scrapes firmware for certification files and their end date.
+Scrapes firmware for certification files and their end date. On outdated certificates it prints a warning.
 
 - **S65 Search/scan config file**s   
 Scans system for typical config files, e.g. `*.cfg` or `fstab` and analyzes `fstab` for user details.
@@ -83,7 +83,7 @@ Searches in `/var/mail` for mail files.
 Searches explicitly for binaries like `gcc` or `gdb` and also binaries for post exploitation like `wget` or `ftp`.
 
 - **S100 Search areas for command injection**   
-Looks for web-based files in folders like `www` and searches for code executions inside of them.
+Looks for web-based files in folders like `www` and searches for very basic code execution patterns inside of them.
 
 - **S103 Deep analysis of files for patterns**   
 Searches for files with a specified string pattern inside.
@@ -101,13 +101,13 @@ Checks files with [*yara*](https://virustotal.github.io/yara/) for suspicious pa
 Emulates executables from the firmware with [*qemu*](https://www.qemu.org) to get version information. Currently this is an experimental module and needs to be activated separately via the `-E` switch. It is also recommended to only use this technique in a dockerized or virtualized environment.   
 **[Learn more about the emulator.](https://github.com/e-m-b-a/emba/wiki/Emulator)**
 
-- **S120 Check binaries with *bap* and *cwe-checker***  
-Runs a *Docker* container with [*cwe-checker* on *bap*](https://github.com/fkie-cad/cwe_checker) (*cwe_checker* is built on top of *Binary Analysis Platform*) to check binary for common bug classes such as vicious functions or integer overflows. As the runtime is quite long, it needs to be activated separately via `-c` switch.
+- **S120 Check binaries with *cwe-checker***  
+Runs a *Docker* container with [*cwe-checker*](https://github.com/fkie-cad/cwe_checker) to check binary for common bug classes such as vicious functions or integer overflows. As the runtime is quite long, it needs to be activated separately via `-c` switch.
 
 #### Also core modules: These are the core modules of *emba*, but this time for non-Linux firmware. 
 
 - **R09 Binary firmware versions detection**   
-Searches for version strings in the extracted firmware, but this time without the strict version detail database, because these aren't Linux executables.
+Searches for version strings in the extracted firmware, but this time without the *strict* version detail database, to avoid false positives.
 
 #### Finishing modules: These modules are the last ones in an *emba* run. They are used for summarizing and presenting an overview of the results of previous modules.   
 
@@ -116,12 +116,12 @@ Aggregates all found version numbers together from P09, S09, S25 and S115 and se
 **[Learn more about the aggregator.](https://github.com/e-m-b-a/emba/wiki/Aggregator)**
 
 - **F50 Final aggregator**   
-Generates an overview over all modules. 
+Generates the final summary and report of the complete *emba* run. 
 **[Learn more about the aggregator.](https://github.com/e-m-b-a/emba/wiki/Aggregator)**
 
 # Screenshots of some *emba* features
 
-### P07 & P09 Static version detection
+### P07 & S09 Static version detection
 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_static_version_detection.png)
 
