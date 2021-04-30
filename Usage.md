@@ -7,8 +7,8 @@ Before running *emba* make sure that you have [installed](https://github.com/e-m
   ```console
   sudo ./emba.sh -l ./log -f ./firmware
   ```  
-- Path for logs and firmware path are necessary for testing successfully.
-- You can specify some [arguments](https://github.com/e-m-b-a/emba/wiki/Usage#arguments).
+- Path for logs and firmware path are necessary for testing a firmware image.
+- You can specify multiple [arguments](https://github.com/e-m-b-a/emba/wiki/Usage#arguments).
 
 ### Test kernel config
 - Test only a kernel configuration with the kernel checker of [*checksec*](https://github.com/slimm609/checksec.sh):   
@@ -44,12 +44,12 @@ sudo ./emba.sh -l ./log -f /firmware -D
 - You can specify some [arguments](https://github.com/e-m-b-a/emba/wiki/Usage#arguments).
 
 Limitations:
-- *CWE-Checker* and *FACT-extractor* are currently not included in the docker container
+- *CWE-Checker* and *FACT-extractor* are currently used as separate docker containers (see https://github.com/e-m-b-a/emba/issues/70)
 - *CVE-Search* needs the database exposed by the host
 
 ## Arguments
 
-Print these arguments with 
+Print the possible command line options with 
 ```console
 ./emba.sh -h
 ```
