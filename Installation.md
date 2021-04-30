@@ -1,6 +1,6 @@
-We strongly recommend that you run *emba* inside a virtual machine, because this software is in alpha state and we cannot guarantee that *emba* will not be responsible for possible data loss or other malfunctions on your system. If you use *emba* with *Docker* (`-D`) switch, then you should be able to forego the VM (but no guarantee!)
+We strongly recommend that you run *emba* inside a virtual machine, because this software is in alpha state and we cannot guarantee that *emba* will not fail or causes loss of data or other malfunctions on your system. If you use *emba* with *Docker* (`-D`) switch, then you should be able to forego the VM (but no guarantee!)
 
-*Emba* can be executed in two ways, one classic and one with *Docker*. In the classic variant, *emba* runs and all modules on the host and the dependencies of *emba* must be installed on it. With the second variant with *Docker*, only *Docker* needs to be installed on the host and *emba* installs everything necessary in the *Docker* container itself during the first run.
+*Emba* can be executed in two ways, one classic and one with *Docker*. In the classic variant, *emba* and all modules are executed directlry without any protection on the host and the dependencies of *emba* must be installed on it (This is typically used during developing tasks). With the second variant with *Docker*, only *Docker* needs to be installed on the host and *emba* installs everything necessary in the *Docker* container itself during the first run.
 
 ## Classic installation
 
@@ -9,9 +9,9 @@ To install all necessary applications on the host for *emba*, you only have to r
 sudo ./installer.sh
 ```  
    
-You can use the `-F` switch with the installer to force the installation of all needed applications. We recommend using this for the initial installation.
+You can use the `-F` switch with the installer to run a typical installation with all needed dependencies. We recommend using this for the initial installation.
 
-To get the full *emba* experience, you have to [install the database for `CVE-Search` manually](#CVE-Search-installation).
+~~To get the full *emba* experience, you have to [install the database for `CVE-Search` manually](#CVE-Search-installation).~~
 
 ## *Docker* installation 
 
@@ -19,7 +19,7 @@ To get the full *emba* experience, you have to [install the database for `CVE-Se
 ```
 sudo ./installer.sh -d
 ```
-on your system and then you can run *emba* with the `-D` switch. During the first run, *emba* then builds the *Docker* container and installs all the necessary applications in it. Please be patient here, it may take a while.   
+on your system and then you can run *emba* with the `-D` switch. During the first run, *emba* builds the *Docker* container and installs all the necessary applications in it. Please be patient here, it may take a while.   
 
 - To build the *emba* container manually:   
   ```
@@ -27,9 +27,9 @@ on your system and then you can run *emba* with the `-D` switch. During the firs
   ```
   (you can skip this step, then *emba* will build it on its first run)
 
-To get the full *emba* experience, you have to [install the database for *CVE-Search* manually](#CVE-Search-installation). The container accesses the host's database here.
+~~To get the full *emba* experience, you have to [install the database for *CVE-Search* manually](#CVE-Search-installation). The container accesses the host's database here.~~
 
-## *CVE-Search* installation 
+## *CVE-Search* installation (just in case the installer fails)
 
 To be able to use *CVE-Search*, the database with all CVE entries must be installed and populated on the host. If *emba* is run with *Docker*, *CVE-Search* is currently not supported. *CVE-Search* will be installed by the install script, you only have to install the database and populate it.
 This process is currently still manual, the necessary steps are described below:
@@ -69,7 +69,6 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 
 *Emba* uses numerous external tools, which are installed with the install script. The applications that the installer needs to compile, parse or install are not listed here.
 
-- *bc*
 - [*binwalk*](https://github.com/ReFirmLabs/binwalk)
 - [*checksec*](https://github.com/slimm609/checksec.sh)
 - CVE and CVSS databases
@@ -106,6 +105,7 @@ The *emba* installer installs all the necessary external tools for smooth operat
 
 - *awk*
 - *basename*
+- *bc*
 - *cat*
 - *chmod*
 - *chown*
