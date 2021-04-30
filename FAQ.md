@@ -48,7 +48,7 @@ A: It works on my machine!
 
 ### Q: I found a bug in *emba*. How can I report it?
 
-A: Great. Fix it yourself or open an issue [here](https://github.com/e-m-b-a/emba/issues).
+A: Great. Fix it and open a pull request or open an issue [here](https://github.com/e-m-b-a/emba/issues).
 
 ***
 
