@@ -60,7 +60,7 @@ This process is currently still manual, the necessary steps are described below:
   --> This will take >45minutes on a decent machine, please be patient
 - Test *CVE-Search*
   ```
-  ./external/CVE-Search/bin/search.py -p busybox
+  ./external/cve-search/bin/search.py -p busybox
   ```
 
 If there are problems, please check the [documentation of *CVE-Search*](https://CVE-Search.github.io/CVE-Search/) first, before submitting an issue.
