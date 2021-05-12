@@ -16,6 +16,18 @@ A: We only test *emba* on Kali Linux. However, we have heard rumors that *emba* 
 
 ***
 
+### Q: Can I use *emba* to test IoT devices like my D'link router?
+
+A: For sure. Give it a try.
+
+***
+
+### Q: Can I use *emba* to test OT devices?
+
+A: For sure. Give it a try.
+
+***
+
 ### Q: Is there a timeline for the first stable release?
 
 A: Nope.
