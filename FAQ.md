@@ -12,7 +12,7 @@ A: No, only for the emulation and Docker mode (switch `-E` and `-D`).
 
 ### Q: Should I really use the emulation mode of *emba*?
 
-A: No, but it gives you awesome results. Your complete environment could get compromised quite easy with it. So, just use it in docker mode and only in  a secured environment without network access to the world.
+A: No, but it gives awesome results. Your complete environment could get compromised quite easy with it. So, just use it in docker mode and only in  a secured environment without network access to the world.
 
 ***
 
