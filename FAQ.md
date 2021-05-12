@@ -10,6 +10,12 @@ A: No, only for the emulation and Docker mode (switch `-E` and `-D`).
 
 ***
 
+### Q: Should I really use the emulation mode of *emba*?
+
+A: No, but it gives you awesome results. Your complete environment could get compromised quite easy with it. So, just use it in docker mode and only in  a secured environment without network access to the world.
+
+***
+
 ### Q: I have Ubuntu Linux. Can I install *emba* on it?
 
 A: We only test *emba* on Kali Linux. However, we have heard rumors that *emba* runs quite good on a plain Ubuntu. So, give it a try.
