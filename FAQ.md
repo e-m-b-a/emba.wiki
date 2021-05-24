@@ -22,6 +22,12 @@ A: We only test *emba* on Kali Linux. However, we have heard rumors that *emba* 
 
 ***
 
+### Q: There are so many options I can use with emba. What are your typical options running emba?
+
+A: `sudo ./emba.sh -z -s -l ../emba_logs/logs_FIRMWARE_FILE -f ../testimages/FIRMWARE_FILE.bin -t -E -W -D`
+
+***
+
 ### Q: Can I use *emba* to test IoT devices like my D'link router?
 
 A: For sure. Give it a try.
