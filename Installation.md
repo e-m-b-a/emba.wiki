@@ -84,6 +84,7 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 - [*linux-exploit-suggester*](https://github.com/mzet-/linux-exploit-suggester)
 - [*objdump*](https://ftp.gnu.org/gnu/binutils)
 - *php*
+- [*pixd*](https://github.com/FireyFly/pixd)
 - [*pylint*](https://github.com/PyCQA/pylint)
 - *qemu-user-static*
 - [*shellcheck*](https://github.com/koalaman/shellcheck)
