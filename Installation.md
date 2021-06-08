@@ -58,6 +58,12 @@ This process is currently still manual, the necessary steps are described below:
   sudo ./sbin/db_updater.py -c
   ```
   --> This will take >45minutes on a decent machine, please be patient
+
+**NOTE:** On latest tests we had some issues with the database. Quick solution was to drop the datatabase and repopulate it with the following command:
+```
+└─$ sudo ./external/cve-search/sbin/db_updater.py -f
+```
+See also this issue: https://github.com/e-m-b-a/emba/issues/118
 - Test *CVE-Search*
   ```
   ./external/cve-search/bin/search.py -p busybox
