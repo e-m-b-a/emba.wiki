@@ -6,6 +6,7 @@
 ├── documentation/
 ├── helpers/
 ├── modules/
+├── scan-profiles/
 ├── Dockerfile
 ├── README.md
 ├── check_project.sh
@@ -23,6 +24,9 @@ Some scripts with basic functions for *emba*, e.g. colored and uniform output on
 
 #### `modules/`
 All *emba* features are available as separate modules.
+
+#### `scan-profiles/`
+A selection of *emba* scan profiles. [Learn here how to use them.](https://github.com/e-m-b-a/emba/wiki/usage#profiles)
 
 #### `emba.sh`
 Main script of *emba*: [Usage](https://github.com/e-m-b-a/emba/wiki/usage).
@@ -51,9 +55,13 @@ S42_example_module() {
   module_title "Example module"
 
   [...]
+
+  # Ends module and saves status into log - $COUNT_FINDINGS has to be replaced by a number of your findings. 
+  # If your module didn't found something, then it isn't needed to be generated in the final report
+  module_end_log "${FUNCNAME[0]}" "${#COUNT_FINDINGS[@]}"
 }
 ```
 
-The function that calls `module_log_init()` and` module_title()` must have the same name as the file itself (without the file extension). In addition, the categorization, e.g. `S42_`, must be correct. *Emba* has its modules divided into three groups, you can find out more on the [feature page](https://github.com/e-m-b-a/emba/wiki/Feature-overview).
+The function that calls `module_log_init()`, `module_title()` and `module_end_log()` are required. 
 
 If you just want to test something and don't want to write a completely new module: Just add your command to [`X150_user_checks.sh`](https://github.com/e-m-b-a/emba/blob/master/modules/X150_user_check.sh) and change the leading `X` to an `S`.
