@@ -1,5 +1,6 @@
 - **[Home](https://github.com/e-m-b-a/emba/wiki)**
   - **[Motivation](https://github.com/e-m-b-a/emba/wiki#motivation)**
+  - **[Publications](https://github.com/e-m-b-a/emba/wiki#publications)**
 - **[Feature overview](https://github.com/e-m-b-a/emba/wiki/Feature-overview)**
   - **[OS-Support](https://github.com/e-m-b-a/emba/wiki/OS-support)**
   - **[Emulator](https://github.com/e-m-b-a/emba/wiki/Emulator)**
