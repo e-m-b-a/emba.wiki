@@ -7,6 +7,7 @@
   - **[Aggregator](https://github.com/e-m-b-a/emba/wiki/Aggregator)**
 - **[FAQ](https://github.com/e-m-b-a/emba/wiki/FAQ)**
 - **[Installation](https://github.com/e-m-b-a/emba/wiki/Installation)**
+  - **[Prerequisites](https://github.com/e-m-b-a/emba/wiki/Installation#prerequisites)**
   - **[Classic](https://github.com/e-m-b-a/emba/wiki/Installation#classic-installation)**
   - **[Docker](https://github.com/e-m-b-a/emba/wiki/Installation#docker-installation)**
   - **[CVE-Search](https://github.com/e-m-b-a/emba/wiki/Installation#cve-search-installation)**
