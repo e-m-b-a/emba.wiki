@@ -4,7 +4,7 @@ We strongly recommend that you run *emba* inside a virtual machine, because this
 
 ## Prerequisites
 
-Emba is using a lot of other tools in the background. The needed system resources depend a lot on the firmware you are going to analyse. Usually emba runs quite smooth on the following environment:
+Emba is using a lot of other tools in the background. The needed system resources depend a lot on the firmware you are going to analyse. Usually emba runs quite smooth in the following environment:
 * Vmware running Kali Linux
 * RAM: 8GB-16GB
 * Processors: 4-8 CPUs
