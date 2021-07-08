@@ -72,6 +72,7 @@ This process is currently still manual, the necessary steps are described below:
 └─$ sudo ./external/cve-search/sbin/db_updater.py -f
 ```
 See also this issue: https://github.com/e-m-b-a/emba/issues/118
+
 **NOTE:** There were some memory issues on systems with less than 4GB of memory. See also this issue: https://github.com/e-m-b-a/emba/issues/118#issuecomment-876202630
 - Test *CVE-Search*
   ```
