@@ -2,6 +2,14 @@ We strongly recommend that you run *emba* inside a virtual machine, because this
 
 *Emba* can be executed in two ways, one classic and one with *Docker*. In the classic variant, *emba* and all modules are executed directlry without any protection on the host and the dependencies of *emba* must be installed on it (This is typically used during developing tasks). With the second variant with *Docker*, only *Docker* needs to be installed on the host and *emba* installs everything necessary in the *Docker* container itself during the first run.
 
+## Prerequisites
+
+Emba is using a lot of other tools in the background. The needed system resources depend a lot on the firmware you are going to analyse. Usually emba runs quite smooth on the following environment:
+* Vmware running Kali Linux
+* RAM: 8GB-16GB
+* Processors: 4-8 CPUs
+* Hard disk: 20GB-100GB
+
 ## Classic installation
 
 To install all necessary applications on the host for *emba*, you only have to run the install script with root permissions:   
