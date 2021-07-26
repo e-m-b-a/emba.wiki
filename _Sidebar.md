@@ -18,7 +18,7 @@
   - **[Classic](https://github.com/e-m-b-a/emba/wiki/Usage#classic)**
   - **[Docker](https://github.com/e-m-b-a/emba/wiki/Usage#docker)**
   - **[Arguments](https://github.com/e-m-b-a/emba/wiki/Usage#arguments)**
-  - **[Live system](https://github.com/e-m-b-a/emba/wiki/Usage#live-systems)**
+  - **[Live system](https://github.com/e-m-b-a/emba/wiki/Usage#live-systems-not-officially-supported)**
 - **[Development](https://github.com/e-m-b-a/emba/wiki/Development)**
   - **[Structure](https://github.com/e-m-b-a/emba/wiki/Development#structure-of-emba)**
   - **[Modules](https://github.com/e-m-b-a/emba/wiki/Development#development-of-modules)**
