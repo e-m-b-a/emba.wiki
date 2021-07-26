@@ -5,13 +5,16 @@ It's quite difficult to summarize all the features of *emba*, simply because the
 - **P02 Binary firmware file analyzer**   
 Gives some very basic information about the provided firmware binary.
 
+- **P03 Firmware VirusTotal check**   
+If activated, it uploads the firmware to (virustotal.com)[https://virustotal.com] (VT). To use this tool, you have to add a VT key in the config file `./config/vt_api_key.txt`. This key is avilable via your VT profile.
+
 - **P05 Binary firmware extractor**   
 Analyzes firmware with [*binwalk*](https://github.com/ReFirmLabs/binwalk), checks entropy and extracts firmware to the log directory. If *binwalk* fails to extract the firmware, it will be extracted with [*FACT-extractor*](https://github.com/fkie-cad/fact_extractor).
 
 - **P07 Binary firmware basic analyzer**   
 Identifies the operating system. Currently, it tries to identify *VxWorks*, *eCos*, *Adonis*, *Siprotec*, *yC/OS*, and *Linux*. If no *Linux* operating system is found, then it also tries to identify the target architecture (currently with *binwalk* only). On a *Linux* operating system this will be skipped and the core modules will take this task.
 
-#### Core modules: These are the core modules of *emba*. This includes checks for possible vulnerabilities, hardening measures or just interesting details of the firmware. These modules are currently optimized for *Linux* systems. For other operating systems (without a Linux-like structure) the RTOS (R**) modules are in place.
+#### Core modules: These are the core modules of *emba*. This includes checks for possible vulnerabilities, hardening measures or just interesting details of the firmware. These modules are currently optimized for *Linux* systems.
 
 - **S05 Firmware and testing details**   
 Counts the number of files and executables in firmware and stores the firmware structure in the log files.
@@ -19,11 +22,13 @@ It also searches through possible release files `config/release_files.cfg` for o
 
 - **S09 Binary firmware version detection**   
 Iterates through a list with version identifiers (e.g. `busybox:binary:"BusyBox\ v[0-9]\.[0-9][0-9]\.[0-9]\ .*\ multi-call\ binary"`
-) of all binaries and checks if these fit on a binary in the firmware. It is similar to module `R09` for non-Linux operating systems.
+) of all binaries and checks if these fit on a binary in the firmware.
 
 - **S10 Check binaries**   
-This module was the first module that existed in *emba*. The main idea was to identify the binaries that were using weak functions and to establish a ranking of areas to look at first.    
-It iterates through all executables and searches with [*objdump*](https://sourceware.org/binutils/docs/binutils/objdump.html) for interesting functions like `strcpy` (defined in `helpers.cfg`). It also looks for protection mechanisms in the binaries via [*checksec*](https://github.com/slimm609/checksec.sh).   
+This module was the first module that existed in *emba* (combined with S11). The main idea is to identify the binaries that were using interesting and weak functions and to establish a ranking of areas to look at first.
+
+- **S11 Weak function check**
+This module was the first module that existed in *emba* (combined with S10). It iterates through all executables and searches with [*objdump*](https://sourceware.org/binutils/docs/binutils/objdump.html) for interesting functions like `strcpy` (defined in `helpers.cfg`). It also looks for protection mechanisms in the binaries via [*checksec*](https://github.com/slimm609/checksec.sh).
 
 - **S15 Check bootloader and system startup**   
 Scans for device tree blobs, bootloader and startup files and checks for the default runlevel.
@@ -88,11 +93,11 @@ Looks for web-based files in folders like `www` and searches for very basic code
 - **S103 Deep analysis of files for patterns**   
 Searches for files with a specified string pattern inside.
 
-- **S105 Deep analysis of files for private keys**   
+- **S106 Deep analysis of files for private keys**   
 Searches for files with a private key inside.
 
-- **S108 Check the firmware files against a common dictionary of conventional Linux files**   
-Examines all files of firmware against a database of ordinary Linux files (extracted from freshly installed distributions).
+- **S107 Deep analysis of files for password hashes**   
+Searches for files with a password hashes inside.
 
 - **S110 Check for code patterns with *yara***   
 Checks files with [*yara*](https://virustotal.github.io/yara/) for suspicious patterns.
@@ -103,11 +108,6 @@ Emulates executables from the firmware with [*qemu*](https://www.qemu.org) to ge
 
 - **S120 Check binaries with *cwe-checker***  
 Runs a *Docker* container with [*cwe-checker*](https://github.com/fkie-cad/cwe_checker) to check binary for common bug classes such as vicious functions or integer overflows. As the runtime is quite long, it needs to be activated separately via `-c` switch.
-
-#### Also core modules: These are the core modules of *emba*, but this time for non-Linux firmware. 
-
-- **R09 Binary firmware versions detection**   
-Searches for version strings in the extracted firmware, but this time without the *strict* version detail database, to avoid false positives.
 
 #### Finishing modules: These modules are the last ones in an *emba* run. They are used for summarizing and presenting an overview of the results of previous modules.   
 
