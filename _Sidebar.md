@@ -5,6 +5,7 @@
   - **[OS-Support](https://github.com/e-m-b-a/emba/wiki/OS-support)**
   - **[Emulator](https://github.com/e-m-b-a/emba/wiki/Emulator)**
   - **[Aggregator](https://github.com/e-m-b-a/emba/wiki/Aggregator)**
+  - **[Web report](https://github.com/e-m-b-a/emba/wiki/Web-report)**
 - **[FAQ](https://github.com/e-m-b-a/emba/wiki/FAQ)**
 - **[Installation](https://github.com/e-m-b-a/emba/wiki/Installation)**
   - **[Prerequisites](https://github.com/e-m-b-a/emba/wiki/Installation#prerequisites)**
