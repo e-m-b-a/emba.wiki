@@ -22,3 +22,4 @@
 - **[Development](https://github.com/e-m-b-a/emba/wiki/Development)**
   - **[Structure](https://github.com/e-m-b-a/emba/wiki/Development#structure-of-emba)**
   - **[Modules](https://github.com/e-m-b-a/emba/wiki/Development#development-of-modules)**
+- **[EMBArk enterprise environment](https://github.com/e-m-b-a/embark)**
