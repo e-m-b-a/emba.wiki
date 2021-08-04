@@ -69,6 +69,7 @@ This process is currently still manual, the necessary steps are described below:
 
 **NOTE:** On latest tests we had some issues with the database. Quick solution was to drop the datatabase and repopulate it with the following command:
 ```
+└─$ sudo /etc/init.d/redis-server restart
 └─$ sudo ./external/cve-search/sbin/db_updater.py -f
 ```
 See also this issue: https://github.com/e-m-b-a/emba/issues/118
