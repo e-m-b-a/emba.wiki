@@ -7,7 +7,6 @@
   - **[Emulator](https://github.com/e-m-b-a/emba/wiki/Emulator)**
   - **[Aggregator](https://github.com/e-m-b-a/emba/wiki/Aggregator)**
   - **[Web report](https://github.com/e-m-b-a/emba/wiki/Web-report)**
-- **[FAQ](https://github.com/e-m-b-a/emba/wiki/FAQ)**
 - **[Installation](https://github.com/e-m-b-a/emba/wiki/Installation)**
   - **[Prerequisites](https://github.com/e-m-b-a/emba/wiki/Installation#prerequisites)**
   - **[Classic](https://github.com/e-m-b-a/emba/wiki/Installation#classic-installation)**
@@ -23,4 +22,5 @@
 - **[Development](https://github.com/e-m-b-a/emba/wiki/Development)**
   - **[Structure](https://github.com/e-m-b-a/emba/wiki/Development#structure-of-emba)**
   - **[Modules](https://github.com/e-m-b-a/emba/wiki/Development#development-of-modules)**
+- **[FAQ](https://github.com/e-m-b-a/emba/wiki/FAQ)**
 - **[EMBArk enterprise environment](https://github.com/e-m-b-a/embark)**
