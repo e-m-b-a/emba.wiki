@@ -6,3 +6,4 @@
 * https://www.youtube.com/watch?v=8FeSpuRXvYA
 * https://github.com/fkie-cad/awesome-embedded-and-iot-security
 * https://project-awesome.org/fkie-cad/awesome-embedded-and-iot-security
+* https://pythonawesome.com/embark-the-firmware-security-scanning-environment/
