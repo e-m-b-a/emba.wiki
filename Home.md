@@ -1,8 +1,8 @@
+## Welcome to the *emba* wiki!
+
 <p align="center">
   <img src="https://github.com/e-m-b-a/emba/blob/master/helpers/emba.svg" width="200"/>
 </p>
-
-## Welcome to the *emba* wiki!
 
 To find out more about the individual functions of emba, installation instructions or user instructions, use the wiki menu on this page. If you still have questions, then open an [issue](https://github.com/e-m-b-a/emba/issues) with the label `Question`.
 
