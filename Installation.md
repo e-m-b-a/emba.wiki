@@ -1,6 +1,6 @@
-We strongly recommend that you run *emba* inside a virtual machine, because this software is in alpha state and we cannot guarantee that *emba* will not fail or causes loss of data or other malfunctions on your system. If you use *emba* with *Docker* (`-D`) switch, then you should be able to forego the VM (but no guarantee!)
+We strongly recommend that you run *emba* inside a virtual machine and use the default docker mode. Do not use *emba* in *developer* mode (`-D`) as it will execute code (e.g. s115 module) and harm your host system!
 
-*Emba* can be executed in two ways, one classic and one with *Docker*. In the classic variant, *emba* and all modules are executed directlry without any protection on the host and the dependencies of *emba* must be installed on it (This is typically used during developing tasks). With the second variant with *Docker*, only *Docker* needs to be installed on the host and *emba* installs everything necessary in the *Docker* container itself during the first run.
+*Emba* can be executed in two ways, one classic and developer mode. In the classic variant, *emba* and all modules are executed inside the docker container. The developer mode is typically used during developing tasks and should not be used on regular basis. The default variant with *Docker*, only *Docker* needs to be installed on the host and *emba* installs everything necessary in the *Docker* container itself during the first run.
 
 ## Prerequisites
 
