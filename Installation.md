@@ -18,7 +18,7 @@ To install all necessary applications on the host for *emba*, you only have to r
 sudo ./installer.sh
 ```  
    
-You can use the `-d` switch with the installer to run a typical installation. This will install needed dependencies (e.g. cve-search) on the host. Additionally it will download the emba docker image. We recommend using this for the initial installation.
+You should use the `-d` switch with the installer to run a typical installation. This will install needed dependencies (e.g. cve-search) on the host. Additionally it will download the emba docker image. We recommend using this for the initial installation.
 
 ~~To get the full *emba* experience, you have to [install the database for `CVE-Search` manually](#CVE-Search-installation).~~
 
