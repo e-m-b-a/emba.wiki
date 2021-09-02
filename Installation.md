@@ -17,11 +17,11 @@ To install all necessary applications on the host for *emba*, you only have to r
 sudo ./installer.sh
 ```  
    
-You can use the `-F` switch with the installer to run a typical installation with all needed dependencies. We recommend using this for the initial installation.
+You can use the `-D` switch with the installer to run a typical installation. This will install all needed dependencies (e.g. cve-search) on the host. Additionally it will download the emba docker image. We recommend using this for the initial installation.
 
 ~~To get the full *emba* experience, you have to [install the database for `CVE-Search` manually](#CVE-Search-installation).~~
 
-## *Docker* installation 
+## *Docker* installation (default installation mode)
 
 *Emba* can also be used with *Docker*, and therefore is very easy to maintain. You only have to install *Docker* in combination with some external images. To get these, you just have to run the installer with the `-d` switch. It will install only all needed dependencies, to run emba inside of *Docker*.
 ```
@@ -33,7 +33,7 @@ on your system and then you can run *emba* with the `-D` switch. During the firs
   ```
   docker-compose build emba
   ```
-  (you can skip this step, then *emba* will build it on its first run)
+  (you can skip this step, then *emba* download a fresh docker image on its first run)
 
 ~~To get the full *emba* experience, you have to [install the database for *CVE-Search* manually](#CVE-Search-installation). The container accesses the host's database here.~~
 
