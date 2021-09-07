@@ -1,11 +1,11 @@
-We strongly recommend that you run *emba* inside a virtual machine and use the default docker mode. \
-**WARNING: Do not use *emba* in *developer* mode (`-D`) as it will execute code (e.g. s115 module) and harm your host system!**
+We strongly recommend that you run *EMBA* inside a virtual machine and use the default docker mode. \
+**WARNING: Do not use *EMBA* in *developer* mode (`-D`) as it will execute code (e.g. s115 module) and harm your host system!**
 
-*Emba* can be executed in two ways, the classic and developer mode. In the classic variant, *emba* and all modules are executed inside the docker container. The developer mode is typically used during developing tasks and should not be used on regular basis. The default variant with *Docker*, only *Docker* needs to be installed on the host and *emba* installs everything necessary in the *Docker* container itself during the first run.
+*EMBA* can be executed in two ways, the classic and developer mode. In the classic variant, *EMBA* and all modules are executed inside the docker container. The developer mode is typically used during developing tasks and should not be used on regular basis. The default variant with *Docker*, only *Docker* and *cve-search* needs to be installed on the host and *EMBA* installs everything necessary in the *Docker* container itself during the first run.
 
 ## Prerequisites
 
-Emba is using a lot of other tools in the background. The needed system resources depend a lot on the firmware you are going to analyse. Usually emba runs quite smooth in the following environment:
+EMBA is using a lot of other tools in the background. The needed system resources depend a lot on the firmware you are going to analyse. Usually EMBA runs quite smooth in the following environment:
 * VMware running Kali Linux
 * RAM: 8GB-16GB
 * Processors: 4-8 CPUs
@@ -13,34 +13,34 @@ Emba is using a lot of other tools in the background. The needed system resource
 
 ## Classic installation
 
-To install all necessary applications on the host for *emba*, you only have to run the install script with root permissions:   
+To install all necessary applications on the host for *EMBA*, you only have to run the install script with root permissions:   
 ```
-sudo ./installer.sh
+sudo ./installer.sh -d
 ```  
    
-You should use the `-d` switch with the installer to run a typical installation. This will install needed dependencies (e.g. cve-search) on the host. Additionally it will download the emba docker image. We recommend using this for the initial installation.
+You should use the `-d` switch with the installer to run a typical installation. This will install needed dependencies (e.g. cve-search) on the host. Additionally it will download the EMBA docker image. We recommend using this for the initial installation.
 
-~~To get the full *emba* experience, you have to [install the database for `CVE-Search` manually](#CVE-Search-installation).~~
+~~To get the full *EMBA* experience, you have to [install the database for `CVE-Search` manually](#CVE-Search-installation).~~
 
 ## *Docker* installation (default installation mode)
 
-*Emba* can also be used with *Docker*, and therefore is very easy to maintain. You only have to install *Docker* in combination with some external images. To get these, you just have to run the installer with the `-d` switch. It will install only all needed dependencies, to run emba inside of *Docker*.
+*EMBA* can also be used with *Docker*, and therefore is very easy to maintain. You only have to install *Docker* in combination with some external images. To get these, you just have to run the installer with the `-d` switch. It will install only all needed dependencies, to run emba inside of *Docker*.
 ```
 sudo ./installer.sh -d
 ```
-on your system and then you can run *emba* with the `-D` switch. During the first run, *emba* builds the *Docker* container and installs all the necessary applications in it. Please be patient here, it may take a while.   
+on your system and then you can run *EMBA* with the `-D` switch. During the first run, *emba* builds the *Docker* container and installs all the necessary applications in it. Please be patient here, it may take a while.   
 
-- To build the *emba* container manually:   
+- To build the *EMBA* container manually:   
   ```
   docker-compose build emba
   ```
   (you can skip this step, then *emba* download a fresh docker image on its first run)
 
-~~To get the full *emba* experience, you have to [install the database for *CVE-Search* manually](#CVE-Search-installation). The container accesses the host's database here.~~
+~~To get the full *EMBA* experience, you have to [install the database for *CVE-Search* manually](#CVE-Search-installation). The container accesses the host's database here.~~
 
 ## *CVE-Search* installation (just in case the installer fails)
 
-To be able to use *CVE-Search*, the database with all CVE entries must be installed and populated on the host. If *emba* is run with *Docker*, *CVE-Search* is currently not supported. *CVE-Search* will be installed by the install script, you only have to install the database and populate it.
+To be able to use *CVE-Search*, the database with all CVE entries must be installed and populated on the host. If *EMBA* is run with *Docker*, *CVE-Search* is currently not supported. *CVE-Search* will be installed by the install script, you only have to install the database and populate it.
 This process is currently still manual, the necessary steps are described below:
      
 - Install [*mongoDB*](https://www.mongodb.com/de):
