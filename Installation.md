@@ -95,17 +95,23 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 - [*CVE-Search*](https://github.com/CVE-Search/CVE-Search)
 - [*CVE-Searchsploit*](https://github.com/andreafioraldi/cve_searchsploit)
 - [*cwe-checker*](https://github.com/fkie-cad/cwe_checker)
-- *docker-compose*
-- *docker.io*
+  - *RUST*
+  - *GHIDRA*
+  - *OpenJDK*
+- *Docker*
+  - *docker-compose*
+  - *docker.io*
 - [*FACT extractor*](https://github.com/fkie-cad/fact_extractor)
 - *fdtdump* (device-tree-compiler)
 - [*linux-exploit-suggester*](https://github.com/mzet-/linux-exploit-suggester)
+- *OpenSSL*
 - [*objdump*](https://ftp.gnu.org/gnu/binutils)
 - *php*
 - [*pixd*](https://github.com/FireyFly/pixd)
 - [*pylint*](https://github.com/PyCQA/pylint)
 - *qemu-user-static*
 - [*shellcheck*](https://github.com/koalaman/shellcheck)
+- *sshdcc*
 - *tree*
 - *unzip*
 - [*sudo parser*](https://github.com/CiscoCXSecurity/sudo-parser)
