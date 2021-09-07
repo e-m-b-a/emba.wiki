@@ -171,4 +171,4 @@ The *emba* installer installs all the necessary external tools for smooth operat
 - *unzip*
 - *wc*
 
-##### It is possible that some tools used in *emba* have been forgotten and are not listed.
+##### It is possible that some tools used in *emba* have been forgotten and are not listed. If so, we are really sorry! Please send us a note and we will fix it.
