@@ -1,17 +1,24 @@
-It's quite difficult to summarize all the features of *emba*, simply because there are too many of them. Therefore, all modules (which are the core of *emba*) will be listed in the correct order of execution and briefly described. All external tools that *emba* uses are linked to their source.
+It's quite difficult to summarize all the features of *EMBA*, simply because there are too many of them. Therefore, all modules (which are the core of *EMBA*) will be listed in the correct order of execution and briefly described. All external tools that *EMBA* uses are linked to their source.
 
-#### Pre-modules: These will be loaded and called before everything else, but only if the provided firmware is a file (if it is a directory, *emba* assumes the firmware is already extracted and starts with the core modules, which are listed below). Their primary task is to extract firmware out of files/archives and to search for basic information, such as first indicators of the used operating system. If the firmware is already extracted, *emba*  will skip these modules.   
+#### Pre-modules: These will be loaded and called before everything else, but only if the provided firmware is a file (if it is a directory, *EMBA* assumes the firmware is already extracted and starts with the core modules, which are listed below). Their primary task is to extract firmware out of files/archives and to search for basic information, such as first indicators of the used operating system. If the firmware is already extracted, *EMBA*  will skip these modules.   
 
-- **P02 Binary firmware file analyzer**   
-Gives some very basic information about the provided firmware binary.
+- **P02 Basic binary firmware analyzer**   
+Gives some very basic information about the provided firmware binary. The main tasks currently are:
+  * Entropy test with `ent`
+  * Check the firmware with the `file` command
+  * Performs a `ls -h` on the firmware
+  * Does some visualisation via pixd
 
 - **P03 Firmware VirusTotal check**   
 If activated, it uploads the firmware to (virustotal.com)[https://virustotal.com] (VT). To use this tool, you have to add a VT key in the config file `./config/vt_api_key.txt`. This key is avilable via your VT profile.
 
-- **P05 Binary firmware extractor**   
-Analyzes firmware with [*binwalk*](https://github.com/ReFirmLabs/binwalk), checks entropy and extracts firmware to the log directory. If *binwalk* fails to extract the firmware, it will be extracted with [*FACT-extractor*](https://github.com/fkie-cad/fact_extractor).
+- **P10 VMDK extractor**
+If *EMBA* was able to identify a VMDK image it tries to mount it via `guestmount`. If this mount was successful, the content will get copied to the firmware directory in the *EMBA* log directory for further analysis.
 
-- **P07 Binary firmware basic analyzer**   
+- **P20 Binary firmware extractor**   
+Analyzes firmware with [*binwalk*](https://github.com/ReFirmLabs/binwalk), checks entropy and extracts firmware to the log directory. If *binwalk* fails to extract a Linux filesystem, a second run will be performed with [*FACT-extractor*](https://github.com/fkie-cad/fact_extractor). If this also fails *EMBA* tries to extract every available file with *binwalk* - we call this deep extraction.
+
+- **P70 Binary firmware basic analyzer**   
 Identifies the operating system. Currently, it tries to identify *VxWorks*, *eCos*, *Adonis*, *Siprotec*, *yC/OS*, and *Linux*. If no *Linux* operating system is found, then it also tries to identify the target architecture (currently with *binwalk* only). On a *Linux* operating system this will be skipped and the core modules will take this task.
 
 #### Core modules: These are the core modules of *emba*. This includes checks for possible vulnerabilities, hardening measures or just interesting details of the firmware. These modules are currently optimized for *Linux* systems.
