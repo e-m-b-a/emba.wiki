@@ -128,11 +128,11 @@ Generates the final summary and report of the complete *emba* run.
 
 # Screenshots of some *emba* features
 
-### P07 & S09 Static version detection
+### S09 Static version detection
 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_static_version_detection.png)
 
-### P02 & P05 Firmware extraction via *binwalk*
+### P20 Firmware extraction via *binwalk*
 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_binwalker.png)
 
@@ -140,7 +140,7 @@ Generates the final summary and report of the complete *emba* run.
 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_04.png)
 
-### S10 Identification of potential weak binary functions
+### S11 Identification of potential weak binary functions
 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_03.png)
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/top10-strcpy.png)
@@ -153,7 +153,7 @@ Generates the final summary and report of the complete *emba* run.
 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_emulator-results.png)
 
-### F19 CVE detection
+### F19 CVE identification
 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_detected_CVEs.png)
 
@@ -161,6 +161,6 @@ Generates the final summary and report of the complete *emba* run.
 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_cve_exploits.png)
 
-### F50 Reporter
+### F50 Final aggregator
 
 ![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_reporter.png)
