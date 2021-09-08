@@ -1,16 +1,16 @@
-## Welcome to the *emba* wiki!
+## Welcome to the wiki of *EMBA*
 
 <p align="center">
   <img src="https://github.com/e-m-b-a/emba/blob/master/helpers/emba.svg" width="200"/>
 </p>
 
-To find out more about the individual functions of emba, installation instructions or user instructions, use the wiki menu on this page. If you still have questions, then open an [issue](https://github.com/e-m-b-a/emba/issues) with the label `Question`.
+To find out more about the individual functions of *EMBA*, installation instructions or user instructions, use the wiki menu on this page. If you still have questions, then open an [issue](https://github.com/e-m-b-a/emba/issues) with the label `Question`.
 
 ## Motivation
-There is a wide variety of software available that can analyze Linux firmware, however none of them could fulfill our expectations. Therefore, we combined the best tools into one simple application. The main focus of *emba* is that is to be easy to use, easy to customize and still be able identify all possible weak points. In the beginning of this project, we decided, that *emba* should be able to run with only two parameters: path to your firmware (as binary or already extracted) and path to a directory for the generated log files. Using *emba* should improve your workflow and not take hours to learn how to use. During the development, we added many new features without compromising the simplicity. This is also why we use *bash* and have no plans to rewrite *emba* in another language. As a pentester you use your terminal on a daily basis and are quite skilled with it.
+There is a wide variety of software available that can analyze Linux firmware, however none of them could fulfill our expectations. Therefore, we combined the best tools into one simple application. The main focus of *EMBA* is that is to be easy to use, easy to customize and still be able identify all possible weak points. In the beginning of this project, we decided, that *EMBA* should be able to run with only two parameters: path to your firmware (as binary or already extracted) and path to a directory for the generated log files. Using *EMBA* should improve your workflow and not take hours to learn how to use. During the development, we added many new features without compromising the simplicity. This is also why we use *bash* and have no plans to rewrite *EMBA* in another language. As a pentester you use your terminal on a daily basis and are quite skilled with it.
 
 ## Publications
 - [EMBArk AMOS project presentation (14.07.2021)](https://youtu.be/8FeSpuRXvYA)
 - [How to Search for Vulnerabilities in Embedded Software (03.06.2021)](https://www.apriorit.com/dev-blog/731-embedded-vunerability-search)
-- [Overview of emba on medium.com (24.03.2021)](https://p4cx.medium.com/emba-b370ce503602)
+- [Overview of EMBA on medium.com (24.03.2021)](https://p4cx.medium.com/emba-b370ce503602)
 
