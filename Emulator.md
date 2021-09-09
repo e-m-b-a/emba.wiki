@@ -30,11 +30,11 @@ With the version detection strings from `config/bin_version_strings.cfg`, it is 
   [*] Root directory detection via interpreter ... /LOG_PATH/wrong-root-directory-identified
   [*] Using the following path as emulation root path: /LOG_PATH/wrong-root-directory-identified
   ```
-  If *emba* fails in the detection of the correct root directory, open an issue [here](https://github.com/e-m-b-a/emba/issues).
+  If *EMBA* fails in the detection of the correct root directory, open an issue [here](https://github.com/e-m-b-a/emba/issues).
 
-**Run *emba* with emulation mode activated:**
+**Run *EMBA* with emulation mode activated:**
 
-`sudo ./emba.sh -z -l ./logs_mips_router -f ../testimages/testimages/testimages/MIPS_router -E`
+`sudo ./emba.sh -z -l ./logs_mips_router -f ../testimages/MIPS_router -E`
 
 
 
