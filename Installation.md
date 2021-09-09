@@ -1,7 +1,7 @@
 We strongly recommend that you run *EMBA* inside a virtual machine and use the default docker mode. \
 **WARNING: Do not use *EMBA* in *developer* mode (`-D`) as it will execute code (e.g. s115 module) and harm your host system!**
 
-*EMBA* can be executed in two ways, the classic and developer mode. In the classic variant, *EMBA* and all modules are executed inside the docker container. The developer mode is typically used during developing tasks and should not be used on regular basis. The default variant with *Docker*, only *Docker* and *cve-search* needs to be installed on the host (sudo ./installer.sh -d) and *EMBA* installs everything necessary in the *Docker* container itself during the first run.
+*EMBA* can be executed in two ways, the classic and developer mode. In the classic variant, *EMBA* and all modules are executed inside the docker container. The developer mode is typically used during developing tasks and should not be used on regular basis. The default variant with *Docker*, only *Docker* and *cve-search* needs to be installed on the host (`sudo ./installer.sh -d`) and *EMBA* installs everything necessary in the *Docker* container itself during the first run.
 
 ## Prerequisites
 
