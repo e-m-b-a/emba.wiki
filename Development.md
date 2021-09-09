@@ -1,4 +1,4 @@
-## Structure of *emba*
+## Structure of *EMBA*
 
 ```
 .
@@ -20,31 +20,31 @@
 Configuration files for different modules with file names, regular expressions or paths. These files are very handy, easy to use and they also keep the modules clean.
 
 #### `helpers/`
-Some scripts with basic functions for *emba*, e.g. colored and uniform output on the console or the creation of log files. All modules can access these functions. These are listed and explained in the [template file](https://github.com/e-m-b-a/emba/blob/master/modules/template_module.sh).
+Some scripts with basic functions for *EMBA*, e.g. colored and uniform output on the console or the creation of log files. All modules can access these functions. These are listed and explained in the [template file](https://github.com/e-m-b-a/emba/blob/master/modules/template_module.sh).
 
 #### `modules/`
-All *emba* features are available as separate modules.
+All *EMBA* features are available as separate modules.
 
 #### `scan-profiles/`
-A selection of *emba* scan profiles. [Learn here how to use them.](https://github.com/e-m-b-a/emba/wiki/usage#profiles)
+A selection of *EMBA* scan profiles. [Learn here how to use them.](https://github.com/e-m-b-a/emba/wiki/usage#profiles)
 
 #### `emba.sh`
-Main script of *emba*: [Usage](https://github.com/e-m-b-a/emba/wiki/usage).
+Main script of *EMBA*: [Usage](https://github.com/e-m-b-a/emba/wiki/usage).
 
 #### `check_project.sh`
-Script to run [*ShellCheck*](https://github.com/koalaman/shellcheck) over all shell scripts of *emba*.
+Script to run [*ShellCheck*](https://github.com/koalaman/shellcheck) over all shell scripts of *EMBA*.
 
 #### `installer.sh`
-Install all dependencies of *emba*: [Installation](https://github.com/e-m-b-a/emba/wiki/installation).
+Install all dependencies of *EMBA*: [Installation](https://github.com/e-m-b-a/emba/wiki/installation).
 
 #### `Dockerfile` and `docker-compose.yml`
-*Emba* is able to run itself in a *Docker* container: [*Docker* usage](https://github.com/e-m-b-a/emba/wiki/usage#docker).
+*EMBA* is able to run itself in a *Docker* container: [*Docker* usage](https://github.com/e-m-b-a/emba/wiki/usage#docker).
 
 ---
 
 ## Development of modules
 
-To make the development of new modules as easy as possible, we have packed a [template file](https://github.com/e-m-b-a/emba/blob/master/modules/template_module.sh) into the repository, which contains all possible function calls for *emba*. This file is provided with comments.
+To make the development of new modules as easy as possible, we have packed a [template file](https://github.com/e-m-b-a/emba/blob/master/modules/template_module.sh) into the repository, which contains all possible function calls for *EMBA*. This file is provided with comments.
 
 Mandatory content of a module if it had the file name `S42_example_module()`:
 ```bash
