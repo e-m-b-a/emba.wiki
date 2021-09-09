@@ -5,36 +5,36 @@ We strongly recommend that you run *EMBA* inside a virtual machine and use the d
 
 ## Prerequisites
 
-EMBA is using a lot of other tools in the background. The needed system resources depend a lot on the firmware you are going to analyse. Usually EMBA runs quite smooth in the following environment:
+*EMBA* is using a lot of other tools in the background. The needed system resources depend a lot on the firmware you are going to analyse. Usually *EMBA* runs quite smooth in the following environment:
 * VMware running Kali Linux
 * RAM: 8GB-16GB
 * Processors: 4-8 CPUs
-* Hard disk: 20GB-100GB
+* Hard disk: 30GB-100GB
 
 ## Classic installation
 
-To install all necessary applications on the host for *EMBA*, you only have to run the install script with root permissions:   
+To install the necessary environment, you only have to run the install script with root permissions:   
 ```
 sudo ./installer.sh -d
 ```  
    
-You should use the `-d` switch with the installer to run a typical installation. This will install needed dependencies (e.g. cve-search) on the host. Additionally it will download the EMBA docker image. We recommend using this for the initial installation.
+You should use the `-d` switch with the installer to run a typical installation. This will install needed dependencies (e.g. cve-search) on the host. Additionally it will download the *EMBA* docker image. *We recommend using this for the initial installation.*
 
 ~~To get the full *EMBA* experience, you have to [install the database for `CVE-Search` manually](#CVE-Search-installation).~~
 
 ## *Docker* installation (default installation mode)
 
-*EMBA* can also be used with *Docker*, and therefore is very easy to maintain. You only have to install *Docker* in combination with some external images. To get these, you just have to run the installer with the `-d` switch. It will install only all needed dependencies, to run emba inside of *Docker*.
+The default usage of *EMBA* is with the protection of a *Docker* environment, and therefore is very easy to maintain. You only have to install *Docker*, *cve-search* in combination with the *EMBA* docker image. To get everything installed, just run the installer with the `-d` switch. It will install all needed dependencies, to run *EMBA* inside of *Docker*.
 ```
 sudo ./installer.sh -d
 ```
-on your system and then you can run *EMBA* with the `-D` switch. During the first run, *emba* builds the *Docker* container and installs all the necessary applications in it. Please be patient here, it may take a while.   
+During the first run, *EMBA* checks for updates of the docker iamge and downloads new images automatically. *Please be patient here, it may take a while.*
 
 - To build the *EMBA* container manually:   
   ```
   docker-compose build emba
   ```
-  (you can skip this step, then *emba* download a fresh docker image on its first run)
+  (you can skip this step, then *EMBA* download a fresh docker image on its first run)
 
 ~~To get the full *EMBA* experience, you have to [install the database for *CVE-Search* manually](#CVE-Search-installation). The container accesses the host's database here.~~
 
@@ -85,7 +85,7 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 
 ## Dependencies
 
-*Emba* uses numerous external tools, which are installed with the install script. The applications that the installer needs to compile, parse or install are not listed here.
+*EMBA* uses numerous external tools, which are installed with the installer script. The applications that the installer needs to compile, parse or install are not listed here.
 
 - [*binwalk*](https://github.com/ReFirmLabs/binwalk)
 - [*checksec*](https://github.com/slimm609/checksec.sh)
