@@ -2,7 +2,7 @@
 
 **Warning:** *emba* needs root privileges for running in emulation mode.
 
-The idea behind the emulator is to run the identified binaries with different command line options like `-V`, `-v`, `--version`, `--help` in a simple chroot environment. After the identification of the architecture of a binary, it is possible to choose the right [*qemu*](https://www.qemu.org/) emulator. Afterwards the binary gets executed with the static compiled *qemu* emulator in tracing mode (`--strace`). If there are some files missing, they are searched through the firmware filesystem and copied to the missing location. If nothing is found, then an empty file is created.
+The idea behind the emulator is to run the identified binaries with different command line options like `-V`, `-v`, `--version`, `--help` in a simple chroot environment. After the identification of the binary architecture, it is possible to choose the correct [*qemu*](https://www.qemu.org/) emulator. Afterwards the binary gets executed with the static compiled *qemu* emulator in tracing mode (`--strace`). If there are some files missing, they are searched through the firmware filesystem and copied to the missing location. If nothing is found, then an empty file is created.
 Finally, the binary gets executed in a chroot environment with the right emulator and the generated output is stored in a log file for further processing. 
  
 For example, the output of the binary *busybox* looks like the following:
