@@ -36,14 +36,25 @@ It also searches through possible release files `config/release_files.cfg` for o
 - **S09 Binary firmware version detection**   
 Iterates through all binaries of the firmware and does static version detection. These versions are used from the F19 module to detect outdated software components and the corresponding vulnerabilities (CVE) and possible exploits.
 
+[[images/s09_binare_version_detetection.png]]
+
 - **S10 Check binaries**   
 This module was the first module that existed in *EMBA*. The main idea is to identify the binaries that are using interesting and weak functions (e.g. strcpy) and to establish a ranking of areas to look at first.
+
+[[images/s10_bainries_basic_check.png]]
 
 - **S11 Weak function check**
 This module was the extended S10 module. It iterates through all executables and generates a disassembly with [*objdump*](https://sourceware.org/binutils/docs/binutils/objdump.html). This disassembly is further analysed for interesting functions like `strcpy` (defined in `helpers.cfg`). Additionally it counts these functions and shows which binary uses which function most.
 
+[[images/s11_binaries_weak_func.png]]
+
+[[images/s11_binaries_weak_func2.png]]
+
 - **S12 Binary protection check**
+
 This module checks for protection mechanisms in the identified binaries via [*checksec*](https://github.com/slimm609/checksec.sh).
+
+[[images/s12_binary_protection.png]]
 
 - **S15 Check bootloader and system startup**   
 Scans for device tree blobs, bootloader and startup files and checks for the default runlevel.
