@@ -155,4 +155,8 @@ Aggregates all found version numbers together from S09, S25 and S115 and searche
 
 - **F50 Final aggregator**   
 Generates the final summary and report of the firmware analysis. 
+
+[[images/f50_base_aggregator1.png]]
+[[images/f50_base_aggregator2.png]]
+
 **[Learn more about the aggregator.](https://github.com/e-m-b-a/emba/wiki/Aggregator)**
