@@ -7,7 +7,7 @@ Finally, the binary gets executed in a chroot environment with the right emulato
  
 For example, the output of the binary *busybox* looks like the following:
 
-![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_emulator-busybox.png)
+[[images/s115_busybox.png]]
  
 With the version detection strings from `config/bin_version_strings.cfg`, it is possible to identify different binary versions from the generated log files:
 
