@@ -11,7 +11,7 @@ For example, the output of the binary *busybox* looks like the following:
  
 With the version detection strings from `config/bin_version_strings.cfg`, it is possible to identify different binary versions from the generated log files:
 
-![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_emulator-results.png)
+[[images/s115_usermode_emulator.png]]
  
 **Hint:** If there are some version identification strings missing, it is easy to include them in the `config/bin_version_strings.cfg` configuration file. The next time you run *emba* they will be identified correctly. **Do not forget to make a pull request with the new version identifier.**
 
