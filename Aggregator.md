@@ -2,6 +2,7 @@ The aggregator is part of the finishing modules within *EMBA*. After the firmwar
 
 **Some impressions of the aggregator:**
 
-![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_detected_CVEs.png)
-![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_cve_exploits.png)
-![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_reporter.png)
+[[images/f19_cve_aggregator.png]]
+[[images/f50_base_aggregator1.png]]
+[[images/f50_base_aggregator2.png]]
+
