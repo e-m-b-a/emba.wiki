@@ -9,6 +9,8 @@ Gives some very basic information about the provided firmware binary. The main t
   * Performs a `ls -h` on the firmware
   * Does some visualisation via pixd
 
+[[images/p02-pixd-visualize.png]]
+
 - **P03 Firmware VirusTotal check**   
 If activated, it uploads the firmware to (virustotal.com)[https://virustotal.com] (VT). To use this tool, you have to add a VT key in the config file `./config/vt_api_key.txt`. This key is avilable via your VT profile.
 
@@ -18,8 +20,12 @@ If *EMBA* was able to identify a VMDK image it tries to mount it via `guestmount
 - **P20 Binary firmware extractor**   
 Analyzes firmware with [*binwalk*](https://github.com/ReFirmLabs/binwalk), checks entropy and extracts firmware to the log directory. If *binwalk* fails to extract a Linux filesystem, a second run will be performed with [*FACT-extractor*](https://github.com/fkie-cad/fact_extractor). If this also fails *EMBA* tries to extract every available file with *binwalk* - we call this deep extraction.
 
+[[images/p20-binwalk-extractor.png]]
+
 - **P70 Binary firmware basic analyzer**   
 Identifies the operating system. Currently, it tries to identify *VxWorks*, *eCos*, *Adonis*, *Siprotec*, *yC/OS*, and *Linux*. If no *Linux* operating system is found, then it also tries to identify the target architecture (currently with *binwalk* only). On a *Linux* operating system this will be skipped and the core modules will take this task.
+
+[[images/p70-os_detect-arch_detect.png]]
 
 #### Core modules: These are the core modules of *emba*. This includes checks for possible vulnerabilities, hardening measures or just interesting details of the firmware. These modules are currently optimized for *Linux* systems.
 
@@ -127,42 +133,3 @@ Aggregates all found version numbers together from S09, S25 and S115 and searche
 - **F50 Final aggregator**   
 Generates the final summary and report of the firmware analysis. 
 **[Learn more about the aggregator.](https://github.com/e-m-b-a/emba/wiki/Aggregator)**
-
-# Screenshots of some *EMBA* features
-
-### S09 Static version detection
-
-![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_static_version_detection.png)
-
-### P20 Firmware extraction via *binwalk*
-
-![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_binwalker.png)
-
-### S15 & S20 Analysis of shell scripts via *shellchecker*
-
-![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_04.png)
-
-### S11 Identification of potential weak binary functions
-
-![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_03.png)
-![](https://github.com/e-m-b-a/emba/blob/master/documentation/top10-strcpy.png)
-
-### S25 Identification of the kernel version and possible exploits
-
-![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba-kernel_check.png)
-
-### S115 Version detection of binaries with emulation
-
-![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_emulator-results.png)
-
-### F19 CVE identification
-
-![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_detected_CVEs.png)
-
-### F19 Exploit detection
-
-![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_cve_exploits.png)
-
-### F50 Final aggregator
-
-![](https://github.com/e-m-b-a/emba/blob/master/documentation/emba_reporter.png)
