@@ -7,3 +7,4 @@
 * https://github.com/fkie-cad/awesome-embedded-and-iot-security
 * https://project-awesome.org/fkie-cad/awesome-embedded-and-iot-security
 * https://pythonawesome.com/embark-the-firmware-security-scanning-environment/
+* https://github.com/V33RU/IoTSecurity101#Pentesting-Firmwares-and-emulating-and-analyzing
