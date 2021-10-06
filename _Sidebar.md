@@ -5,6 +5,7 @@
 - **[Feature overview](https://github.com/e-m-b-a/emba/wiki/Feature-overview)**
   - **[OS-Support](https://github.com/e-m-b-a/emba/wiki/OS-support)**
   - **[Usermode emulator](https://github.com/e-m-b-a/emba/wiki/Usermode-Emulator)**
+  - **[Systemmode emulator](https://github.com/e-m-b-a/emba/wiki/Systemmode-Emulator)**
   - **[Aggregator](https://github.com/e-m-b-a/emba/wiki/Aggregator)**
   - **[Web report](https://github.com/e-m-b-a/emba/wiki/Web-report)**
 - **[Installation](https://github.com/e-m-b-a/emba/wiki/Installation)**
