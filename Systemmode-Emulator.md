@@ -9,6 +9,7 @@ Starting with this [Pull request](https://github.com/e-m-b-a/emba/pull/167) EMBA
 
 # Firmware running in system mode emulation
 
+The following firmware images are tested in EMBA with full system emulation. They should work to start testing full system emulation.
 ## Netgear
 * WN604 v3.0.2
 * WN802Tv2 v3.1.1
