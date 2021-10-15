@@ -6,7 +6,7 @@ We strongly recommend that you run *EMBA* inside a virtual machine and use the d
 ## Prerequisites
 
 *EMBA* is using a lot of other tools in the background. The needed system resources depend a lot on the firmware you are going to analyse. Usually *EMBA* runs quite smooth in the following environment:
-* VMware running Kali Linux
+* VMware running a current Kali Linux (currently we test only 2021/03)
 * RAM: 8GB-16GB
 * Processors: 4-8 CPUs
 * Hard disk: 30GB-100GB
