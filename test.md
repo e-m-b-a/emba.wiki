@@ -1,0 +1,1 @@
+[![Tweet](https://img.shields.io/twitter/url.svg?style=social&url=https%3A%2F%2Fgithub.com%2Fe-m-b-a%2Femba)](https://twitter.com/intent/tweet?text=Check%20out%20EMBA%20-%20Firmware%20security%20scanner!%20%E2%9C%A8%20An%20accessible,%20open-source%20markdown%20editor%20for%20any%20user%20E2%9C%A8%20https://github.com/e-m-b-a/emba%20%F0%9F%A4%97)
