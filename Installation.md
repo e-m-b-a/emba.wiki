@@ -102,6 +102,8 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
   - *docker-compose*
   - *docker.io*
 - [*FACT extractor*](https://github.com/fkie-cad/fact_extractor)
+- [*Radare2*](https://github.com/radareorg/radare2)
+- [*Freetz-NG*](https://freetz-ng.github.io/freetz-ng/)
 - *fdtdump* (device-tree-compiler)
 - [*linux-exploit-suggester*](https://github.com/mzet-/linux-exploit-suggester)
 - *OpenSSL*
