@@ -65,3 +65,8 @@ S42_example_module() {
 The function that calls `module_log_init()`, `module_title()` and `module_end_log()` are required. 
 
 If you just want to test something and don't want to write a completely new module: Just add your command to [`X150_user_checks.sh`](https://github.com/e-m-b-a/emba/blob/master/modules/X150_user_check.sh) and change the leading `X` to an `S`.
+
+## Shellcheck
+
+We are using [Shellcheck](https://github.com/koalaman/shellcheck) for checking the code. You can install Shellcheck from the package sources (under Kali). However, it can happen here that it is not the latest version.
+With the automatic workflow on Github, we always test the code with the latest release of Shellcheck. Therefore you have to manually check the version of your installed Shellcheck and update it if necessary. Simply download the latest release [here](https://github.com/koalaman/shellcheck/releases), unzip it and copy over the original Shellcheck file. 
