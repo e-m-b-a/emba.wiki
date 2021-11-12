@@ -88,6 +88,8 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 *EMBA* uses numerous external tools, which are installed with the installer script. The applications that the installer needs to compile, parse or install are not listed here.
 
 - [*binwalk*](https://github.com/ReFirmLabs/binwalk)
+- [*Freetz-NG*](https://freetz-ng.github.io/freetz-ng/)
+- [*FACT extractor*](https://github.com/fkie-cad/fact_extractor)
 - [*checksec*](https://github.com/slimm609/checksec.sh)
 - CVE and CVSS databases
   - [cve.mitre.org database](https://cve.mitre.org)
@@ -101,19 +103,20 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 - *Docker*
   - *docker-compose*
   - *docker.io*
-- [*FACT extractor*](https://github.com/fkie-cad/fact_extractor)
 - [*Radare2*](https://github.com/radareorg/radare2)
-- [*Freetz-NG*](https://freetz-ng.github.io/freetz-ng/)
 - *fdtdump* (device-tree-compiler)
 - [*linux-exploit-suggester*](https://github.com/mzet-/linux-exploit-suggester)
 - *OpenSSL*
+- [*uboot mkimage*](https://www.denx.de/wiki/DULG/UBootInstallTools)
 - [*objdump*](https://ftp.gnu.org/gnu/binutils)
-- *php*
+- ~*php* - optional (replaced by progpilot)~
 - [*pixd*](https://github.com/FireyFly/pixd)
-- [*pylint*](https://github.com/PyCQA/pylint)
+- ~[*pylint*](https://github.com/PyCQA/pylint) - optional (replaced by bandit(https://github.com/PyCQA/bandit))~
+- [*bandit*](https://github.com/PyCQA/bandit)
+- [*progpilot*](https://github.com/designsecurity/progpilot)
 - *qemu-user-static*
 - [*shellcheck*](https://github.com/koalaman/shellcheck)
-- *sshdcc*
+- [*sshdcc*](https://github.com/sektioneins/sshdcc)
 - *tree*
 - *unzip*
 - [*sudo parser*](https://github.com/CiscoCXSecurity/sudo-parser)
