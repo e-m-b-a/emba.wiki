@@ -20,6 +20,9 @@ sudo ./installer.sh -d
    
 You should use the `-d` switch with the installer to run a typical installation. This will install needed dependencies (e.g. cve-search) on the host. Additionally it will download the *EMBA* docker image. *We recommend using this for the initial installation.*
 
+**Good to know:**   
+If you are using an older distribution, it can happen that some of the installed programs (especially docker-compose) in the package sources correspond to an older version than is required for *EMBA*. To work around this potential problem: use a modern Debian derivative or manually update these tools. 
+
 ~~To get the full *EMBA* experience, you have to [install the database for `CVE-Search` manually](#CVE-Search-installation).~~
 
 ## *Docker* installation (default installation mode)
