@@ -59,12 +59,6 @@ A: You can include missing version identifiers in the config (`config/bin_versio
 
 ***
 
-### Q: Ok, I have included some new versions in the config and now what?
-
-A: As the version identifier strings are all different we have to parse it. Go to the modules directory and check the current parsing in the module _F19_cve_aggregator.sh_. If you run into problems, open an issue [here](https://github.com/e-m-b-a/emba/issues).
-
-***
-
 ### Q: Your code is ugly!
 
 A: It works on my machine!
