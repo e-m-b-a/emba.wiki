@@ -125,6 +125,7 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 - *unzip*
 - [*sudo parser*](https://github.com/CiscoCXSecurity/sudo-parser)
 - [*sshdc*](https://github.com/sektioneins/sshdcc)
+- [*STACS - Static Token And Credential Scanner*](https://github.com/stacscan/stacs)
 - [*yara*](https://github.com/virustotal/yara)
 - yara rules:
   - [ahhh/YARA/crypto_signatures.yar](https://raw.githubusercontent.com/ahhh/YARA/master/crypto_signatures.yar)
