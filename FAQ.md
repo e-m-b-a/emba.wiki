@@ -24,8 +24,8 @@ A: We only test *EMBA* on Kali Linux. However, we have heard rumors that *EMBA* 
 
 ### Q: There are so many options I can use with emba. What are your typical options running EMBA?
 
-A: `sudo ./emba.sh -z -s -l ../emba_logs/logs_FIRMWARE_FILE -f ../testimages/FIRMWARE_FILE.bin -t -E -W -D`
-or to keep it simple we can use the following profile:
+A: `sudo ./emba.sh -z -s -l ../emba_logs/logs_FIRMWARE_FILE -f ../testimages/FIRMWARE_FILE.bin -t -E -W -D` \
+or to keep it simple we can use the following profile: \
 A: `sudo ./emba.sh -l ../emba_logs/logs_FIRMWARE_FILE -f ../testimages/FIRMWARE_FILE.bin -p ./scan-profiles/default-scan.emba`
 ***
 
