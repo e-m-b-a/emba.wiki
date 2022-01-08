@@ -9,7 +9,7 @@ We strongly recommend that you run *EMBA* inside a virtual machine and use the d
 * VMware running a current Kali Linux (currently we test only 2021/03)
 * RAM: 8GB-16GB
 * Processors: 4-8 CPUs
-* Hard disk: 30GB-100GB
+* Hard disk: 30GB-100GB of free disk space
 
 ## Classic installation
 
