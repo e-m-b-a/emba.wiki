@@ -88,6 +88,7 @@ Special tests
 Modify output
 -s                Prints only relative paths
 -z                Adds ANSI color codes to log
+-M                MATRIX mode (Warning: CPU intense)
 
 Firmware details
 -X [version]      Firmware version (double quote your input)
