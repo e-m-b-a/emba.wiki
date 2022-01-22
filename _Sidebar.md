@@ -1,28 +1,28 @@
-- **[Home](https://github.com/e-m-b-a/emba/wiki)**
-  - **[Motivation](https://github.com/e-m-b-a/emba/wiki#motivation)**
-  - **[Publications](https://github.com/e-m-b-a/emba/wiki#publications)**
-  - **[Referring sites](https://github.com/e-m-b-a/emba/wiki/Referring-sites)**
-- **[Feature overview](https://github.com/e-m-b-a/emba/wiki/Feature-overview)**
-  - **[OS-Support](https://github.com/e-m-b-a/emba/wiki/OS-support)**
-  - **[Usermode emulator](https://github.com/e-m-b-a/emba/wiki/Usermode-Emulator)**
-  - **[Systemmode emulator](https://github.com/e-m-b-a/emba/wiki/Systemmode-Emulator)**
-  - **[Aggregator](https://github.com/e-m-b-a/emba/wiki/Aggregator)**
-  - **[Web report](https://github.com/e-m-b-a/emba/wiki/Web-report)**
-- **[Installation](https://github.com/e-m-b-a/emba/wiki/Installation)**
-  - **[Prerequisites](https://github.com/e-m-b-a/emba/wiki/Installation#prerequisites)**
-  - **[Classic](https://github.com/e-m-b-a/emba/wiki/Installation#classic-installation)**
-  - **[Docker](https://github.com/e-m-b-a/emba/wiki/Installation#docker-installation)**
-  - **[CVE-Search](https://github.com/e-m-b-a/emba/wiki/Installation#cve-search-installation)**
-  - **[Dependencies](https://github.com/e-m-b-a/emba/wiki/Installation#dependencies)**
-  - **[System tools](https://github.com/e-m-b-a/emba/wiki/Installation#system-tools)**
-- **[Usage](https://github.com/e-m-b-a/emba/wiki/Usage)**
-  - **[Classic](https://github.com/e-m-b-a/emba/wiki/Usage#classic)**
-  - **[Docker](https://github.com/e-m-b-a/emba/wiki/Usage#docker)**
-  - **[Arguments](https://github.com/e-m-b-a/emba/wiki/Usage#arguments)**
-  - **[Live system](https://github.com/e-m-b-a/emba/wiki/Usage#live-systems-not-officially-supported)**
-- **[Development](https://github.com/e-m-b-a/emba/wiki/Development)**
-  - **[Structure](https://github.com/e-m-b-a/emba/wiki/Development#structure-of-emba)**
-  - **[Modules](https://github.com/e-m-b-a/emba/wiki/Development#development-of-modules)**
-  - **[Shellcheck](https://github.com/e-m-b-a/emba/wiki/Development#shellcheck)**
-- **[FAQ](https://github.com/e-m-b-a/emba/wiki/FAQ)**
+- **[Home](home)**
+  - **[Motivation](home#motivation)**
+  - **[Publications](home#publications)**
+  - **[Referring sites](Referring-sites)**
+- **[Feature overview](Feature-overview)**
+  - **[OS-Support](OS-support)**
+  - **[Usermode emulator](Usermode-Emulator)**
+  - **[Systemmode emulator](Systemmode-Emulator)**
+  - **[Aggregator](Aggregator)**
+  - **[Web report](Web-report)**
+- **[Installation](Installation)**
+  - **[Prerequisites](Installation#prerequisites)**
+  - **[Classic](Installation#classic-installation)**
+  - **[Docker](Installation#docker-installation)**
+  - **[CVE-Search](Installation#cve-search-installation)**
+  - **[Dependencies](Installation#dependencies)**
+  - **[System tools](Installation#system-tools)**
+- **[Usage](Usage)**
+  - **[Classic](Usage#classic)**
+  - **[Docker](Usage#docker)**
+  - **[Arguments](Usage#arguments)**
+  - **[Live system](Usage#live-systems-not-officially-supported)**
+- **[Development](Development)**
+  - **[Structure](Development#structure-of-emba)**
+  - **[Modules](Development#development-of-modules)**
+  - **[Shellcheck](Development#shellcheck)**
+- **[FAQ](FAQ)**
 - **[EMBArk enterprise environment](https://github.com/e-m-b-a/embark)**
