@@ -59,6 +59,18 @@ A: You can include missing version identifiers in the config (`config/bin_versio
 
 ***
 
+### Q: Can I install EMBA behind a proxy?
+
+A: See this issue: https://github.com/e-m-b-a/emba/issues/217
+
+***
+
+### Q: Your system requirements are quite high. Can I install EMBA with lower CPU and RAM?
+
+A: You can give it a try. But be warned, EMBA will take a long time for testing firmware. See here: https://github.com/e-m-b-a/emba/issues/118#issuecomment-876202630
+
+***
+
 ### Q: Your code is ugly!
 
 A: It works on my machine!
