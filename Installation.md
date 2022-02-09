@@ -86,6 +86,10 @@ See also this issue: https://github.com/e-m-b-a/emba/issues/118
 
 If there are problems, please check the [documentation of *CVE-Search*](https://CVE-Search.github.io/CVE-Search/) first, before submitting an issue.
 
+## Random installation topics
+
+- [Hints on installation behind a proxy](https://github.com/e-m-b-a/emba/issues/217)
+
 ## Dependencies
 
 *EMBA* uses numerous external tools, which are installed with the installer script. The applications that the installer needs to compile, parse or install are not listed here.
