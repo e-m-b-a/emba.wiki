@@ -89,6 +89,7 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 ## Random installation topics
 
 - [Hints on installation behind a proxy](https://github.com/e-m-b-a/emba/issues/217)
+- [Redis issues on systems with less than 4GB of memory](https://github.com/e-m-b-a/emba/issues/118#issuecomment-876202630)
 
 ## Dependencies
 
