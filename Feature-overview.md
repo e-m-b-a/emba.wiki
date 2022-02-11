@@ -150,7 +150,7 @@ Runs [*cwe-checker*](https://github.com/fkie-cad/cwe_checker) to check binary fo
 
 #### Finishing modules: These modules are the last ones in an *EMBA* run. They are used for summarizing and presenting an overview of the results of previous modules.   
 
-- **F19 Final CVE aggregator**   
+- **F20 Final CVE aggregator**   
 Aggregates all found version numbers together from S09, S25 and S115 and searches with [*cve-search*](https://github.com/cve-search/cve-search) for known vulnerabilities. Finally it checks multiple sources for known exploits that could possible be used against the target system.
 
 [[images/f19_cve_aggregator.png]]
