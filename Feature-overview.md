@@ -1,6 +1,6 @@
 It's quite difficult to summarize all the features of *EMBA*, simply because there are too many of them. Therefore, all modules (which are the core of *EMBA*) will be listed in the correct order of execution and briefly described. All external tools that *EMBA* uses are linked to their source.
 
-#### Pre-modules: These will be loaded and called before everything else, but only if the provided firmware is a file (if it is a directory, *EMBA* assumes the firmware is already extracted and starts with the core modules, which are listed below). Their primary task is to extract firmware out of files/archives and to search for basic information, such as first indicators of the used operating system. If the firmware is already extracted, *EMBA*  will skip these modules.   
+#### Pre-modules: These will be loaded and called before everything else. Their primary task is to extract firmware out of files/archives and to search for basic information, such as first indicators of the used operating system.   
 
 - **P02 Basic binary firmware analyzer**   
 Gives some very basic information about the provided firmware binary. The main tasks currently are:
@@ -26,6 +26,8 @@ Analyzes firmware with [*binwalk*](https://github.com/ReFirmLabs/binwalk), check
 Identifies the operating system. Currently, it tries to identify *VxWorks*, *eCos*, *Adonis*, *Siprotec*, *yC/OS*, and *Linux*. If no *Linux* operating system is found, then it also tries to identify the target architecture (currently with *binwalk* only). On a *Linux* operating system this will be skipped and the core modules will take this task.
 
 [[images/p70-os_detect-arch_detect.png]]
+
+There are multiple other extractor modules for special firmware files available. For example EMBA is able to extract encrypted QNAP firmware images via module P18, ext filesystem images via the module P14 and AVM firmware via the Freetz-NG module P12.
 
 #### Core modules: These are the core modules of *emba*. This includes checks for possible vulnerabilities, hardening measures or just interesting details of the firmware. These modules are currently optimized for *Linux* systems.
 
