@@ -31,7 +31,7 @@ The default usage of *EMBA* is with the protection of a *Docker* environment, an
 ```
 sudo ./installer.sh -d
 ```
-During the first run, *EMBA* checks for updates of the docker iamge and downloads new images automatically. *Please be patient here, it may take a while.*
+During the first run, *EMBA* checks for updates of the docker image and downloads new images automatically. *Please be patient here, it may take a while.*
 
 - To build the *EMBA* container manually:   
   ```
