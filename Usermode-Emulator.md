@@ -1,4 +1,4 @@
-**Warning:** Currently this is an experimental module, and you need to activate it manually with the _-E_ switch.
+**Warning:** As this module executes unknown binaries, it is recommend to only use this module in default (docker) mode. For maximum protection you need to activate it manually with the _-E_ switch.
 
 **Warning:** *EMBA* needs root privileges for running in emulation mode.
 
