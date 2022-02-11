@@ -29,7 +29,7 @@ Identifies the operating system. Currently, it tries to identify *VxWorks*, *eCo
 
 There are multiple other extractor modules for special firmware files available. For example EMBA is able to extract encrypted QNAP firmware images via module P18, ext filesystem images via the module P14 and AVM firmware via the Freetz-NG module P12.
 
-#### Core modules: These are the core modules of *emba*. This includes checks for possible vulnerabilities, hardening measures or just interesting details of the firmware. These modules are currently optimized for *Linux* systems.
+#### Core modules: These are the core modules of *EMBA*. This includes checks for possible vulnerabilities, hardening measures or just interesting details of the firmware. These modules are currently optimized for *Linux* systems.
 
 - **S05 Firmware and testing details**   
 Counts the number of files and executables in firmware and stores the firmware structure in the log files.
@@ -45,18 +45,20 @@ This module was the first module that existed in *EMBA*. The main idea is to ide
 
 [[images/s10_bainries_basic_check.png]]
 
-- **S11 Weak function check**
+- **S12 Binary protection check**
+
+This module checks for protection mechanisms in the identified binaries via [*checksec*](https://github.com/slimm609/checksec.sh).
+
+[[images/s12_binary_protection.png]]
+
+- **S13 Weak function check**
 This module was the extended S10 module. It iterates through all executables and generates a disassembly with [*objdump*](https://sourceware.org/binutils/docs/binutils/objdump.html). This disassembly is further analysed for interesting functions like `strcpy` (defined in `helpers.cfg`). Additionally it counts these functions and shows which binary uses which function most.
 
 [[images/s11_binaries_weak_func.png]]
 
 [[images/s11_binaries_weak_func2.png]]
 
-- **S12 Binary protection check**
-
-This module checks for protection mechanisms in the identified binaries via [*checksec*](https://github.com/slimm609/checksec.sh).
-
-[[images/s12_binary_protection.png]]
+If this module failes using objdump, the module S14 tries to disassemble the binaries with **radare2**.
 
 - **S15 Check bootloader and system startup**   
 Scans for device tree blobs, bootloader and startup files and checks for the default runlevel.
