@@ -20,7 +20,7 @@ Before running *EMBA* make sure that you have [installed](https://github.com/e-m
 
 **Good to know:**
 - `sudo` is necessary for some modules to run properly, e.g. `S115_usermode_emulator.sh`
-- Currently only tested on [*Kali Linux*](https://kali.org/downloads) (2021.02)
+- Currently only tested on [*Kali Linux*](https://kali.org/downloads) (2021.04)
 - *EMBA* needs quite a lot of free disk space for logging
 - *EMBA* currently supports the following architectures: MIPS, ARM, PPC, x86 and x64
 
