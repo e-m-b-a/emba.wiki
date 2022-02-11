@@ -23,6 +23,11 @@ Before running *EMBA* make sure that you have [installed](https://github.com/e-m
 - Currently only tested on [*Kali Linux*](https://kali.org/downloads) (2021.04)
 - *EMBA* needs quite a lot of free disk space for logging
 - *EMBA* currently supports the following architectures: MIPS, ARM, PPC, x86 and x64
+- As *EMBA* supports a lot of parameters we have introduced scan profiles. You can start *EMBA* for example with the following command line:
+  ```console
+  sudo ./emba.sh -l ~/emba_log -f ~/firmware -p ./scan-profiles/default-scan.emba
+  ```
+  This template sets multiple useful options for running *EMBA*
 
 ## Docker
 
