@@ -17,7 +17,7 @@ If activated, it uploads the firmware to (virustotal.com)[https://virustotal.com
 - **P10 VMDK extractor**
 If *EMBA* was able to identify a VMDK image it tries to mount it via `guestmount`. If this mount was successful, the content will get copied to the firmware directory in the *EMBA* log directory for further analysis.
 
-- **P20 Binary firmware extractor**   
+- **P60 Binary firmware extractor**   
 Analyzes firmware with [*binwalk*](https://github.com/ReFirmLabs/binwalk), checks entropy and extracts firmware to the log directory. If *binwalk* fails to extract a Linux filesystem, a second run will be performed with [*FACT-extractor*](https://github.com/fkie-cad/fact_extractor). If this also fails *EMBA* tries to extract every available file with *binwalk* - we call this deep extraction.
 
 [[images/p20-binwalk-extractor.png]]
