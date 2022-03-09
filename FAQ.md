@@ -43,7 +43,7 @@ A: For sure. Give it a try.
 
 ### Q: Is there a timeline for the first stable release?
 
-A: Nope.
+A: We have no timeline but you should check the current EMBA master branch or the current version [here](https://github.com/e-m-b-a/emba/releases)
 
 ***
 
