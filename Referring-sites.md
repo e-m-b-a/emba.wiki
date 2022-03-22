@@ -1,3 +1,4 @@
+* [OWASP Firmware Security Testing Methodology](https://scriptingxss.gitbook.io/firmware-security-testing-methodology/) _[EN]_
 * [embedsysweekly.com newsletter (21.01.2022)](https://embedsysweekly.com/embedded-systems-issue84/) _[EN]_
 * https://www.kitploit.com/2021/01/emba-analyzer-for-linux-based-firmware.html
 * https://securityonline.info/emba-analyzer-for-linux-based-firmware-of-embedded-devices/
