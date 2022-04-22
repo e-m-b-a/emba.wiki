@@ -135,6 +135,7 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 - [*sshdc*](https://github.com/sektioneins/sshdcc)
 - [*STACS - Static Token And Credential Scanner*](https://github.com/stacscan/stacs)
 - [*yara*](https://github.com/virustotal/yara)
+- [*Android payload dumper*](https://github.com/vm03/payload_dumper.git)
 - yara rules:
   - [ahhh/YARA/crypto_signatures.yar](https://raw.githubusercontent.com/ahhh/YARA/master/crypto_signatures.yar)
   - [DiabloHorn/yara4pentesters/juicy_files.txt](https://raw.githubusercontent.com/DiabloHorn/yara4pentesters/master/juicy_files.txt)
