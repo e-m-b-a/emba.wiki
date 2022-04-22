@@ -106,6 +106,7 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 - CVE and CVSS databases
   - [cve.mitre.org database](https://cve.mitre.org)
   - [nvd.nist.gov databases](https://nvd.nist.gov)
+- [*CISA known exploited vulnerabilities catalog*](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
 - [*CVE-Search*](https://github.com/CVE-Search/CVE-Search)
 - [*CVE-Searchsploit*](https://github.com/andreafioraldi/cve_searchsploit)
 - [*cwe-checker*](https://github.com/fkie-cad/cwe_checker)
