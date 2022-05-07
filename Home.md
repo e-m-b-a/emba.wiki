@@ -9,8 +9,9 @@ To find out more about the individual functions of *EMBA*, installation instruct
 ## Motivation
 There is a wide variety of software available that can analyze Linux firmware, however none of them could fulfill our expectations. Therefore, we combined the best tools into one simple application. The main focus of *EMBA* is to be easy to use, easy to customize and still be able to identify all possible weak points. In the beginning of this project, we decided, that *EMBA* should be able to run with only two parameters: path to your firmware (as binary or already extracted) and path to a directory for the generated log files. Using *EMBA* should improve your workflow and not take hours to learn how to use. During the development, we added many new features without compromising the simplicity. This is also why we use *bash* and have no plans to rewrite *EMBA* in another language. As a pentester you use your terminal on a daily basis and are quite skilled with it.
 
-## Publications 
+## Publications and Talks
 - EMBA - Black Hat Asia 2022 (May 2022) [Schedule](https://www.blackhat.com/asia-22/arsenal/schedule/index.html#emba-open-source-firmware-security-testing-26210) _[EN]_
+- EMBA - Talk at the Security Forum 2022 - [Schedule](https://www.securityforum.at/emba-open-source-firmware-security-testing/) _[DE]_
 - EMBA - Talk at the rC3 now/here 2021 (28.12.2021) [Fahrplan](https://cfp.franconian.net/end-of-year-event-2021/talk/NPQKX8/)/[Slides](https://cfp.franconian.net/media/end-of-year-event-2021/submissions/NPQKX8/resources/EMBA-Firmware-analysis-rC3-2021_hE7KV74.pdf) _[DE/EN]_
 - [EMBArk AMOS project presentation (14.07.2021)](https://youtu.be/8FeSpuRXvYA) _[EN]_
 - [How to Search for Vulnerabilities in Embedded Software (03.06.2021)](https://www.apriorit.com/dev-blog/731-embedded-vunerability-search) _[EN]_
