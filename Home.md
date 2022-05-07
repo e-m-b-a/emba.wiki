@@ -1,13 +1,13 @@
 ## Welcome to the wiki of *EMBA*
 
 <p align="center">
-  <img src="https://github.com/e-m-b-a/emba/blob/master/helpers/emba.svg" width="200"/>
+  <img src="https://github.com/e-m-b-a/emba/blob/master/helpers/emba.svg" width="300"/>
 </p>
 
 To find out more about the individual functions of *EMBA*, installation instructions or user instructions, use the wiki menu on this page. If you still have questions, then open an [issue](https://github.com/e-m-b-a/emba/issues) with the label `Question`.
 
 ## Motivation
-There is a wide variety of software available that can analyze Linux firmware, however none of them could fulfill our expectations. Therefore, we combined the best tools into one simple application. The main focus of *EMBA* is to be easy to use, easy to customize and still be able to identify all possible weak points. In the beginning of this project, we decided, that *EMBA* should be able to run with only two parameters: path to your firmware (as binary or already extracted) and path to a directory for the generated log files. Using *EMBA* should improve your workflow and not take hours to learn how to use. During the development, we added many new features without compromising the simplicity. This is also why we use *bash* and have no plans to rewrite *EMBA* in another language. As a pentester you use your terminal on a daily basis and are quite skilled with it.
+There is a wide range of software that can analyze firmware, with a focus on Linux-based firmware, but none of them have lived up to our expectations. That's why we combined the best open-source tools from our community here into one simple application and built a framework for it so that *EMBA* can give you the best result in the end. The main focus of *EMBA* is to be easy to use, easy to customize and still be able to identify all possible weak points. In the beginning of this project, we decided, that *EMBA* should be able to run with as few parameters as possible. Using *EMBA* should improve your workflow and not take hours to learn how to use. During the development, we added many new features without compromising the simplicity. This is also why we use *bash* and have no plans to rewrite *EMBA* in another language. As a pentester, you use your terminal on a daily basis and normally you should find it very easy to adapt and extend *EMBA* to your needs.
 
 ## Publications and Talks
 - EMBA - Talk at the Troopers 2022 (June 2022) [Schedule](https://troopers.de/troopers22/talks/uvev7x/) _[EN]_
