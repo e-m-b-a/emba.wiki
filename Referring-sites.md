@@ -8,3 +8,5 @@
 * [Awesome Embedded and IoT Security list](https://project-awesome.org/fkie-cad/awesome-embedded-and-iot-security) _[EN]_
 * [pythonawesome.com EMBArk](https://pythonawesome.com/embark-the-firmware-security-scanning-environment/) _[EN]_
 * [IoTSecurity101](https://github.com/V33RU/IoTSecurity101#Pentesting-Firmwares-and-emulating-and-analyzing) _[EN]_
+
+##### _[Languages: DE = German / EN = English]_
