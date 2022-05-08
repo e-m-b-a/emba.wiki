@@ -48,7 +48,7 @@ Decrypt and extracts QNAP firmware images with [qnap-utils](https://github.com/m
 Mounts and copies BSD UFS images to you disk.
 
 - **P25 Extracts Android OTA update files**   
-Generates filesystem directory with [payload_dumper](https://github.com/vm03/payload_dumper.git external/payload_dumper)
+Generates filesystem directory with [payload_dumper](https://github.com/vm03/payload_dumper)
 
 - **P60 Binary firmware extractor**   
 Analyzes firmware with [*binwalk*](https://github.com/ReFirmLabs/binwalk), checks entropy and extracts firmware to the log directory. If *binwalk* fails to extract a Linux filesystem, a second run will be performed with [*FACT-extractor*](https://github.com/fkie-cad/fact_extractor). If this also fails *EMBA* tries to extract every available file with *binwalk* - we call this deep extraction.
@@ -63,52 +63,53 @@ Identifies the operating system. Currently, it tries to identify *VxWorks*, *eCo
 
 [[images/p70-os_detect-arch_detect.png]]
 
-There are multiple other extractor modules for special firmware files available. For example EMBA is able to extract encrypted QNAP firmware images via module P18, ext filesystem images via the module P14 and AVM firmware via the Freetz-NG module P12.
-
-#### Core modules: These are the core modules of *EMBA*. This includes checks for possible vulnerabilities, hardening measures or just interesting details of the firmware. These modules are currently optimized for *Linux* systems.
+#### Core modules (S):    
+##### These are the core modules of *EMBA*. This includes checks for possible vulnerabilities, hardening measures or just interesting details of the firmware. These modules are currently optimized for *Linux* systems.
 
 - **S05 Firmware and testing details**   
 Counts the number of files and executables in firmware and stores the firmware structure in the log files.
 It also searches through possible release files `config/release_files.cfg` for operating system identifiers.
 
+- **S06 Linux distribution detection**   
+Checks for typical marker of known distributions like Kali Linux, Debian or OpenWRT. 
+
 - **S09 Binary firmware version detection**   
-Iterates through all binaries of the firmware and does static version detection. These versions are used from the F19 module to detect outdated software components and the corresponding vulnerabilities (CVE) and possible exploits.
+Iterates through all binaries of the firmware and does static version detection. These versions are used from the F20 module to detect outdated software components and the corresponding vulnerabilities (CVE) and possible exploits.
 
 [[images/s09_binare_version_detetection.png]]
 
 - **S10 Check binaries**   
-This module was the first module that existed in *EMBA*. The main idea is to identify the binaries that are using interesting and weak functions (e.g. strcpy) and to establish a ranking of areas to look at first.
-
+This module was the first module that existed in *EMBA*. The main idea is to identify the binaries that are using interesting and weak functions (e.g. strcpy) and to establish a ranking of areas to look at first.   
 [[images/s10_bainries_basic_check.png]]
 
-- **S12 Binary protection check**
-
-This module checks for protection mechanisms in the identified binaries via [*checksec*](https://github.com/slimm609/checksec.sh).
-
+- **S12 Binary protection check**   
+This module checks for protection mechanisms in the identified binaries via [*checksec*](https://github.com/slimm609/checksec.sh).   
 [[images/s12_binary_protection.png]]
 
-- **S13 Weak function check**
-This module was the extended S10 module. It iterates through all executables and generates a disassembly with [*objdump*](https://sourceware.org/binutils/docs/binutils/objdump.html). This disassembly is further analysed for interesting functions like `strcpy` (defined in `helpers.cfg`). Additionally it counts these functions and shows which binary uses which function most.
-
-[[images/s11_binaries_weak_func.png]]
-
-[[images/s11_binaries_weak_func2.png]]
-
+- **S13 Weak function check**   
+This module was the extended S10 module. It iterates through all executables and generates a disassembly with [*objdump*](https://sourceware.org/binutils/docs/binutils/objdump.html). This disassembly is further analysed for interesting functions like `strcpy` (defined in `helpers.cfg`). Additionally it counts these functions and shows which binary uses which function most.   
+[[images/s11_binaries_weak_func.png]]   
+[[images/s11_binaries_weak_func2.png]]   
 If this module failes using objdump, the module S14 tries to disassemble the binaries with **radare2**.
+
+- **S14 Weak function check with radare2**   
+As S13 it iterates through all executables and generates a disassembly with [*radare2*](https://github.com/radareorg/radare2). All other steps are quite similar to S13. As the module runs quite long with high CPU load it only gets executed when the objdump module fails.
 
 - **S15 Check bootloader and system startup**   
 Scans for device tree blobs, bootloader and startup files and checks for the default runlevel.
 
 - **S20 Check shell scripts with [*shellchecker*](https://github.com/koalaman/shellcheck)**   
-Checks for bugs, stylistic errors, etc. in shell scripts, then it lists the found error types.
-
+Checks for bugs, stylistic errors, etc. in shell scripts, then it lists the found error types.   
 [[images/s20_shell_check.png]]
 
 - **S21 Check python scripts with [*pylint*](https://github.com/PyCQA/pylint)**   
 Checks for bugs, stylistic errors, etc. in python scripts, then it lists the found error types.
 
-- **S22 Check php scripts with *php***   
-Checks for bugs, stylistic errors, etc. in php scripts, then it lists the found error types.
+- **S22 Check php scripts with [*progpilot*](https://github.com/designsecurity/progpilot)*   
+Checks for bugs, stylistic errors, etc. in php scripts, then it lists the found error types. It also checks the `php.ini` file.
+
+- **S22 Check php scripts with [*progpilot*](https://github.com/designsecurity/progpilot)*   
+Checks for bugs, stylistic errors, etc. in php scripts, then it lists the found error types. It also checks the `php.ini` file.
 
 - **S25 Check kernel**   
 Determines kernel version and description and checks for kernel configuration. It uses [*linux-exploit-suggester*](https://github.com/mzet-/linux-exploit-suggester) to check for possible kernel exploits and analyzes kernel modules to find which license they have and if they are stripped. It also looks for the `modprobe.d` directory and lists its content.
