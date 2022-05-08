@@ -105,15 +105,17 @@ Checks for bugs, stylistic errors, etc. in shell scripts, then it lists the foun
 - **S21 Check python scripts with [*pylint*](https://github.com/PyCQA/pylint)**   
 Checks for bugs, stylistic errors, etc. in python scripts, then it lists the found error types.
 
-- **S22 Check php scripts with [*progpilot*](https://github.com/designsecurity/progpilot)*   
+- **S22 Check php scripts with [*progpilot*](https://github.com/designsecurity/progpilot)**   
 Checks for bugs, stylistic errors, etc. in php scripts, then it lists the found error types. It also checks the `php.ini` file.
 
-- **S22 Check php scripts with [*progpilot*](https://github.com/designsecurity/progpilot)*   
+- **S22 Check php scripts with [*progpilot*](https://github.com/designsecurity/progpilot)**   
 Checks for bugs, stylistic errors, etc. in php scripts, then it lists the found error types. It also checks the `php.ini` file.
+
+- **S24 Check kernel**   
+Identifies the kernel file and the init command line.
 
 - **S25 Check kernel**   
-Determines kernel version and description and checks for kernel configuration. It uses [*linux-exploit-suggester*](https://github.com/mzet-/linux-exploit-suggester) to check for possible kernel exploits and analyzes kernel modules to find which license they have and if they are stripped. It also looks for the `modprobe.d` directory and lists its content.
-
+Determines kernel version and description and checks for kernel configuration. It uses [*linux-exploit-suggester*](https://github.com/mzet-/linux-exploit-suggester) to check for possible kernel exploits and analyzes kernel modules to find which license they have and if they are stripped. It also looks for the `modprobe.d` directory and lists its content.   
 [[images/s25_kernel_check.png]]
 
 - **S30 Binary Vulnerability Check**   
@@ -137,7 +139,7 @@ Searches for possible history files like `.bash_history`.
 - **S60 Search certification files and other critical interesting stuff**   
 Scrapes firmware for certification files and their end date. On outdated certificates it prints a warning.
 
-- **S65 Search/scan config file**s   
+- **S65 Search/scan config file**   
 Scans system for typical config files, e.g. `*.cfg` or `fstab` and analyzes `fstab` for user details.
 
 - **S70 Search hidden files**   
@@ -158,12 +160,11 @@ Searches in `/var/mail` for mail files.
 - **S95 Check interesting binaries**   
 Searches explicitly for binaries like `gcc` or `gdb` and also binaries for post exploitation like `wget` or `ftp`.
 
-- **S100 Search areas for command injection (Alpha state)**   
+- **S100 Search areas for command injection**   
 Looks for web-based files in folders like `www` and searches for very basic code execution patterns inside of them. *This module is currently in a very early state and needs massive improvements.*
 
 - **S103 Deep analysis of files for patterns**   
-Searches for files with a specified string pattern inside.
-
+Searches for files with a specified string pattern like `passwd` or `root` inside.   
 [[images/s103_deep_search.png]]
 
 - **S106 Deep analysis of files for private keys**   
@@ -172,32 +173,36 @@ Searches for files with a private key inside.
 - **S107 Deep analysis of files for password hashes**   
 Tests all firmware files for password hashes.
 
+- **S108 Deep analysis of files for password hashes with [*stacs*](https://github.com/stacscan/stacs)**   
+Tests all firmware files for password hashes with the `stacs` engine and the corresponding [community ruleset](https://github.com/stacscan/stacs-rules).
+
 - **S110 Check for code patterns with *yara***   
 Checks files with [*yara*](https://virustotal.github.io/yara/) for suspicious patterns.
 
 - **S115 Software component and version detection via usermode emulation**   
-Emulates firmware executables with [*qemu*](https://www.qemu.org) to identify version details. This module and needs to be activated separately via the `-E` switch. It is also recommended to only use this technique in a dockerized environment. 
-
-[[images/s115_usermode_emulator.png]]
-
+Emulates firmware executables with [*qemu*](https://www.qemu.org) to identify version details. This module and needs to be activated separately via the `-E` switch. It is also recommended to only use this technique in a dockerized environment.   
+[[images/s115_usermode_emulator.png]]   
 **[Learn more about the emulator.](https://github.com/e-m-b-a/emba/wiki/Emulator)**
+
+- **S116 Extract version information from S115**   
+Scans result from S115 and extracts version numbers.
 
 - **S120 Check binaries with *cwe-checker***  
 Runs [*cwe-checker*](https://github.com/fkie-cad/cwe_checker) to check binary for common bug classes such as vicious functions or integer overflows. As the runtime is quite long, it needs to be activated separately via `-c` switch.
 
-#### Finishing modules: These modules are the last ones in an *EMBA* run. They are used for summarizing and presenting an overview of the results of previous modules.   
+#### Finishing modules (F):
+##### These modules are the last ones in an *EMBA* run. They are used for summarizing and presenting an overview of the results of previous modules.  
+
+- **F10 License summary**   
+Collects license details and gives a list with binaries, identified version and the corresponding license (if available). The license details are maintained in the configuration file `config/bin_version_strings.cfg`.
 
 - **F20 Final CVE aggregator**   
-Aggregates all found version numbers together from S09, S25 and S115 and searches with [*cve-search*](https://github.com/cve-search/cve-search) for known vulnerabilities. Finally it checks multiple sources for known exploits that could possible be used against the target system.
-
+Aggregates all found version numbers together from S09, S25 and S115 and searches with [*cve-search*](https://github.com/cve-search/cve-search) for known vulnerabilities. Finally it checks multiple sources for known exploits that could possible be used against the target system.   
 [[images/f19_cve_aggregator.png]]
-
 **[Learn more about the aggregator.](https://github.com/e-m-b-a/emba/wiki/Aggregator)**
 
 - **F50 Final aggregator**   
-Generates the final summary and report of the firmware analysis. 
-
-[[images/f50_base_aggregator1.png]]
-[[images/f50_base_aggregator2.png]]
-
+Generates the final summary and report of the firmware analysis.   
+[[images/f50_base_aggregator1.png]]   
+[[images/f50_base_aggregator2.png]]   
 **[Learn more about the aggregator.](https://github.com/e-m-b-a/emba/wiki/Aggregator)**
