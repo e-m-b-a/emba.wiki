@@ -1,28 +1,64 @@
-It's quite difficult to summarize all the features of *EMBA*, simply because there are too many of them. Therefore, all modules (which are the core of *EMBA*) will be listed in the correct order of execution and briefly described. All external tools that *EMBA* uses are linked to their source.
+It's quite difficult to summarize all the features of *EMBA*, simply because there are too many of them. Therefore, all modules (which are the core of *EMBA*) will be listed in the correct order of (non-parallel) execution and briefly described. All external tools that *EMBA* uses are linked to their source.
 
-#### Pre-modules: These will be loaded and called before everything else. Their primary task is to extract firmware out of files/archives and to search for basic information, such as first indicators of the used operating system.   
+### Pre-modules (P): 
+#### These will be loaded and called before everything else. Their primary task is to extract firmware out of files/archives and to search for basic information, such as first indicators of the used operating system.   
 
 - **P02 Basic binary firmware analyzer**   
 Gives some very basic information about the provided firmware binary. The main tasks currently are:
-  * Entropy test with `ent`
-  * Check the firmware with the `file` command
-  * Performs a `ls -h` on the firmware
-  * Does some visualisation via pixd
+  * Entropy test with [`ent`](https://www.fourmilab.ch/random/)
+  * Checks the firmware file and select the corresponding extraction modules
+  * Does some visualisation via [pixd](https://github.com/p4cx/pixd_image)
 
 [[images/p02-pixd-visualize.png]]
 
 - **P03 Firmware VirusTotal check**   
-If activated, it uploads the firmware to (virustotal.com)[https://virustotal.com] (VT). To use this tool, you have to add a VT key in the config file `./config/vt_api_key.txt`. This key is avilable via your VT profile.
+If activated, it uploads the firmware to [virustotal.com](https://virustotal.com) (VT). To use this tool, you have to add a VT key in the config file `./config/vt_api_key.txt`. This key is avilable via your VT profile.
 
-- **P10 VMDK extractor**
-If *EMBA* was able to identify a VMDK image it tries to mount it via `guestmount`. If this mount was successful, the content will get copied to the firmware directory in the *EMBA* log directory for further analysis.
+- **P05 archive extractor**   
+If *EMBA* identify a *.zip, *.tar or *.tgz archive, then it will be extracted with [patool](https://wummel.github.io/patool/).
+
+- **P10 VMDK extractor**   
+If *EMBA* was able to identify a VMDK image it tries to mount it via [`guestmount`](https://libguestfs.org/guestmount.1.html). If this mount was successful, the content will get copied to the firmware directory in the *EMBA* log directory for further analysis.
+
+- **P11 Encrypted D-Link firmware extractor**   
+Decrypt D-Link firmware with the [decryption tool by 0xricksanchez](https://github.com/0xricksanchez/dlink-decrypt).
+
+- **P12 AVM firmware extractor**    
+Extract firmware of AVM devices (German manufacturer of home network devices) with [Freetz-NG](https://github.com/Freetz-NG/freetz-ng).
+
+- **P13 Uboot internals**   
+This modules shows the internals of a uboot image, if *EMBA* found one.
+
+- **P14 Mount ext2 images**   
+Mounts and copies ext2 images to you disk. Using binwalk with those images kills the permissions and the symlinks and therefore mounting and copying them is the better choice.
+
+- **P15 UBI filesystems extractor**   
+Extracts UBI filesystems via [ubireader_extract_images](https://github.com/jrspruitt/ubi_reader/blob/master/scripts/ubireader_extract_images) and [ubireader_extract_files](https://github.com/jrspruitt/ubi_reader/blob/master/scripts/ubireader_extract_files).
+
+- **P16 EnGenius decryptor**   
+Extracts encrypted firmware images from EnGenius with the [extractor by @ryancdotorg](https://twitter.com/ryancdotorg/status/1473807312242442240).
+
+- **P17 Extract gpg compressed images**   
+Extracts gpg compressed firmware images (mostly used by Linksys/Belkin).
+
+- **P18 Decrypt and extracts QNAP images**   
+Decrypt and extracts QNAP firmware images with [qnap-utils](https://github.com/max-boehm/qnap-utils).
+
+- **P19 Mount BSD UFS images**   
+Mounts and copies BSD UFS images to you disk.
+
+- **P25 Extracts Android OTA update files**   
+Generates filesystem directory with [payload_dumper](https://github.com/vm03/payload_dumper.git external/payload_dumper)
 
 - **P60 Binary firmware extractor**   
 Analyzes firmware with [*binwalk*](https://github.com/ReFirmLabs/binwalk), checks entropy and extracts firmware to the log directory. If *binwalk* fails to extract a Linux filesystem, a second run will be performed with [*FACT-extractor*](https://github.com/fkie-cad/fact_extractor). If this also fails *EMBA* tries to extract every available file with *binwalk* - we call this deep extraction.
 
 [[images/p20-binwalk-extractor.png]]
 
-- **P70 Binary firmware basic analyzer**   
+- **P65 Package extractor**
+Searches for typical package archives like *.deb, *.ipk or *.apk and extracts them.
+
+- **P99 Binary firmware basic analyzer**   
 Identifies the operating system. Currently, it tries to identify *VxWorks*, *eCos*, *Adonis*, *Siprotec*, *yC/OS*, and *Linux*. If no *Linux* operating system is found, then it also tries to identify the target architecture (currently with *binwalk* only). On a *Linux* operating system this will be skipped and the core modules will take this task.
 
 [[images/p70-os_detect-arch_detect.png]]
