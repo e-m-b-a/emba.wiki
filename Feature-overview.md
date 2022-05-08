@@ -1,4 +1,4 @@
-It's quite difficult to summarize all the features of *EMBA*, simply because there are too many of them. Therefore, all modules (which are the core of *EMBA*) will be listed in the correct order of (non-parallel) execution and briefly described. All external tools that *EMBA* uses are linked to their source.
+It's quite difficult to summarize all the features of *EMBA*, simply because there are too many of them. Therefore, all modules (which are the core of *EMBA*) will be listed in the correct order of (non-parallel) execution and briefly described.
 
 ### Pre-modules (P): 
 #### These will be loaded and called before everything else. Their primary task is to extract firmware out of files/archives and to search for basic information, such as first indicators of the used operating system.   
@@ -7,8 +7,7 @@ It's quite difficult to summarize all the features of *EMBA*, simply because the
 Gives some very basic information about the provided firmware binary. The main tasks currently are:
   * Entropy test with [`ent`](https://www.fourmilab.ch/random/)
   * Checks the firmware file and select the corresponding extraction modules
-  * Does some visualisation via [pixd](https://github.com/p4cx/pixd_image)
-
+  * Does some visualisation via [pixd](https://github.com/p4cx/pixd_image)   
 [[images/p02-pixd-visualize.png]]
 
 - **P03 Firmware VirusTotal check**   
@@ -36,7 +35,7 @@ Mounts and copies ext2 images to you disk. Using binwalk with those images kills
 Extracts UBI filesystems via [ubireader_extract_images](https://github.com/jrspruitt/ubi_reader/blob/master/scripts/ubireader_extract_images) and [ubireader_extract_files](https://github.com/jrspruitt/ubi_reader/blob/master/scripts/ubireader_extract_files).
 
 - **P16 EnGenius decryptor**   
-Extracts encrypted firmware images from EnGenius with the [extractor by @ryancdotorg](https://twitter.com/ryancdotorg/status/1473807312242442240).
+Extracts encrypted firmware images from EnGenius with the [decryptor by @ryancdotorg](https://twitter.com/ryancdotorg/status/1473807312242442240).
 
 - **P17 Extract gpg compressed images**   
 Extracts gpg compressed firmware images (mostly used by Linksys/Belkin).
@@ -51,16 +50,14 @@ Mounts and copies BSD UFS images to you disk.
 Generates filesystem directory with [payload_dumper](https://github.com/vm03/payload_dumper)
 
 - **P60 Binary firmware extractor**   
-Analyzes firmware with [*binwalk*](https://github.com/ReFirmLabs/binwalk), checks entropy and extracts firmware to the log directory. If *binwalk* fails to extract a Linux filesystem, a second run will be performed with [*FACT-extractor*](https://github.com/fkie-cad/fact_extractor). If this also fails *EMBA* tries to extract every available file with *binwalk* - we call this deep extraction.
-
+Analyzes firmware with [*binwalk*](https://github.com/ReFirmLabs/binwalk), checks entropy and extracts firmware to the log directory. If *binwalk* fails to extract a Linux filesystem, a second run will be performed with [*FACT-extractor*](https://github.com/fkie-cad/fact_extractor). If this also fails *EMBA* tries to extract every available file with *binwalk* - we call this deep extraction.   
 [[images/p20-binwalk-extractor.png]]
 
 - **P65 Package extractor**
 Searches for typical package archives like *.deb, *.ipk or *.apk and extracts them.
 
 - **P99 Binary firmware basic analyzer**   
-Identifies the operating system. Currently, it tries to identify *VxWorks*, *eCos*, *Adonis*, *Siprotec*, *yC/OS*, and *Linux*. If no *Linux* operating system is found, then it also tries to identify the target architecture (currently with *binwalk* only). On a *Linux* operating system this will be skipped and the core modules will take this task.
-
+Identifies the operating system. Currently, it tries to identify *VxWorks*, *eCos*, *Adonis*, *Siprotec*, *yC/OS*, and *Linux*. If no *Linux* operating system is found, then it also tries to identify the target architecture (currently with *binwalk* only). On a *Linux* operating system this will be skipped and the core modules will take this task.   
 [[images/p70-os_detect-arch_detect.png]]
 
 #### Core modules (S):    
@@ -74,8 +71,7 @@ It also searches through possible release files `config/release_files.cfg` for o
 Checks for typical marker of known distributions like Kali Linux, Debian or OpenWRT. 
 
 - **S09 Binary firmware version detection**   
-Iterates through all binaries of the firmware and does static version detection. These versions are used from the F20 module to detect outdated software components and the corresponding vulnerabilities (CVE) and possible exploits.
-
+Iterates through all binaries of the firmware and does static version detection. These versions are used from the F20 module to detect outdated software components and the corresponding vulnerabilities (CVE) and possible exploits.   
 [[images/s09_binare_version_detetection.png]]
 
 - **S10 Check binaries**   
