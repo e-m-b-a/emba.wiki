@@ -1,5 +1,6 @@
-### This module is currently removed and we are working on an improved version of it and would love to bring it back to the EMBA. Stay tuned!
+# This module is currently removed and we are working on an improved version of it and look forward to making it available again for EMBA. Stay tuned!
 
+***
 
 **Warning:** This module is deprecated and will be replaced soon!
 
