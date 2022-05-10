@@ -4,6 +4,14 @@
   <img src="https://github.com/e-m-b-a/emba/blob/master/helpers/emba.svg" width="300"/>
 </p>
 
+***
+
+### tl;dr   
+**EMBA* is an incredibly versatile and easy-to-use firmware analyzer. Clone it, install it with the installer script: `sudo ./installer.sh -d` and then run it with `sudo ./emba.sh -f ../firmware.bin -l ../log_dir -p ./scan-profiles/default-scan.emba`.*
+*After the scan has gone through, just look at the `../log_dir/html_report/index.html` in the browser. Have fun.*
+
+***
+
 To find out more about the individual functions of *EMBA*, installation instructions or user instructions, use the wiki menu on this page. If you still have questions, then open an [issue](https://github.com/e-m-b-a/emba/issues) with the label `Question`.
 
 ## Motivation
