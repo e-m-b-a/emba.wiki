@@ -10,8 +10,6 @@
 - **[Installation](Installation)**
   - **[Prerequisites](Installation#prerequisites)**
   - **[Classic](Installation#classic-installation)**
-  - **[Docker](Installation#docker-installation)**
-  - **[CVE-Search](Installation#cve-search-installation)**
   - **[Dependencies](Installation#dependencies)**
   - **[System tools](Installation#system-tools)**
 - **[Usage](Usage)**
