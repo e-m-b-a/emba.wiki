@@ -10,11 +10,12 @@
 - **[Installation](Installation)**
   - **[Prerequisites](Installation#prerequisites)**
   - **[Classic](Installation#classic-installation)**
+  - **[Developer](Installation#developer-installation)**
   - **[Dependencies](Installation#dependencies)**
   - **[System tools](Installation#system-tools)**
 - **[Usage](Usage)**
   - **[Classic](Usage#classic)**
-  - **[Docker](Usage#docker)**
+  - **[Developer](Usage#developer)**
   - **[Arguments](Usage#arguments)**
   - **[Live system](Usage#live-systems-not-officially-supported)**
 - **[Development](Development)**
