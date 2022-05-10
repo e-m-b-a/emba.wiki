@@ -1,16 +1,19 @@
-We strongly recommend that you run *EMBA* inside a virtual machine and use the default docker mode. \
-**WARNING: Do not use *EMBA* in *developer* mode (`-D`) as it will execute code (e.g. s115 module) and harm your host system!**
+We strongly recommend that you run *EMBA* inside a virtual machine with a actual Kali Linux and use the default docker mode. \
+**WARNING: Do not use *EMBA* in *developer* mode (`-D`) as it can execute malicious code (e.g. s115 module) and harm your host system! Only use it if you know what you are doing.**
 
-*EMBA* can be executed in two ways, the classic and developer mode. In the classic variant, *EMBA* and all modules are executed inside the docker container. The developer mode is typically used during developing tasks and should not be used on regular basis. The default variant with *Docker*, only *Docker* and *cve-search* needs to be installed on the host (`sudo ./installer.sh -d`) and *EMBA* installs everything necessary in the *Docker* container itself during the first run.
+*EMBA* can be run in two modes, Classic and Developer. In the classic variant, *EMBA* and all modules are executed inside the Docker container. Developer mode is intended to be used exclusively for development and not on a regular basis. The standard *Docker* variant only requires *Docker* and *cve-search* to be installed on the host (`sudo ./installer.sh -d`) and *EMBA* will install everything else in the *Docker* container itself during of the first run.
 
 ## Prerequisites
 
-*EMBA* is using a lot of other tools in the background. The needed system resources depend a lot on the firmware you are going to analyse. Usually *EMBA* runs quite smooth in the following environment:
-* VMware running a current Kali Linux (currently we test only 2022/01)
-* RAM: 8GB-16GB
-* Processors: 4-8 CPUs
-* Hard disk: 30GB-100GB of free disk space
-* For a typical installation (installer option -d), docker-compose version 1.29.x is the only tested version
+*EMBA* is using a lot of other tools in the background (mostly open-source). The needed system resources depend a lot on the firmware you are going to analyse. Usually *EMBA* runs quite smooth in the following environment:
+* VMware running a current Kali Linux (currently we are using 2022/01)
+* RAM: 8GB-16GB   
+  (8GB RAM is the bare minimum as the installer will fail if it's less - there are some workarounds, but in our use case it was always easier to add more RAM.)
+* Processors: 4-8 CPU cores
+* Hard disk: 30GB-100GB of free disk space (the more the better)
+* For a typical installation (installer option `-d`), docker-compose version 1.29.x is the only tested version
+
+If you are using a recent Kali Linux, then the installer and *EMBA* itself should work fine. We are currently not testing alternative Linux distributions, but feel free to test it and modify *EMBA*, if needed. Don't forget to open a PR with your changes!
 
 ## Classic installation
 
@@ -19,33 +22,25 @@ To install the necessary environment, you only have to run the install script wi
 sudo ./installer.sh -d
 ```  
    
-You should use the `-d` switch with the installer to run a typical installation. This will install needed dependencies (e.g. cve-search) on the host. Additionally it will download the *EMBA* docker image. *We recommend using this for the initial installation.*
+You should use the `-d` switch with the installer to run a typical installation. This will install needed dependencies (e.g. cve-search) on the host. Additionally it will download the *EMBA* docker image. *We recommend using this for the initial installation.* The default usage of *EMBA* is with the protection of a *Docker* environment, and therefore is very easy to maintain.
 
 **Good to know:**   
 If you are using an older distribution, it can happen that some of the installed programs (especially docker-compose) in the package sources correspond to an older version than is required for *EMBA*. To work around this potential problem: use a modern Debian derivative or manually update these tools. 
 
-~~To get the full *EMBA* experience, you have to [install the database for `CVE-Search` manually](#CVE-Search-installation).~~
-
-## *Docker* installation (default installation mode)
-
-The default usage of *EMBA* is with the protection of a *Docker* environment, and therefore is very easy to maintain. You only have to install *Docker*, *cve-search* in combination with the *EMBA* docker image. To get everything installed, just run the installer with the `-d` switch. It will install all needed dependencies, to run *EMBA* inside of *Docker*.
-```
-sudo ./installer.sh -d
-```
 During the first run, *EMBA* checks for updates of the docker image and downloads new images automatically. *Please be patient here, it may take a while.*
 
 - To build the *EMBA* container manually:   
   ```
   docker-compose build emba
   ```
-  (you can skip this step, then *EMBA* download a fresh docker image on its first run)
+  (you can skip this step, then *EMBA* download a fresh docker image on its first run from [hub.docker.com](https://hub.docker.com/r/embeddedanalyzer/emba))
 
-~~To get the full *EMBA* experience, you have to [install the database for *CVE-Search* manually](#CVE-Search-installation). The container accesses the host's database here.~~
+## *CVE-Search* installation
+### (just in case the installer fails - please open an issue, because it shouldn't happen anymore)
 
-## *CVE-Search* installation (just in case the installer fails)
+*This chapter only exists in case you encounter a problem installing cve-search. We are also constantly improving the EMBA installer and have automated this formerly manual step.*
 
-To be able to use *CVE-Search*, the database with all CVE entries must be installed and populated on the host. If *EMBA* is run with *Docker*, *CVE-Search* is currently not supported. *CVE-Search* will be installed by the install script, you only have to install the database and populate it.
-This process is currently still manual, the necessary steps are described below:
+To be able to use *CVE-Search*, the database with all CVE entries must be installed and populated on the host. *CVE-Search* will be installed by the install script and also the database will be automatically be filled.
      
 - Install [*mongoDB*](https://www.mongodb.com/de):
   ```
@@ -96,7 +91,7 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 
 ## Dependencies
 
-*EMBA* uses numerous external tools, which are installed with the installer script. The applications that the installer needs to compile, parse or install are not listed here.
+*EMBA* uses numerous external tools, which are installed with the installer script. The applications that the installer needs to compile, parse or install are not listed here. If there are used tools missing, then please open an issue and we will add them here. 
 
 - [*binwalk*](https://github.com/ReFirmLabs/binwalk)
 - [*Freetz-NG*](https://freetz-ng.github.io/freetz-ng/)
@@ -143,10 +138,9 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
   - [Xumeiquer/yara-forensics/compressed.yar](https://raw.githubusercontent.com/Xumeiquer/yara-forensics/master/file/compressed.yar)
   - [Yara-Rules/rules/packer_compiler_signatures.yar](https://raw.githubusercontent.com/Yara-Rules/rules/master/packers/packer_compiler_signatures.yar)
  
-
 ## System tools
 
-The *emba* installer installs all the necessary external tools for smooth operation, but *emba* requires many system-internal tools. During our development on Kali and Ubuntu, these tools have always been on the system, and therefore are not reinstalled. 
+The *EMBA* installer installs all the necessary external tools for smooth operation, but *EMBA* requires many system-internal tools. During our development on Kali these tools have always been on the system, and therefore are not reinstalled. 
 
 - *awk*
 - *basename*
@@ -191,4 +185,4 @@ The *emba* installer installs all the necessary external tools for smooth operat
 - *unzip*
 - *wc*
 
-##### It is possible that some tools used in *emba* have been forgotten and are not listed. If so, we are really sorry! Please send us a note and we will fix it.
+##### It is possible that some tools used in *EMBA* have been forgotten and are not listed. If so, we are really sorry! Please send us a note and we will fix it.
