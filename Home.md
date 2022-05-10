@@ -27,3 +27,6 @@ There is a wide range of software that can analyze firmware, with a focus on Lin
 - [Overview of EMBA on medium.com (24.03.2021)](https://p4cx.medium.com/emba-b370ce503602) _[EN]_
 
 ##### _[Languages: DE = German / EN = English]_
+
+## Disclaimer
+We try our best to keep this documentation up to date. However, we're only human (although the whole project is written in Bash) and sometimes we overlook something. If you're missing something in the wiki, just open an issue and we'll add it if it fits. You are also welcome to add missing content directly in the newly opened issue; we are always happy to receive external contributions to *EMBA*.
