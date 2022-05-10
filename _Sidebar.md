@@ -16,6 +16,7 @@
 - **[Usage](Usage)**
   - **[Classic](Usage#classic)**
   - **[Developer](Usage#developer)**
+  - **[Docker](Usage#docker)**
   - **[Arguments](Usage#arguments)**
   - **[Live system](Usage#live-systems-not-officially-supported)**
 - **[Development](Development)**
