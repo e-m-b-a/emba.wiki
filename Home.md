@@ -30,3 +30,4 @@ There is a wide range of software that can analyze firmware, with a focus on Lin
 
 ## Disclaimer
 We try our best to keep this documentation up to date. However, we're only human (although the whole project is written in Bash) and sometimes we overlook something. If you're missing something in the wiki, just open an issue and we'll add it if it fits. You are also welcome to add missing content directly in the newly opened issue; we are always happy to receive external contributions to *EMBA*.
+The images in particular can deviate from the actual output of *EMBA*, as we are constantly optimizing it and do not want to adapt it every time. In any case, they are enough to get the idea across.
