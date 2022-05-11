@@ -3,27 +3,33 @@
 ```
 .
 ├── config/
-├── documentation/
 ├── helpers/
+├── installer/
 ├── modules/
 ├── scan-profiles/
 ├── Dockerfile
-├── README.md
 ├── check_project.sh
 ├── docker-compose.yml
-├── Dockerfile
 ├── emba.sh
 └── installer.sh
 ```
+*There are some more files, but for understanding the project structure, these aren't necessary.*
 
 #### `config/`
 Configuration files for different modules with file names, regular expressions or paths. These files are very handy, easy to use and they also keep the modules clean.
 
 #### `helpers/`
-Some scripts with basic functions for *EMBA*, e.g. colored and uniform output on the console or the creation of log files. All modules can access these functions. These are listed and explained in the [template file](https://github.com/e-m-b-a/emba/blob/master/modules/template_module.sh).
+Some scripts with basic functions for *EMBA*, e.g. colored and uniform output on the terminal or the creation of log files. All modules can access these functions. To understand how to use them, just look at the existing modules.
+
+#### `installer/`
+All installation modules. This is quite helpful, because our previous installer was over 1000 lines long and nobody couldn't find anything in there.
 
 #### `modules/`
-All *EMBA* features are available as separate modules.
+All *EMBA* features are available as separate modules. They are separated in three categories:
+
+**P..**: Pre-Modules, they are mostly for the firmware extraction.
+**S..**: Main-Modules
+**F..**: Final-Modules, they are collecting all the results from the main modules and aggregating them at the end.
 
 #### `scan-profiles/`
 A selection of *EMBA* scan profiles. [Learn here how to use them.](https://github.com/e-m-b-a/emba/wiki/usage#profiles)
@@ -44,7 +50,7 @@ Install all dependencies of *EMBA*: [Installation](https://github.com/e-m-b-a/em
 
 ## Development of modules
 
-To make the development of new modules as easy as possible, we have packed a [template file](https://github.com/e-m-b-a/emba/blob/master/modules/template_module.sh) into the repository, which contains all possible function calls for *EMBA*. This file is provided with comments.
+To make the development of new modules as easy as possible, we have packed a [template file](https://github.com/e-m-b-a/emba/blob/master/modules/template_module.sh) into the repository, which contains most function calls for *EMBA*. This file is provided with comments.
 
 Mandatory content of a module if it had the file name `S42_example_module()`:
 ```bash
@@ -53,6 +59,7 @@ S42_example_module() {
   module_log_init "${FUNCNAME [0]}"
   # Prints title to CLI and into log
   module_title "Example module"
+  pre_module_reporter "${FUNCNAME[0]}"
 
   [...]
 
@@ -62,13 +69,12 @@ S42_example_module() {
 }
 ```
 
-The function that calls `module_log_init()`, `module_title()` and `module_end_log()` are required. 
-
-If you just want to test something and don't want to write a completely new module: Just add your command to [`X150_user_checks.sh`](https://github.com/e-m-b-a/emba/blob/master/modules/X150_user_check.sh) and change the leading `X` to an `S`.
+The function that calls `module_log_init`, `module_title`, `  pre_module_reporter`and `module_end_log` are required. 
+To get a better understanding, how the modules are working, just have a look at the existing ones.
 
 ## Code quality
 
 We use [Shellcheck](https://github.com/koalaman/shellcheck) to check the code. You can install Shellcheck from the package sources (under Kali). However, it can happen here that it is not the latest version.
 With the automatic workflow on Github, we always test the code with the latest release of Shellcheck. Therefore you have to manually check the version of your installed Shellcheck and update it if necessary. Simply download the latest release [here](https://github.com/koalaman/shellcheck/releases), unzip it and copy over the original Shellcheck file. 
 
-As second code quality gate all new modules/code needs to fulfill the bash strict mode (see [here](http://redsymbol.net/articles/unofficial-bash-strict-mode/) and [here](https://github.com/tests-always-included/wick/blob/master/doc/bash-strict-mode.md)). *EMBA* can be run in strict mode with the -S option. Before initiating a PR ensure your code is strict mode compatible.
+As second code quality gate all new modules/code needs to fulfill the bash strict mode (see [here](http://redsymbol.net/articles/unofficial-bash-strict-mode/) and [here](https://github.com/tests-always-included/wick/blob/master/doc/bash-strict-mode.md)). *EMBA* can be run in strict mode with the `-S` option. Before initiating a PR ensure your code is strict mode compatible.
