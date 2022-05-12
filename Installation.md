@@ -128,7 +128,6 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 - *tree*
 - *unzip*
 - [*sudo parser*](https://github.com/CiscoCXSecurity/sudo-parser)
-- [*sshdc*](https://github.com/sektioneins/sshdcc)
 - [*STACS - Static Token And Credential Scanner*](https://github.com/stacscan/stacs)
 - [*yara*](https://github.com/virustotal/yara)
 - [*Android payload dumper*](https://github.com/vm03/payload_dumper.git)
