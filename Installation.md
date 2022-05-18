@@ -95,7 +95,7 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 
 - [*binwalk*](https://github.com/ReFirmLabs/binwalk)
 - [*Freetz-NG*](https://freetz-ng.github.io/freetz-ng/)
-- [*FACT extractor*](https://github.com/fkie-cad/fact_extractor)
+- ~[*FACT extractor*](https://github.com/fkie-cad/fact_extractor) - removed after version 1.0.0~
 - [*EnGenius decryptor*](https://gist.github.com/ryancdotorg/914f3ad05bfe0c359b79716f067eaa99)
 - [*checksec*](https://github.com/slimm609/checksec.sh)
 - CVE and CVSS databases
