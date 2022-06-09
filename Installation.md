@@ -137,7 +137,16 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
   - [DiabloHorn/yara4pentesters/juicy_files.txt](https://raw.githubusercontent.com/DiabloHorn/yara4pentesters/master/juicy_files.txt)
   - [Xumeiquer/yara-forensics/compressed.yar](https://raw.githubusercontent.com/Xumeiquer/yara-forensics/master/file/compressed.yar)
   - [Yara-Rules/rules/packer_compiler_signatures.yar](https://raw.githubusercontent.com/Yara-Rules/rules/master/packers/packer_compiler_signatures.yar)
- 
+- *Full system emulator*
+  - [Qemu system mode emulator](https://www.qemu.org/)
+  - [FirmAE kernels](https://github.com/pr0v3rbs/FirmAE)
+  - [Nmap portscanner](https://nmap.org/)
+  - [SNMP check](https://www.kali.org/tools/snmpcheck/)
+  - [TestSSL.sh](https://testssl.sh/)
+  - [Nikto web server analyzer](https://cirt.net/Nikto2)
+  - [Arachni web application analyzer](https://www.arachni-scanner.com/)
+  - [GH0st3rs Routersploit fork](https://github.com/GH0st3rs/routersploit.git)
+
 ## System tools
 
 The *EMBA* installer installs all the necessary external tools for smooth operation, but *EMBA* requires many system-internal tools. During our development on Kali these tools have always been on the system, and therefore are not reinstalled. 
