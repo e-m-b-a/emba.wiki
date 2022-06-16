@@ -1,7 +1,3 @@
-**Warning:** Currently this is an experimental module, and you need to activate it manually with the _-Q_ switch.
-
-**Warning:** *EMBA* needs root privileges for running in emulation mode.
-
 # Idea and history
 
 Starting with this [Pull request](https://github.com/e-m-b-a/emba/pull/167) EMBA got basic integration of the great [firmadyne](https://github.com/firmadyne/firmadyne) framework. After a complete re-implementation we published the new and improved system mode emulation modules in July 2022.
