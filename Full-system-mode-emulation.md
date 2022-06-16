@@ -12,6 +12,11 @@ Full system mode emulation goes to automated firmware analysis
 * Multiple improvements of emulation capabilities are already in place
 * There is a lot of room for future improvements (e.g., new kernels)
 
+# Improved EMBA architecture
+
+![image](https://user-images.githubusercontent.com/497520/174064461-bc4cfef9-52ad-446f-bcb6-39456cc1e8bd.png)
+
+
 # Benchmark
 
 For our initial benchmark we used the dataset which was published by the authors of FirmAE (see [here](https://github.com/pr0v3rbs/FirmAE/#dataset)).
@@ -20,3 +25,7 @@ This dataset we tested with firmadyne (for verification), with FirmAE (for verif
 
 ![image](https://user-images.githubusercontent.com/497520/174063564-11be9d46-d4c6-460b-af5f-4bd20d06fddd.png)
 
+# Sources
+
+Please check the great work from the original authors of firmadyne [here](https://github.com/firmadyne)
+Please also check the massive improvements of firmadyne by the FirmAE authors [here](https://github.com/pr0v3rbs/FirmAE/#dataset)
