@@ -1,26 +1,33 @@
 # Idea and history
 
-Starting with this [Pull request](https://github.com/e-m-b-a/emba/pull/167) EMBA got basic integration of the great [firmadyne](https://github.com/firmadyne/firmadyne) framework. After a complete re-implementation we published the new and improved system mode emulation modules in July 2022.
+Starting with this [pull request](https://github.com/e-m-b-a/emba/pull/167) EMBA got basic integration of the great [firmadyne](https://github.com/firmadyne/firmadyne) framework. After a complete re-design we published the new and improved system mode emulation modules in July 2022.
 
 **Full system mode emulation goes to automated firmware analysis**
 * The full system emulator is heavily based on [firmadyne](https://github.com/firmadyne/firmadyne) and [FirmAE](https://github.com/pr0v3rbs/FirmAE/)
 * As both projects are not actively maintained anymore we decided to completely re-implement them as EMBA module
-* Automated testing of emulation and basic checks as additional testing modules are realized as L* modules
+* Automated testing of emulation and basic checks as additional testing modules are realized as ~L*~ modules
 * Multiple improvements of emulation capabilities are already in place
 * There is a lot of room for future improvements (e.g., new kernels)
 
 # Improved EMBA architecture
 
+The basic design principles of EMBA includes a highly modular and flexible architecture. Nevertheless, the new full system mode emulation modules do not fit into the available module structure. With this in mind we created a new live tester module category (modules/L*).
+
 ![image](https://user-images.githubusercontent.com/497520/174064461-bc4cfef9-52ad-446f-bcb6-39456cc1e8bd.png)
 
+This category includes all full system emulation modules.
 
 # Benchmark
 
 For our initial benchmark we used the dataset which was published by the authors of FirmAE (see [here](https://github.com/pr0v3rbs/FirmAE/#dataset)).
 
-This dataset we tested with firmadyne (for verification), with FirmAE (for verification) and with the new implementation from EMBA.
+We tested this dataset with firmadyne (for verification), with FirmAE (for verification) and with the new implementation from EMBA. The firmadyne and FirmAE tests were confirmed. The EMBA tests were able to confirm a working re-implementation and additionally it was possible to confirm a significant improvement of the emulation results.
 
-![image](https://user-images.githubusercontent.com/497520/174063564-11be9d46-d4c6-460b-af5f-4bd20d06fddd.png)
+![image](https://user-images.githubusercontent.com/497520/174400237-7fe093d4-e4f4-4d02-8e2f-c2bb053891dd.png)
+
+# Areas of improvement
+
+# Further areas of upcoming improvement
 
 # Sources
 
