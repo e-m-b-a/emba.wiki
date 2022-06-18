@@ -4,8 +4,8 @@
 
 # Idea and history
 
-_EMBA_ is doing user-mode emulation now for a while. This mechanism massively improves the version detection capabilities and at the end the identification of known vulnerabilities. For further details check the documentation [here](https://github.com/e-m-b-a/emba/wiki/Usermode-Emulator). In the meantime there were multiple projects (e.g., firmadyne and FirmAE) that are all based on Qemu and are trying to automate full-system emulation on a broad base.
-Starting with this [pull request](https://github.com/e-m-b-a/emba/pull/167) _EMBA_ got a basic integration of the great [firmadyne](https://github.com/firmadyne/firmadyne) framework. After a complete re-design we published the new and improved system-mode emulation modules in July 2022. This release is completely based on the evolution of firmadyne called [FirmAE](https://github.com/pr0v3rbs/FirmAE). _EMBA_ is not a strict re-implementation of FirmAE, it is more the next generation of this emulation technique. Full-system emulation can now be used during firmware analysis with EMBA in an automated way.
+_EMBA_ is using the emulation technique called user-mode emulation now for a while. This mechanism massively improves the version detection capabilities and at the end the identification of known vulnerabilities. For further details check the documentation [here](https://github.com/e-m-b-a/emba/wiki/Usermode-Emulator). Beside user-mode emulation techniques multiple projects (e.g., firmadyne and FirmAE) started using full-system mode emulation based on Qemu in an automated way and on a broad base.
+Starting with this [pull request](https://github.com/e-m-b-a/emba/pull/167) _EMBA_ got a basic integration of the great [firmadyne](https://github.com/firmadyne/firmadyne) framework. After a complete re-design we published the new and improved system-mode emulation modules in July 2022. This release is now based on the evolution of firmadyne called [FirmAE](https://github.com/pr0v3rbs/FirmAE). _EMBA_ is not a strict re-implementation of FirmAE, it is more the next generation of it. Full-system emulation can now be used during firmware analysis with _EMBA_ in an automated way.
 
 **Full system mode emulation goes to automated firmware analysis**
 * The full system emulator is heavily based on [firmadyne](https://github.com/firmadyne/firmadyne) and [FirmAE](https://github.com/pr0v3rbs/FirmAE/)
@@ -20,43 +20,46 @@ The basic design principles of _EMBA_ includes a highly modular and flexible arc
 
 ![image](https://user-images.githubusercontent.com/497520/174064461-bc4cfef9-52ad-446f-bcb6-39456cc1e8bd.png)
 
-This category includes all full system emulation modules. Within this category _EMBA _is doing the following tasks:
+This category includes all full system emulation modules. Within this category _EMBA_ is doing the following tasks:
 * Architecture check to evaluate if it is possible to emulate this system
+* Iterate throught the identified root filesystems
 * Create filesystem for emulation
 * Decide which kernel to use
-* Identify init process
-* Identify services to startup
+* Identify possible init processes
+* Identify service helpers to startup
 * Testrun for network identification
 * Setup networking
-* Run system
+* Run system in emulated environment
 * Do further analysis of running system with tools like Nmap, Nikto, cutycapt, Arachni, testssl.sh
 
 # Benchmark
 
-For our initial benchmark we used the dataset which was published by the authors of FirmAE (see [here](https://github.com/pr0v3rbs/FirmAE/#dataset)).
+For our initial benchmark we used the dataset that was published by the authors of FirmAE (see [here](https://github.com/pr0v3rbs/FirmAE/#dataset)).
 
-We tested this dataset with firmadyne (for verification), with FirmAE (for verification) and with the new implementation from _EMBA_. The firmadyne and FirmAE tests were confirmed. The _EMBA_ tests were able to confirm a working re-implementation and additionally it was possible to confirm a significant improvement of the emulation results.
+We tested this dataset with firmadyne (for verification), with FirmAE (for verification) and with the fresh implementation from _EMBA_. The firmadyne and FirmAE tests were confirmed. The _EMBA_ tests were able to confirm a working re-implementation and additionally it was possible to confirm a significant improvement of the emulation results.
 
 ![image](https://user-images.githubusercontent.com/497520/174400237-7fe093d4-e4f4-4d02-8e2f-c2bb053891dd.png)
 
 # Improved areas
 
-* _EMBA extractor:_ The _EMBA_ extractor is more powerful compared to the binwalk approach
+* _EMBA module architecture:_ Not multiple scripts in different languages
+* _EMBA extractor:_ The _EMBA_ extractor is more powerful compared to the binwalk-only approach
 * _Multiple root directories:_ _EMBA_ tests all identified root directories until an open TCP port is identified
 * _rdinit vs. init:_ If we identify a kernel panic we try the other mechanism
 * _No preInit startup:_ If _EMBA_ does not detect a preInit script startup it tries the other init mechanism
 * _VLAN detection:_ Improved VLAN identification
 * _New inferService script:_ Detects more services for startup support
 * _Check online status:_ Improved running service detection
-* _Default settings:_ Always test default settings if no running TCP port was identified with the identified settings
+* _Default settings:_ Always test default settings if no running TCP port was identified (with the automatically identified settings)
 * _Further analysis:_ Further analysis tasks are easy to implement via _EMBA_ modules
 * _Reporting:_ Final web reporter with improved log coloring
 * _Qemu archive:_ _EMBA_ creates a tgz archive with all needed components included (for later analysis)
 
 # Further areas of upcoming improvement
 
-* _Code and modules cleanup:_ The current code is fully working but not beautiful
+* _Code and modules cleanup:_ The current code is fully working but not beautiful and probably hard to maintain
 * _Further Kernels:_ Porting the instrumented kernel and needed pre-compiled binaries and libraries to more architectures (x86, PPC, x64, ...)
+* _Further check modules:_ Implement further analysis modules
 
 # Sources
 
