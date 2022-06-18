@@ -21,8 +21,8 @@ The basic design principles of _EMBA_ includes a highly modular and flexible arc
 ![image](https://user-images.githubusercontent.com/497520/174064461-bc4cfef9-52ad-446f-bcb6-39456cc1e8bd.png)
 
 This category includes all full system emulation modules. Within this category _EMBA _is doing the following tasks:
-* Architecture check if it is possible to emulate this system
-* Create filesystem for Qemu
+* Architecture check to evaluate if it is possible to emulate this system
+* Create filesystem for emulation
 * Decide which kernel to use
 * Identify init process
 * Identify services to startup
