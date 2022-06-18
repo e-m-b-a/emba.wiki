@@ -41,14 +41,17 @@ We tested this dataset with firmadyne (for verification), with FirmAE (for verif
 * _EMBA module architecture:_ Not multiple scripts in different languages - see [here](https://github.com/e-m-b-a/emba/wiki/Full-system-mode-emulation#improved-emba-architecture)
 * _EMBA extractor:_ The _EMBA_ extractor is more powerful compared to the binwalk-only approach
 ![image](https://user-images.githubusercontent.com/497520/174435534-9155354c-5359-4b0b-9042-ec1edc604fc2.png)
-* _Multiple root directories:_ _EMBA_ tests all identified root directories until an open TCP port is identified
+* _Multiple root directories:_ _EMBA_ tests all identified root directories including all identified init scripts/binaries until an open TCP port is identified
+![image](https://user-images.githubusercontent.com/497520/174437916-e2e755c5-f161-4bd1-aa06-76a3d83ace22.png)
 * _rdinit vs. init:_ If we identify a kernel panic we try the other mechanism
+![image](https://user-images.githubusercontent.com/497520/174437846-7cbfde88-4afa-40b6-b63f-860dfc3cba7a.png)
 * _No preInit startup:_ If _EMBA_ does not detect a preInit script startup it tries the other init mechanism
 * _VLAN detection:_ Improved VLAN identification
 * _New inferService script:_ Detects more services for startup support
 * _Check online status:_ Improved running service detection
 ![image](https://user-images.githubusercontent.com/497520/174434331-4de4b74c-4977-4963-b249-8dbb42241eb8.png)
 * _Default settings:_ Always test default settings if no running TCP port was identified (with the automatically identified settings)
+![image](https://user-images.githubusercontent.com/497520/174437957-b022e5e2-ed54-4d0d-9499-710bcd417728.png)
 * _Further analysis:_ Further analysis tasks are easy to implement via _EMBA_ modules
 ![image](https://user-images.githubusercontent.com/497520/174434421-d4eb6ce6-4b92-4fb6-861b-6cf076926b28.png)
 * _Reporting:_ Final web reporter with improved log coloring
