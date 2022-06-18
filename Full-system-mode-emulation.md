@@ -16,7 +16,7 @@ The basic design principles of _EMBA_ includes a highly modular and flexible arc
 
 ![image](https://user-images.githubusercontent.com/497520/174064461-bc4cfef9-52ad-446f-bcb6-39456cc1e8bd.png)
 
-This category includes all full system emulation modules. Within this category _EMBA_ is doing the following tasks:
+This category includes all full system emulation modules. These modules are executed after the usual EMBA checker modules (S*) and are currently running in a not threaded mode. Within this category _EMBA_ is doing the following tasks:
 * Architecture check to evaluate if it is possible to emulate this system
 * Iterate throught the identified root filesystems
 * Create filesystem for emulation
