@@ -39,7 +39,17 @@ We tested this dataset with firmadyne (for verification), with FirmAE (for verif
 
 ![image](https://user-images.githubusercontent.com/497520/174400237-7fe093d4-e4f4-4d02-8e2f-c2bb053891dd.png)
 
-# Areas of improvement
+# Improved areas
+
+* Multiple root directories: EMBA tests all identified root directories until an open TCP port is identified
+* _rdinit vs. init:_ If we identify a kernel panic we try the other mechanism
+* no preInit startup: If EMBA does not detect a preInit script startup it tries the other init mechanism
+* VLAN detection: Improved VLAN identification
+* New inferService script: Detects more services for startup support
+* Check online status: Improved running service detection
+* Default settings for network configuration: Always test default settings if no running TCP port was identified
+* Final web reporter with log coloring
+* Qemu archive: EMBA creates a tgz archive with all needed components included (for later analysis)
 
 # Further areas of upcoming improvement
 
