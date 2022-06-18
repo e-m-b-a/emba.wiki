@@ -12,7 +12,7 @@ Starting with this [pull request](https://github.com/e-m-b-a/emba/pull/167) _EMB
 * Multiple improvements of emulation capabilities are already in place
 * There is a lot of room for future improvements (e.g., new kernels)
 
-# Improved EMBA architecture
+# Adopted EMBA architecture
 
 The basic design principles of _EMBA_ includes a highly modular and flexible architecture. Nevertheless, the new full system mode emulation modules do not fit into the available module structure. With this in mind we created a new live tester module category (modules/L*).
 
