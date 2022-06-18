@@ -40,6 +40,7 @@ We tested this dataset with firmadyne (for verification), with FirmAE (for verif
 
 * _EMBA module architecture:_ Not multiple scripts in different languages - see [here](https://github.com/e-m-b-a/emba/wiki/Full-system-mode-emulation#improved-emba-architecture)
 * _EMBA extractor:_ The _EMBA_ extractor is more powerful compared to the binwalk-only approach
+![image](https://user-images.githubusercontent.com/497520/174435534-9155354c-5359-4b0b-9042-ec1edc604fc2.png)
 * _Multiple root directories:_ _EMBA_ tests all identified root directories until an open TCP port is identified
 * _rdinit vs. init:_ If we identify a kernel panic we try the other mechanism
 * _No preInit startup:_ If _EMBA_ does not detect a preInit script startup it tries the other init mechanism
