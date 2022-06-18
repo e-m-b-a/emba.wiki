@@ -64,9 +64,9 @@ The following command shows a useful combination of _EMBA_ parameters:
 ```
 └─$ sudo ./emba.sh -f ~/firmware.bin -l ~/emba_logs_test -s -z -t -W -m S24 -m S25 -Q
 ```
-* -W: enable web reporter
-* -Q: enable full-system emulation
-* -m S24 -m S25: uses the kernel modules from the analyzers. The results are used for improved emulation
+* -Q: Enable full-system emulation modules
+* -m S24 -m S25: Uses the kernel modules from the analyzers. The results are used for improved emulation
+* -W: Wnable web reporter (not mandatory)
 * -s -z -t: Threading, logging (not mandatory)
 
 # Further areas of upcoming improvement
