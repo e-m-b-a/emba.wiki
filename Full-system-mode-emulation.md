@@ -60,5 +60,4 @@ We tested this dataset with firmadyne (for verification), with FirmAE (for verif
 
 # Sources
 
-Please check the great work from the original authors of firmadyne [here](https://github.com/firmadyne)
-Please also check the massive improvements of firmadyne by the FirmAE authors [here](https://github.com/pr0v3rbs/FirmAE/#dataset)
+Please check the great work from the original authors of firmadyne [here](https://github.com/firmadyne). Also check the massive improvements of firmadyne by the FirmAE authors [here](https://github.com/pr0v3rbs/FirmAE/#dataset)
