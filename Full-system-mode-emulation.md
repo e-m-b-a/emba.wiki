@@ -1,5 +1,3 @@
-# Idea and history
-
 _EMBA_ is using the emulation technique called [user-mode emulation](https://en.wikipedia.org/wiki/QEMU#Operating_modes) now for a while. This mechanism improves the version detection capabilities massively and at the end also the identification of known vulnerabilities. For further details take a look at the documentation [here](https://github.com/e-m-b-a/emba/wiki/Usermode-Emulator).
 
 Beside user-mode emulation multiple projects (e.g., firmadyne and FirmAE) started using [full-system mode emulation](https://en.wikipedia.org/wiki/QEMU#Operating_modes) based on [Qemu](https://www.qemu.org/) in an automated way and on a broad base.
