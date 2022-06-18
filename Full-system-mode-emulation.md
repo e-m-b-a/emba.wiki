@@ -4,7 +4,8 @@
 
 # Idea and history
 
-Starting with this [pull request](https://github.com/e-m-b-a/emba/pull/167) EMBA got basic integration of the great [firmadyne](https://github.com/firmadyne/firmadyne) framework. After a complete re-design we published the new and improved system mode emulation modules in July 2022.
+_EMBA_ is doing user-mode emulation now for a while. This mechanism massively improves the version detection capabilities and at the end the identification of known vulnerabilities. For further details check the documentation [here](https://github.com/e-m-b-a/emba/wiki/Usermode-Emulator). In the meantime there were multiple projects (e.g., firmadyne and FirmAE) that are all based on Qemu and were trying to automate full-system emulation on a broad base.
+Starting with this [pull request](https://github.com/e-m-b-a/emba/pull/167) EMBA got a basic integration of the great [firmadyne](https://github.com/firmadyne/firmadyne) framework. After a complete re-design we published the new and improved system mode emulation modules in July 2022. This release is completely based on the evolution of firmadyne called [FirmAE](https://github.com/pr0v3rbs/FirmAE). EMBA is not a strict re-implementation of FirmAE, it is more the next generation of this emulation technique. Full-system emulation can now be used during firmware analysis with EMBA in an automated way.
 
 **Full system mode emulation goes to automated firmware analysis**
 * The full system emulator is heavily based on [firmadyne](https://github.com/firmadyne/firmadyne) and [FirmAE](https://github.com/pr0v3rbs/FirmAE/)
@@ -15,11 +16,11 @@ Starting with this [pull request](https://github.com/e-m-b-a/emba/pull/167) EMBA
 
 # Improved EMBA architecture
 
-The basic design principles of EMBA includes a highly modular and flexible architecture. Nevertheless, the new full system mode emulation modules do not fit into the available module structure. With this in mind we created a new live tester module category (modules/L*).
+The basic design principles of _EMBA _includes a highly modular and flexible architecture. Nevertheless, the new full system mode emulation modules do not fit into the available module structure. With this in mind we created a new live tester module category (modules/L*).
 
 ![image](https://user-images.githubusercontent.com/497520/174064461-bc4cfef9-52ad-446f-bcb6-39456cc1e8bd.png)
 
-This category includes all full system emulation modules. Within this category EMBA is doing the following tasks:
+This category includes all full system emulation modules. Within this category _EMBA _is doing the following tasks:
 * Architecture check if it is possible to emulate this system
 * Create filesystem for Qemu
 * Decide which kernel to use
