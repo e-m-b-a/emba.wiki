@@ -38,7 +38,7 @@ We tested this dataset with firmadyne (for verification), with FirmAE (for verif
 
 # Improved areas
 
-The following overview highlights areas where _EMBA_ or the re-implementation of firmadyne/FirmAE was optimized:
+The following overview highlights areas where the re-implementation was optimized through _EMBA_:
 
 * _EMBA module architecture:_ Not multiple scripts in different languages - see [here](https://github.com/e-m-b-a/emba/wiki/Full-system-mode-emulation#improved-emba-architecture)
 * _EMBA extractor:_ The _EMBA_ extractor is more powerful compared to the binwalk-only approach
