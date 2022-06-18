@@ -71,12 +71,17 @@ We tested this dataset with firmadyne (for verification), with FirmAE (for verif
 
 The following command shows a useful combination of _EMBA_ parameters:
 ```
-└─$ sudo ./emba.sh -f ~/firmware.bin -l ~/emba_logs_test -s -z -t -W -m S24 -m S25 -Q
+└─$ sudo ./emba.sh -f ~/firmware.bin -l ~/emba_logs -s -z -t -W -m S24 -m S25 -Q
 ```
 * -Q: Enable full-system emulation modules
 * -m S24 -m S25: Uses the kernel modules from the analyzers. The results are used for improved emulation
 * -W: Wnable web reporter (not mandatory)
 * -s -z -t: Threading, logging (not mandatory)
+
+Additionally, there is a scan profile available for enabling full-system emulation on a default scan:
+```
+└─$ sudo ./emba.sh -f  ~/firmware.bin -l ~/emba_logs -p ./scan-profiles/default-scan-emulation.emba 
+```
 
 # Further areas of upcoming improvement
 
