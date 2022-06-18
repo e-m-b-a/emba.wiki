@@ -5,7 +5,7 @@
 # Idea and history
 
 _EMBA_ is doing user-mode emulation now for a while. This mechanism massively improves the version detection capabilities and at the end the identification of known vulnerabilities. For further details check the documentation [here](https://github.com/e-m-b-a/emba/wiki/Usermode-Emulator). In the meantime there were multiple projects (e.g., firmadyne and FirmAE) that are all based on Qemu and are trying to automate full-system emulation on a broad base.
-Starting with this [pull request](https://github.com/e-m-b-a/emba/pull/167) _EMBA_ got a basic integration of the great [firmadyne](https://github.com/firmadyne/firmadyne) framework. After a complete re-design we published the new and improved system-mode emulation modules in July 2022. This release is completely based on the evolution of firmadyne called [FirmAE](https://github.com/pr0v3rbs/FirmAE). EMBA is not a strict re-implementation of FirmAE, it is more the next generation of this emulation technique. Full-system emulation can now be used during firmware analysis with EMBA in an automated way.
+Starting with this [pull request](https://github.com/e-m-b-a/emba/pull/167) _EMBA_ got a basic integration of the great [firmadyne](https://github.com/firmadyne/firmadyne) framework. After a complete re-design we published the new and improved system-mode emulation modules in July 2022. This release is completely based on the evolution of firmadyne called [FirmAE](https://github.com/pr0v3rbs/FirmAE). _EMBA_ is not a strict re-implementation of FirmAE, it is more the next generation of this emulation technique. Full-system emulation can now be used during firmware analysis with EMBA in an automated way.
 
 **Full system mode emulation goes to automated firmware analysis**
 * The full system emulator is heavily based on [firmadyne](https://github.com/firmadyne/firmadyne) and [FirmAE](https://github.com/pr0v3rbs/FirmAE/)
@@ -16,7 +16,7 @@ Starting with this [pull request](https://github.com/e-m-b-a/emba/pull/167) _EMB
 
 # Improved EMBA architecture
 
-The basic design principles of _EMBA _includes a highly modular and flexible architecture. Nevertheless, the new full system mode emulation modules do not fit into the available module structure. With this in mind we created a new live tester module category (modules/L*).
+The basic design principles of _EMBA_ includes a highly modular and flexible architecture. Nevertheless, the new full system mode emulation modules do not fit into the available module structure. With this in mind we created a new live tester module category (modules/L*).
 
 ![image](https://user-images.githubusercontent.com/497520/174064461-bc4cfef9-52ad-446f-bcb6-39456cc1e8bd.png)
 
@@ -35,7 +35,7 @@ This category includes all full system emulation modules. Within this category _
 
 For our initial benchmark we used the dataset which was published by the authors of FirmAE (see [here](https://github.com/pr0v3rbs/FirmAE/#dataset)).
 
-We tested this dataset with firmadyne (for verification), with FirmAE (for verification) and with the new implementation from EMBA. The firmadyne and FirmAE tests were confirmed. The EMBA tests were able to confirm a working re-implementation and additionally it was possible to confirm a significant improvement of the emulation results.
+We tested this dataset with firmadyne (for verification), with FirmAE (for verification) and with the new implementation from _EMBA_. The firmadyne and FirmAE tests were confirmed. The _EMBA_ tests were able to confirm a working re-implementation and additionally it was possible to confirm a significant improvement of the emulation results.
 
 ![image](https://user-images.githubusercontent.com/497520/174400237-7fe093d4-e4f4-4d02-8e2f-c2bb053891dd.png)
 
