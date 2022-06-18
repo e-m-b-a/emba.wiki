@@ -71,7 +71,7 @@ The following overview highlights areas where the re-implementation was optimize
 
 # Start a full-system emulation analysis
 
-The following command shows a useful combination of _EMBA_ parameters:
+The following command shows a useful combination of _EMBA_ parameters for initiating a full-system emulation analysis:
 ```
 └─$ sudo ./emba.sh -f ~/firmware.bin -l ~/emba_logs -s -z -t -W -m S24 -m S25 -Q
 ```
