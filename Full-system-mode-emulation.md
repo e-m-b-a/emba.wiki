@@ -1,3 +1,8 @@
+### This page describes a future feature. You've found it, enjoy the preview of the full system emulation feature of _EMBA_ coming in July 2022.
+
+***
+
+
 _EMBA_ is using an emulation technique we called [user-mode emulation](https://en.wikipedia.org/wiki/QEMU#Operating_modes) now for a while. It emulates applications from the tested firmware to gain new insights. This mechanism improves the version detection capabilities massively and at the end also the identification of known vulnerabilities. For further details take a look at the documentation [here](https://github.com/e-m-b-a/emba/wiki/Usermode-Emulator). But this technique has its limits.
 
 Beside user-mode emulation multiple projects (e.g., firmadyne and FirmAE) started using [full-system mode emulation](https://en.wikipedia.org/wiki/QEMU#Operating_modes) of firmware based on [Qemu](https://www.qemu.org/) in an automated way and on a broad basis. Inspired by this work, we started to look into this and had the wish to integrate a full system emulation of firmware into _EMBA_.
