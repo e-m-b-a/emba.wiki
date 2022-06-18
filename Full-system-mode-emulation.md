@@ -41,16 +41,16 @@ We tested this dataset with firmadyne (for verification), with FirmAE (for verif
 
 # Improved areas
 
-* _EMBA extractor:_ The EMBA extractor is more powerful compared to the binwalk approach
+* _EMBA extractor:_ The _EMBA_ extractor is more powerful compared to the binwalk approach
 * _Multiple root directories:_ _EMBA_ tests all identified root directories until an open TCP port is identified
 * _rdinit vs. init:_ If we identify a kernel panic we try the other mechanism
 * _No preInit startup:_ If _EMBA_ does not detect a preInit script startup it tries the other init mechanism
 * _VLAN detection:_ Improved VLAN identification
 * _New inferService script:_ Detects more services for startup support
 * _Check online status:_ Improved running service detection
-* _Default settings:_ Always test default settings if no running TCP port was identified
+* _Default settings:_ Always test default settings if no running TCP port was identified with the identified settings
 * _Further analysis:_ Further analysis tasks are easy to implement via _EMBA_ modules
-* _Reporting:_ Final web reporter with log coloring
+* _Reporting:_ Final web reporter with improved log coloring
 * _Qemu archive:_ _EMBA_ creates a tgz archive with all needed components included (for later analysis)
 
 # Further areas of upcoming improvement
