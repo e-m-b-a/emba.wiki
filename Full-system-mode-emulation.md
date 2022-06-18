@@ -1,3 +1,7 @@
+# What is full system emulation?
+
+
+
 # Idea and history
 
 Starting with this [pull request](https://github.com/e-m-b-a/emba/pull/167) EMBA got basic integration of the great [firmadyne](https://github.com/firmadyne/firmadyne) framework. After a complete re-design we published the new and improved system mode emulation modules in July 2022.
@@ -15,7 +19,16 @@ The basic design principles of EMBA includes a highly modular and flexible archi
 
 ![image](https://user-images.githubusercontent.com/497520/174064461-bc4cfef9-52ad-446f-bcb6-39456cc1e8bd.png)
 
-This category includes all full system emulation modules.
+This category includes all full system emulation modules. Within this category EMBA is doing the following tasks:
+* Architecture check if it is possible to emulate this system
+* Create filesystem for Qemu
+* Decide which kernel to use
+* Identify init process
+* Identify services to startup
+* Testrun for network identification
+* Setup networking
+* Run system
+* Do further analysis of running system with tools like Nmap, Nikto, cutycapt, Arachni, testssl.sh
 
 # Benchmark
 
