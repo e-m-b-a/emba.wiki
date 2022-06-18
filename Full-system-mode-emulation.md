@@ -6,7 +6,7 @@ Starting with this [pull request](https://github.com/e-m-b-a/emba/pull/167) _EMB
 **Full system mode emulation goes to automated firmware analysis**
 * The full system emulator is heavily based on [firmadyne](https://github.com/firmadyne/firmadyne) and [FirmAE](https://github.com/pr0v3rbs/FirmAE/)
 * As both projects are not actively maintained anymore we decided to completely re-implement them as EMBA module
-* Automated testing of emulation and basic checks as additional testing modules are realized as ~L*~ modules
+* Automated testing of emulation and basic checks as additional testing modules are realized as _L*_ modules
 * Multiple improvements of emulation capabilities are already in place
 * There is a lot of room for future improvements (e.g., new kernels)
 
