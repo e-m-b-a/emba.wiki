@@ -58,6 +58,16 @@ We tested this dataset with firmadyne (for verification), with FirmAE (for verif
 * _Qemu archive:_ _EMBA_ creates a tgz archive with all needed components included (for later analysis)
 ![image](https://user-images.githubusercontent.com/497520/174434395-90546eec-2447-4fda-a0cd-b0449257d72a.png)
 
+# Start a full-system emulation analysis
+
+The following command shows a useful combination of _EMBA_ parameters:
+```
+└─$ sudo ./emba.sh -f ~/firmware.bin -l ~/emba_logs_test -s -z -t -W -m S24 -m S25 -Q
+```
+* -W: enable web reporter
+* -Q: enable full-system emulation
+* -m S24 -m S25: uses the kernel modules from the analyzers. The results are used for improved emulation
+* -s -z -t: Threading, logging (not mandatory)
 
 # Further areas of upcoming improvement
 
