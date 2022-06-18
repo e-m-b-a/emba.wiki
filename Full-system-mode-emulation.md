@@ -46,10 +46,15 @@ We tested this dataset with firmadyne (for verification), with FirmAE (for verif
 * _VLAN detection:_ Improved VLAN identification
 * _New inferService script:_ Detects more services for startup support
 * _Check online status:_ Improved running service detection
+![image](https://user-images.githubusercontent.com/497520/174434331-4de4b74c-4977-4963-b249-8dbb42241eb8.png)
 * _Default settings:_ Always test default settings if no running TCP port was identified (with the automatically identified settings)
 * _Further analysis:_ Further analysis tasks are easy to implement via _EMBA_ modules
+![image](https://user-images.githubusercontent.com/497520/174434421-d4eb6ce6-4b92-4fb6-861b-6cf076926b28.png)
 * _Reporting:_ Final web reporter with improved log coloring
+![image](https://user-images.githubusercontent.com/497520/174434295-877077d3-2042-45c8-b2a5-3a6253206b70.png)
 * _Qemu archive:_ _EMBA_ creates a tgz archive with all needed components included (for later analysis)
+![image](https://user-images.githubusercontent.com/497520/174434395-90546eec-2447-4fda-a0cd-b0449257d72a.png)
+
 
 # Further areas of upcoming improvement
 
