@@ -97,6 +97,8 @@ Additionally, there is a scan profile available for enabling system emulation on
 * _Code and modules cleanup:_ The current code is fully working but is not beautiful and probably hard to maintain
 * _Further Kernels:_ Porting the instrumented kernel and needed pre-compiled binaries and libraries to more architectures (x86, PPC, x64, ...)
 * _More check modules:_ Implement more analysis modules
+* _Arachni docker support:_ Check if we can get Arachni working in our docker setup
+* _Aggreagator integration:_ Better integration into the final _EMBA_ aggregator
 
 # Ack and contribution
 
