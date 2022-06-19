@@ -5,31 +5,32 @@
 
 _EMBA_ is using emulation during firmware analysis for a while. For example a technique called [user-mode emulation](https://en.wikipedia.org/wiki/QEMU#Operating_modes) emulates applications from the tested firmware to gain new insights. This mechanism improves the version detection capabilities massively and at the end the identification of known vulnerabilities and exploits. For further details take a look at the documentation [here](https://github.com/e-m-b-a/emba/wiki/Usermode-Emulator). But this technique has its limits and is currently only used for our so called 1-day vulnerability detection.
 
-Beside user-mode emulation multiple projects (e.g., firmadyne and FirmAE) started using [system emulation](https://en.wikipedia.org/wiki/QEMU#Operating_modes) of firmware based on [Qemu](https://www.qemu.org/) in an automated way and on a broad basis. Inspired by this work, we started to look into this and had the idea to integrate system emulation mechanisms into _EMBA_.
+Beside user-mode emulation multiple projects (e.g., firmadyne and FirmAE) started using [system emulation](https://en.wikipedia.org/wiki/QEMU#Operating_modes) of firmware based on [Qemu](https://www.qemu.org/) in an automated way and on a broad basis. Inspired by this work, we started to look into the new possibilities more in detail and finally decided to integrate basic system emulation mechanisms into _EMBA_.
 Starting with this [pull request](https://github.com/e-m-b-a/emba/pull/167) _EMBA_ got a basic integration of the great [firmadyne](https://github.com/firmadyne/firmadyne) framework.   
-After a complete redesign we published the new and improved system emulation modules in August 2022. This release is based on the evolution of firmadyne called [FirmAE](https://github.com/pr0v3rbs/FirmAE). _EMBAs_ system emulation is not a strict re-implementation of firmadyne or FirmAE, it is more the next generation of it. System emulation can now be used during firmware analysis with _EMBA_ in an automated way.
+After a complete redesign we published the new and improved system emulation modules in August 2022. This release is based on the evolution of firmadyne called [FirmAE](https://github.com/pr0v3rbs/FirmAE). _EMBAs_ system emulation is not a strict re-implementation of firmadyne or FirmAE, it is more the next generation of it. System emulation can now be used during firmware analysis with _EMBA_ in a complete automated way.
 
-**System emulation goes to automated firmware analysis**
+## Overview - some facts
+* System emulation is now used during automated firmware analysis
 * The system emulator is heavily based on [firmadyne](https://github.com/firmadyne/firmadyne) and [FirmAE](https://github.com/pr0v3rbs/FirmAE/)
-* As both projects are not actively maintained any more we decided to completely reimplement them as _EMBA_ module
+* As both projects are not actively maintained any more we decided to completely reimplement them as _EMBA_ modules
 * Automated testing of emulation and basic checks as additional testing modules are realized as _L*_-modules
 * Multiple improvements of emulation capabilities are already in place
-* There is a lot of room for future improvements (e.g., new kernels)
+* There is a lot of room for future improvements (e.g., new kernels, more testing modules, better aggregator integration)
 
 # Adopted EMBA architecture
 
-The basic design principles of _EMBA_ includes a highly modular and flexible architecture. Nevertheless, the new system mode emulation modules do not fit into the available module structure and with this in mind we created a new live tester module category (modules/L*).
+The basic design principles of _EMBA_ includes a highly modular and flexible architecture. Nevertheless, the new system emulation modules do not fit into the available module structure. With this in mind we created a new live tester module category (modules/L*).
 
 ![image](https://user-images.githubusercontent.com/497520/174064461-bc4cfef9-52ad-446f-bcb6-39456cc1e8bd.png)
 
-This category includes all system emulation modules. These modules are executed after the usual _EMBA_ standard checking modules (S*) and are currently running in a non threaded mode. Within this new category _EMBA_ is doing the following tasks:
-* Architecture check to evaluate if it is possible to emulate the loaded firmware
+This category includes all system emulation modules. These modules are executed after the usual _EMBA_ standard checking modules (S*) and are able to use the results from the checking modules. Currently these modules are running in a non threaded mode. Within this new category _EMBA_ is doing the following tasks:
+* Architecture check to evaluate if a appropriate kernel is available
 * Iterate through the identified root filesystems
 * Create a filesystem for emulation (per root directory)
 * Decide which kernel should be used
-* Identify possible initial processes
-* Identify service helpers to startup
-* A test run for the identification of possible network settings
+* Identify possible initial processes (init)
+* Identify and create service startup helpers
+* A emulation test run for identification of possible network settings
 * Setup networking
 * Run the firmware in an emulated environment
 * Do further analysis of the running system with tools like Nmap, Nikto, cutycapt, Arachni, testssl.sh
