@@ -1,16 +1,16 @@
-### This page describes a future feature. You've found it, enjoy the preview of the full system emulation feature of _EMBA_ coming in July 2022.
+### This page describes a future feature. You've found it, enjoy the preview of the system emulation feature of _EMBA_ coming in July 2022.
 
 ***
 
 
-_EMBA_ is using an emulation technique we called [user-mode emulation](https://en.wikipedia.org/wiki/QEMU#Operating_modes) now for a while. It emulates applications from the tested firmware to gain new insights. This mechanism improves the version detection capabilities massively and at the end also the identification of known vulnerabilities. For further details take a look at the documentation [here](https://github.com/e-m-b-a/emba/wiki/Usermode-Emulator). But this technique has its limits and is currently only used for our so called 1-day vulnerability detection.
+_EMBA_ is using an emulation technique called [user-mode emulation](https://en.wikipedia.org/wiki/QEMU#Operating_modes) now for a while. It emulates applications from the tested firmware to gain new insights. This mechanism improves the version detection capabilities massively and at the end also the identification of known vulnerabilities. For further details take a look at the documentation [here](https://github.com/e-m-b-a/emba/wiki/Usermode-Emulator). But this technique has its limits and is currently only used for our so called 1-day vulnerability detection.
 
-Beside user-mode emulation multiple projects (e.g., firmadyne and FirmAE) started using [full-system mode emulation](https://en.wikipedia.org/wiki/QEMU#Operating_modes) of firmware based on [Qemu](https://www.qemu.org/) in an automated way and on a broad basis. Inspired by this work, we started to look into this and had the idea to integrate a full-system emulation mechanism of firmware into _EMBA_.
+Beside user-mode emulation multiple projects (e.g., firmadyne and FirmAE) started using [system emulation](https://en.wikipedia.org/wiki/QEMU#Operating_modes) of firmware based on [Qemu](https://www.qemu.org/) in an automated way and on a broad basis. Inspired by this work, we started to look into this and had the idea to integrate system emulation mechanisms into _EMBA_.
 Starting with this [pull request](https://github.com/e-m-b-a/emba/pull/167) _EMBA_ got a basic integration of the great [firmadyne](https://github.com/firmadyne/firmadyne) framework.   
-After a complete redesign we published the new and improved system-mode emulation modules in July 2022. This release is based on the evolution of firmadyne called [FirmAE](https://github.com/pr0v3rbs/FirmAE). _EMBAs_ full system emulation is not a strict re-implementation of firmadyne or FirmAE, it is more the next generation of it. Full-system emulation can now be used during firmware analysis with _EMBA_ in an automated way.
+After a complete redesign we published the new and improved system emulation modules in August 2022. This release is based on the evolution of firmadyne called [FirmAE](https://github.com/pr0v3rbs/FirmAE). _EMBAs_ system emulation is not a strict re-implementation of firmadyne or FirmAE, it is more the next generation of it. System emulation can now be used during firmware analysis with _EMBA_ in an automated way.
 
-**Full system mode emulation goes to automated firmware analysis**
-* The full system emulator is heavily based on [firmadyne](https://github.com/firmadyne/firmadyne) and [FirmAE](https://github.com/pr0v3rbs/FirmAE/)
+**System emulation goes to automated firmware analysis**
+* The system emulator is heavily based on [firmadyne](https://github.com/firmadyne/firmadyne) and [FirmAE](https://github.com/pr0v3rbs/FirmAE/)
 * As both projects are not actively maintained any more we decided to completely reimplement them as _EMBA_ module
 * Automated testing of emulation and basic checks as additional testing modules are realized as _L*_-modules
 * Multiple improvements of emulation capabilities are already in place
@@ -18,11 +18,11 @@ After a complete redesign we published the new and improved system-mode emulatio
 
 # Adopted EMBA architecture
 
-The basic design principles of _EMBA_ includes a highly modular and flexible architecture. Nevertheless, the new full system mode emulation modules do not fit into the available module structure and with this in mind we created a new live tester module category (modules/L*).
+The basic design principles of _EMBA_ includes a highly modular and flexible architecture. Nevertheless, the new system mode emulation modules do not fit into the available module structure and with this in mind we created a new live tester module category (modules/L*).
 
 ![image](https://user-images.githubusercontent.com/497520/174064461-bc4cfef9-52ad-446f-bcb6-39456cc1e8bd.png)
 
-This category includes all full system emulation modules. These modules are executed after the usual _EMBA_ standard checking modules (S*) and are currently running in a non threaded mode. Within this new category _EMBA_ is doing the following tasks:
+This category includes all system emulation modules. These modules are executed after the usual _EMBA_ standard checking modules (S*) and are currently running in a non threaded mode. Within this new category _EMBA_ is doing the following tasks:
 * Architecture check to evaluate if it is possible to emulate the loaded firmware
 * Iterate through the identified root filesystems
 * Create a filesystem for emulation (per root directory)
@@ -75,18 +75,18 @@ The following overview highlights areas where the reimplementation was optimized
 
 ![image](https://user-images.githubusercontent.com/497520/174434395-90546eec-2447-4fda-a0cd-b0449257d72a.png)
 
-# Start a full-system emulation analysis
+# Start a system emulation analysis
 
-The following command shows a useful combination of _EMBA_ parameters for initiating a full-system emulation analysis:
+The following command shows a useful combination of _EMBA_ parameters for initiating a system emulation analysis:
 ```bash
 └─$ sudo ./emba.sh -f ~/firmware.bin -l ~/emba_logs -s -z -t -W -m S24 -m S25 -Q
 ```
-* -Q: Enable full-system emulation modules
+* -Q: Enable system emulation modules
 * -m S24 -m S25: Uses the kernel modules from the analyzers. The results are improving the full system emulation
 * -W: Enable web report (not mandatory)
 * -s -z -t: Improve output of paths in log, colourize log, threading (all not mandatory, but recommended)
 
-Additionally, there is a scan profile available for enabling full-system emulation on a default scan:
+Additionally, there is a scan profile available for enabling system emulation on a default scan:
 ```bash
 └─$ sudo ./emba.sh -f  ~/firmware.bin -l ~/emba_logs -p ./scan-profiles/default-scan-emulation.emba 
 ```
