@@ -1,4 +1,4 @@
-### This page describes a future feature. You've found it, enjoy the preview of the system emulation feature of _EMBA_ coming in July 2022.
+### This page describes a future feature. You've found it, enjoy the preview of the system emulation feature of _EMBA_ coming in July/August 2022.
 
 ***
 
