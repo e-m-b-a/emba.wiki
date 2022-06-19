@@ -100,4 +100,4 @@ Additionally, there is a scan profile available for enabling full-system emulati
 # Sources
 
 Please check out the great work from the original authors of firmadyne [here](https://github.com/firmadyne). Also check out the massive improvements of firmadyne by the FirmAE authors [here](https://github.com/pr0v3rbs/FirmAE/#dataset).   
-We can't thank those people enough for their inspiring work and hope we can carry on the torch with _EMBA_ and if you want to help us in improving this new feature, then think about what is still missing and implement it. We are waiting for your contributions.
+We can't thank those people enough for their inspiring work and hope we can carry on the torch with _EMBA_ and if you want to help us in improving this new feature, then think about what is still missing and implement it. We are waiting for your [contributions](https://github.com/e-m-b-a/emba/pulls) or your inspiring [ideas and bug reports](https://github.com/e-m-b-a/emba/issues).
