@@ -3,16 +3,16 @@
 ***
 
 
-_EMBA_ is using an emulation technique we called [user-mode emulation](https://en.wikipedia.org/wiki/QEMU#Operating_modes) now for a while. It emulates applications from the tested firmware to gain new insights. This mechanism improves the version detection capabilities massively and at the end also the identification of known vulnerabilities. For further details take a look at the documentation [here](https://github.com/e-m-b-a/emba/wiki/Usermode-Emulator). But this technique has its limits.
+_EMBA_ is using an emulation technique we called [user-mode emulation](https://en.wikipedia.org/wiki/QEMU#Operating_modes) now for a while. It emulates applications from the tested firmware to gain new insights. This mechanism improves the version detection capabilities massively and at the end also the identification of known vulnerabilities. For further details take a look at the documentation [here](https://github.com/e-m-b-a/emba/wiki/Usermode-Emulator). But this technique has its limits and is currently only used for our so called 1-day vulnerability detection.
 
-Beside user-mode emulation multiple projects (e.g., firmadyne and FirmAE) started using [full-system mode emulation](https://en.wikipedia.org/wiki/QEMU#Operating_modes) of firmware based on [Qemu](https://www.qemu.org/) in an automated way and on a broad basis. Inspired by this work, we started to look into this and had the wish to integrate a full system emulation of firmware into _EMBA_.
+Beside user-mode emulation multiple projects (e.g., firmadyne and FirmAE) started using [full-system mode emulation](https://en.wikipedia.org/wiki/QEMU#Operating_modes) of firmware based on [Qemu](https://www.qemu.org/) in an automated way and on a broad basis. Inspired by this work, we started to look into this and had the idea to integrate a full-system emulation mechanism of firmware into _EMBA_.
 Starting with this [pull request](https://github.com/e-m-b-a/emba/pull/167) _EMBA_ got a basic integration of the great [firmadyne](https://github.com/firmadyne/firmadyne) framework.   
 After a complete redesign we published the new and improved system-mode emulation modules in July 2022. This release is based on the evolution of firmadyne called [FirmAE](https://github.com/pr0v3rbs/FirmAE). _EMBAs_ full system emulation is not a strict re-implementation of firmadyne or FirmAE, it is more the next generation of it. Full-system emulation can now be used during firmware analysis with _EMBA_ in an automated way.
 
 **Full system mode emulation goes to automated firmware analysis**
 * The full system emulator is heavily based on [firmadyne](https://github.com/firmadyne/firmadyne) and [FirmAE](https://github.com/pr0v3rbs/FirmAE/)
 * As both projects are not actively maintained any more we decided to completely reimplement them as _EMBA_ module
-* Automated testing of emulation and basic checks as additional testing modules are realized in the _L*_-modules
+* Automated testing of emulation and basic checks as additional testing modules are realized as _L*_-modules
 * Multiple improvements of emulation capabilities are already in place
 * There is a lot of room for future improvements (e.g., new kernels)
 
@@ -25,11 +25,11 @@ The basic design principles of _EMBA_ includes a highly modular and flexible arc
 This category includes all full system emulation modules. These modules are executed after the usual _EMBA_ standard checking modules (S*) and are currently running in a non threaded mode. Within this new category _EMBA_ is doing the following tasks:
 * Architecture check to evaluate if it is possible to emulate the loaded firmware
 * Iterate through the identified root filesystems
-* Create a filesystem for emulation
-* Decide which kernel to use
+* Create a filesystem for emulation (per root directory)
+* Decide which kernel should be used
 * Identify possible initial processes
 * Identify service helpers to startup
-* A test run for network identification
+* A test run for the identification of possible network settings
 * Setup networking
 * Run the firmware in an emulated environment
 * Do further analysis of the running system with tools like Nmap, Nikto, cutycapt, Arachni, testssl.sh
@@ -56,7 +56,7 @@ The following overview highlights areas where the reimplementation was optimized
 * _rdinit vs. init:_ If we identify a kernel panic we try the other mechanism
 
 ![image](https://user-images.githubusercontent.com/497520/174437846-7cbfde88-4afa-40b6-b63f-860dfc3cba7a.png)
-* _No preInit startup:_ If _EMBA_ does not detect a preInit script startup it tries the other init mechanism
+* _No preInit startup detection:_ If _EMBA_ does not detect a preInit script startup it tries the other init mechanism
 * _VLAN detection:_ Improved VLAN identification
 * _New inferService script:_ Detects more services for startup support
 * _Check online status:_ Improved running service detection
