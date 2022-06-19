@@ -82,7 +82,7 @@ The following command shows a useful combination of _EMBA_ parameters for initia
 └─$ sudo ./emba.sh -f ~/firmware.bin -l ~/emba_logs -s -z -t -W -m S24 -m S25 -Q
 ```
 * -Q: Enable system emulation modules
-* -m S24 -m S25: Uses the kernel modules from the analyzers. The results are improving the full system emulation
+* -m S24 -m S25: Uses the kernel modules from the analyzers. The results are improving the system emulation
 * -W: Enable web report (not mandatory)
 * -s -z -t: Improve output of paths in log, colourize log, threading (all not mandatory, but recommended)
 
