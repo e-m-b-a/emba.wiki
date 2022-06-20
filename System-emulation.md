@@ -48,7 +48,7 @@ We tested this dataset with firmadyne (for verification), with FirmAE (for verif
 The following overview highlights areas where the reimplementation was optimized through _EMBA_:
 
 * _EMBA module architecture:_ Not multiple scripts in different languages - see [here](https://github.com/e-m-b-a/emba/wiki/Full-system-mode-emulation#improved-emba-architecture)
-* _EMBA extractor:_ The _EMBA_ extractor is more powerful compared to the binwalk-only approach
+* _EMBA extractor:_ The _EMBA_ extractor is more powerful compared to a binwalk-only approach
 
 ![image](https://user-images.githubusercontent.com/497520/174435534-9155354c-5359-4b0b-9042-ec1edc604fc2.png)
 * _Multiple root directories:_ _EMBA_ tests all identified root directories including all identified init scripts/binaries until an open TCP port is identified
