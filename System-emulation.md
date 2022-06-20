@@ -39,7 +39,7 @@ This category includes all system emulation modules. These modules are executed 
 
 For our initial benchmark we used the dataset that was published by the authors of FirmAE (see [here](https://github.com/pr0v3rbs/FirmAE/#dataset)).
 
-We tested this dataset with firmadyne (for verification), with FirmAE (for verification) and with the fresh implementation from _EMBA_. The firmadyne and FirmAE tests were confirmed. The _EMBA_ tests were able to confirm a working re-implementation and additionally it was possible to confirm a significant improvement of the emulation results.
+We tested this dataset with firmadyne (for verification), with FirmAE (for verification) and with the fresh implementation from _EMBA_. The firmadyne and FirmAE tests were confirmed. The _EMBA_ tests were able to confirm a working re-implementation and additionally it was possible to confirm a _significant improvement_ of the emulation results.
 
 ![image](https://user-images.githubusercontent.com/497520/174400237-7fe093d4-e4f4-4d02-8e2f-c2bb053891dd.png)
 
