@@ -60,7 +60,7 @@ The following overview highlights areas where the reimplementation was optimized
 * _No preInit startup detection:_ If _EMBA_ does not detect a preInit script startup it tries the other init mechanism
 * _VLAN detection:_ Improved VLAN identification
 * _New inferService script:_ Detects more services for startup support
-* _Check online status:_ Improved running service detection
+* _Check online status:_ Improved running system and service detection
 
 ![image](https://user-images.githubusercontent.com/497520/174434331-4de4b74c-4977-4963-b249-8dbb42241eb8.png)
 * _Default settings:_ Always test default settings if no running TCP port was identified (with the automatically identified settings)
