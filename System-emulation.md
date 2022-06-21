@@ -51,14 +51,14 @@ The following overview highlights areas where the reimplementation was optimized
 * _EMBA extractor:_ The _EMBA_ extractor is more powerful compared to a binwalk-only approach
 
 ![image](https://user-images.githubusercontent.com/497520/174435534-9155354c-5359-4b0b-9042-ec1edc604fc2.png)
-* _Multiple root directories:_ _EMBA_ tests all identified root directories including all identified init scripts/binaries until an open TCP port is identified
+* _Multiple root directories:_ _EMBA_ tests all identified root directories including all identified init scripts/binaries until an open TCP port is identified or _EMBA_ is running out of possibilities
 
 ![image](https://user-images.githubusercontent.com/497520/174437916-e2e755c5-f161-4bd1-aa06-76a3d83ace22.png)
 * _rdinit vs. init:_ If we identify a kernel panic we try the other mechanism
 
 ![image](https://user-images.githubusercontent.com/497520/174437846-7cbfde88-4afa-40b6-b63f-860dfc3cba7a.png)
 * _No preInit startup detection:_ If _EMBA_ does not detect a preInit script startup it tries the other init mechanism
-* _VLAN detection:_ Improved VLAN identification
+* _VLAN detection:_ Improved VLAN identification and configuration
 * _New inferService script:_ Detects more services for startup support
 * _Check online status:_ Improved running system and service detection
 
@@ -72,7 +72,7 @@ The following overview highlights areas where the reimplementation was optimized
 * _Reporting:_ Final web reporter with improved log coloring
 
 ![image](https://user-images.githubusercontent.com/497520/174434295-877077d3-2042-45c8-b2a5-3a6253206b70.png)
-* _Qemu archive:_ _EMBA_ creates a tgz archive with all needed components included (for later analysis)
+* _Qemu archive:_ _EMBA_ creates a final archive with all needed components included (for later re-run of the emulation and further analysis)
 
 ![image](https://user-images.githubusercontent.com/497520/174434395-90546eec-2447-4fda-a0cd-b0449257d72a.png)
 
