@@ -15,7 +15,7 @@ After a complete redesign we published the new and improved system emulation mod
 * As both projects are not actively maintained any more, we decided to completely reimplement them as _EMBA_ modules
 * Automated testing of emulation and basic checks as additional testing modules are realized as _L*_-modules
 * Multiple improvements of emulation capabilities are already in place
-* There is a lot of room for future improvements (e.g., new kernels, more testing modules, better aggregator integration)
+* There is a lot of room for future improvements (e.g., new kernels, more testing modules, ...)
 
 # Adopted EMBA architecture
 
@@ -98,7 +98,6 @@ Additionally, there is a scan profile available for enabling system emulation on
 * _Further Kernels:_ Porting the instrumented kernel and needed pre-compiled binaries and libraries to more architectures (x86, PPC, x64, ...)
 * _More check modules:_ Implement more analysis modules
 * _Arachni docker support:_ Check if we can get Arachni working in our docker setup
-* _Aggreagator integration:_ Better integration into the final _EMBA_ aggregator
 
 # Ack and contribution
 
