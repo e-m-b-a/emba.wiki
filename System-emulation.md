@@ -1,7 +1,7 @@
 ### This page describes a future feature. You have found it, enjoy the preview of the system emulation feature of _EMBA_ coming in July/August 2022.
 
 ***
-
+With emulation it is possible to move the static only firmware analysis process to the next level. **We call it hybrid firmware analysis.**
 
 _EMBA_ is using emulation during firmware analysis now for a while. For example a technique called [user-mode emulation](https://en.wikipedia.org/wiki/QEMU#Operating_modes) emulates applications from the tested firmware to gain new insights. This mechanism improves the version detection capabilities massively and at the end the identification of known vulnerabilities and exploits. For further details take a look at the documentation [here](https://github.com/e-m-b-a/emba/wiki/Usermode-Emulator). But this technique has its limits and is currently only used for our so called 1-day vulnerability detection.
 
