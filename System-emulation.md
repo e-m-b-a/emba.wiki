@@ -17,7 +17,7 @@ Starting with this [pull request](https://github.com/e-m-b-a/emba/pull/167) _EMB
 After a complete rework we published the new and improved system emulation modules in August 2022 with [_EMBA_ version 1.1.0 (Vegas Edt.)](https://github.com/e-m-b-a/emba/releases). This release is based on the evolution of firmadyne called [FirmAE](https://github.com/pr0v3rbs/FirmAE). _EMBAs_ system emulation is not a strict re-implementation of firmadyne or FirmAE, it is more the next generation of it. System emulation can now be used during firmware analysis with _EMBA_ in a complete automated way.
 
 ## Overview - some facts
-* System emulation is now used during automated firmware analysis
+* System emulation can now be used in automated firmware analysis
 * The system emulator is heavily based on [firmadyne](https://github.com/firmadyne/firmadyne) and [FirmAE](https://github.com/pr0v3rbs/FirmAE/)
 * As both projects are not actively maintained any more, we decided to completely reimplement them as _EMBA_ modules
 * Automated testing of emulation and basic checks as additional testing modules are realized as _L*_-modules
