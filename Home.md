@@ -17,9 +17,10 @@ To find out more about the individual functions of *EMBA*, installation instruct
 ## Motivation
 There is a wide range of software that can analyze firmware, with a focus on Linux-based firmware, but none of them have lived up to our expectations. That's why we combined the best open-source tools from our community here into one simple application and built a framework for it so that *EMBA* can give you the best result in the end. The main focus of *EMBA* is to be easy to use, easy to customize and still be able to identify all possible weak points. In the beginning of this project, we decided, that *EMBA* should be able to run with as few parameters as possible. Using *EMBA* should improve your workflow and not take hours to learn how to use. During the development, we added many new features without compromising the simplicity. This is also why we use *bash* and have no plans to rewrite *EMBA* in another language. As a pentester, you use your terminal on a daily basis and normally you should find it very easy to adapt and extend *EMBA* to your needs.
 
-## Publications and Talks
+## Publications, Talks and Live demos
+- EMBA - Black Hat USA Arsenal 2022 (August 2022) [Schedule](https://www.blackhat.com/us-22/arsenal/schedule/index.html#emba--open-source-firmware-security-testing-26596) _[EN]_
 - EMBA - Talk at the Troopers 2022 (June 2022) [Schedule](https://troopers.de/troopers22/talks/uvev7x/) _[EN]_
-- EMBA - Black Hat Asia 2022 (May 2022) [Schedule](https://www.blackhat.com/asia-22/arsenal/schedule/index.html#emba-open-source-firmware-security-testing-26210) _[EN]_
+- EMBA - Black Hat Asia Arsenal 2022 (May 2022) [Schedule](https://www.blackhat.com/asia-22/arsenal/schedule/index.html#emba-open-source-firmware-security-testing-26210) _[EN]_
 - EMBA - Talk at the Security Forum 2022 (May 2022) - [Schedule](https://www.securityforum.at/emba-open-source-firmware-security-testing/) _[DE]_
 - EMBA - Talk at the rC3 now/here 2021 (28.12.2021) [Fahrplan](https://cfp.franconian.net/end-of-year-event-2021/talk/NPQKX8/)/[Slides](https://cfp.franconian.net/media/end-of-year-event-2021/submissions/NPQKX8/resources/EMBA-Firmware-analysis-rC3-2021_hE7KV74.pdf) _[DE/EN]_
 - [EMBArk AMOS project presentation (14.07.2021)](https://youtu.be/8FeSpuRXvYA) _[EN]_
