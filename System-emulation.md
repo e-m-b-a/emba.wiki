@@ -3,7 +3,9 @@
 ***
 <p align="center">
 With emulation it is possible to move the static only firmware analysis process to the next level.
-<b>We call it hybrid firmware analysis.</b>
+</p>
+<p align="center">
+<b>We call this hybrid firmware analysis.</b>
 </p>
 
 ***
