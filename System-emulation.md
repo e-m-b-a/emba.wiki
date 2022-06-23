@@ -31,7 +31,8 @@ The basic design principles of _EMBA_ includes a highly modular and flexible arc
 
 ![image](https://user-images.githubusercontent.com/497520/174064461-bc4cfef9-52ad-446f-bcb6-39456cc1e8bd.png)
 
-This category includes all system emulation modules. These modules are executed after the usual _EMBA_ standard checking modules (S*) and are able to use the results from the checking modules. Currently these modules are running in a non-threaded mode. Within this new category _EMBA_ is doing the following tasks:
+This category includes all system emulation modules. These modules are executed after the usual _EMBA_ standard checking modules (S*) and are able to use the results from these modules. Currently these modules are running in a non-threaded mode. Within this new category _EMBA_ is doing the following tasks:
+
 * Architecture check to evaluate if an appropriate kernel is available
 * Iterate through the identified root filesystems
 * Create a filesystem for emulation (per root directory)
@@ -47,7 +48,7 @@ This category includes all system emulation modules. These modules are executed 
 
 For our initial benchmark we used the dataset that was published by the authors of FirmAE (see [here](https://github.com/pr0v3rbs/FirmAE/#dataset)).
 
-We tested this dataset with firmadyne (for verification), with FirmAE (for verification) and with the fresh implementation from _EMBA_. The firmadyne and FirmAE tests were confirmed. The _EMBA_ tests were able to confirm a working re-implementation and additionally it was possible to confirm a _significant improvement_ of the emulation results.
+We tested this dataset with firmadyne and with FirmAE for verification. Afterwards the complete dataset was tested with the fresh implementation from _EMBA_. The firmadyne and FirmAE tests were confirmed. The _EMBA_ tests were able to confirm a working re-implementation and additionally it was possible to confirm a _significant improvement_ of the emulation results.
 
 ![image](https://user-images.githubusercontent.com/497520/174400237-7fe093d4-e4f4-4d02-8e2f-c2bb053891dd.png)
 
@@ -55,25 +56,25 @@ Further benchmarks with firmware files not covered by the FirmAE testset showed 
 
 # Improved areas
 
-The following overview highlights areas where the reimplementation was optimized through _EMBA_:
+The following overview highlights areas where the _EMBA_ reimplementation was optimized:
 
 * _EMBA module architecture:_ Not multiple scripts in different languages - see [here](https://github.com/e-m-b-a/emba/wiki/Full-system-mode-emulation#improved-emba-architecture)
 * _EMBA extractor:_ The _EMBA_ extractor is more powerful compared to a binwalk-only approach
 
 ![image](https://user-images.githubusercontent.com/497520/174435534-9155354c-5359-4b0b-9042-ec1edc604fc2.png)
-* _Multiple root directories:_ _EMBA_ tests all identified root directories including all identified init scripts/binaries until an open TCP port is identified or _EMBA_ is running out of possibilities
+* _Multiple root directories:_ _EMBA_ supports multiple root directories including all identified init scripts/binaries and tests the emulation until an open TCP port is identified or _EMBA_ is running out of possibilities
 
 ![image](https://user-images.githubusercontent.com/497520/174437916-e2e755c5-f161-4bd1-aa06-76a3d83ace22.png)
 * _rdinit vs. init:_ If we identify a kernel panic we try the other mechanism
 
 ![image](https://user-images.githubusercontent.com/497520/174437846-7cbfde88-4afa-40b6-b63f-860dfc3cba7a.png)
-* _No preInit startup detection:_ If _EMBA_ does not detect a preInit script startup it tries the other init mechanism
+* _preInit startup detection:_ If _EMBA_ does not detect a preInit script startup it tries the other init mechanism
 * _VLAN detection:_ Improved VLAN identification and configuration
 * _New inferService script:_ Detects more services for startup support
 * _Check online status:_ Improved running system and service detection
 
 ![image](https://user-images.githubusercontent.com/497520/174434331-4de4b74c-4977-4963-b249-8dbb42241eb8.png)
-* _Default settings:_ Always test default settings if no running TCP port was identified (with the automatically identified settings)
+* _Default settings:_ Always test default settings as fallback if no reachable TCP port was identified (with the automatically identified settings)
 
 ![image](https://user-images.githubusercontent.com/497520/174437957-b022e5e2-ed54-4d0d-9499-710bcd417728.png)
 * _Further analysis:_ Further analysis tasks are easy to implement with _EMBA_ modules
@@ -92,10 +93,10 @@ The following command shows a useful combination of _EMBA_ parameters for initia
 ```bash
 └─$ sudo ./emba.sh -f ~/firmware.bin -l ~/emba_logs -s -z -t -W -m S24 -m S25 -Q
 ```
-* -Q: Enable system emulation modules
-* -m S24 -m S25: Uses the kernel modules from the analyzers. The results are improving the system emulation
-* -W: Enable web report (not mandatory)
-* -s -z -t: Improve output of paths in log, colorize log, threading (all not mandatory, but recommended)
+* `-Q`: Enable system emulation modules
+* `-m S24 -m S25`: Uses the kernel modules from the analyzers. The results are improving the system emulation
+* `-W`: Enable web report (not mandatory)
+* `-s -z -t`: Improve output of paths in log, colorize log, threading (all not mandatory, but recommended)
 
 Additionally, there is a scan profile available for enabling system emulation on a default scan:
 ```bash
@@ -104,12 +105,12 @@ Additionally, there is a scan profile available for enabling system emulation on
 
 # Further areas of upcoming improvements
 
-* _Code and modules cleanup:_ The current code is fully working but needs further cleanup
+* _Code and modules cleanup:_ The current code is fully working but needs further cleanup for long time maintenance
 * _Further Kernels:_ Porting the instrumented kernel and needed pre-compiled binaries and libraries to more architectures (x86, PPC, x64, ...)
-* _More check modules:_ Implement more analysis modules
+* _More check modules:_ Implement further analysis modules
 * _Arachni docker support:_ Get Arachni working in our read-only docker setup
 
-# Ack and contribution
+# ACK and contribution
 
 Please check out the great work from the original authors of firmadyne [here](https://github.com/firmadyne). Also check out the massive improvements of firmadyne by the FirmAE authors [here](https://github.com/pr0v3rbs/FirmAE/#dataset).   
 We can't thank those people enough for their inspiring work and hope we can carry on the torch with _EMBA_ and if you want to help us in improving this new feature, then think about what is still missing and implement it. We are waiting for your [contributions](https://github.com/e-m-b-a/emba/pulls) or your inspiring [ideas and valuable bug reports](https://github.com/e-m-b-a/emba/issues).
