@@ -52,7 +52,7 @@ We tested this dataset with firmadyne and with FirmAE for verification. Afterwar
 
 ![image](https://user-images.githubusercontent.com/497520/174400237-7fe093d4-e4f4-4d02-8e2f-c2bb053891dd.png)
 
-Further benchmarks with firmware files not covered by the FirmAE testset showed a much higher successrate from _EMBA_ compared to firmadyne and FirmAE.
+Further benchmarks with firmware files not covered by the original FirmAE testset showed a much higher successrate from _EMBA_ compared to firmadyne and FirmAE.
 
 # Improved areas
 
