@@ -3,10 +3,11 @@
 ```
 .
 ├── config/
+├── config/scan-profiles/
 ├── helpers/
 ├── installer/
 ├── modules/
-├── scan-profiles/
+├── external
 ├── Dockerfile
 ├── check_project.sh
 ├── docker-compose.yml
