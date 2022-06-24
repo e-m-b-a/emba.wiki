@@ -59,8 +59,7 @@ Searches for typical package archives like *.deb, *.ipk or *.apk and extracts th
 
 
 - **P99 Binary firmware basic analyzer**   
-Identifies the operating system. Currently, it tries to identify *VxWorks*, *eCos*, *Adonis*, *Siprotec*, *yC/OS*, and *Linux*. If no *Linux* operating system is found, then it also tries to identify the target architecture (currently with *binwalk* only). On a *Linux* operating system this will be skipped and the core modules will take this task.   
-[[images/p70-os_detect-arch_detect.png]]
+This module performs some last preparation tasks before starting the analysis through the Core modules.
 
 #### Core modules (S):    
 ##### These are the core modules of *EMBA*. This includes checks for possible vulnerabilities, hardening measures or just interesting details of the firmware. These modules are currently optimized for *Linux* systems.
