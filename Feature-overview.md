@@ -175,13 +175,11 @@ Checks files with [*yara*](https://virustotal.github.io/yara/) for suspicious pa
 
 - **S115 Software component and version detection via usermode emulation**   
 Emulates firmware executables with [*qemu*](https://www.qemu.org) to identify version details. This module and needs to be activated separately via the `-E` switch. It is also recommended to only use this technique in a dockerized environment.   
-[[images/s115_usermode_emulator.png]]   
-**[Learn more about the emulator.](https://github.com/e-m-b-a/emba/wiki/Emulator)**
 
 - **S116 Extract version information from S115**   
 Analyzes the results from the user-mode emulator (S115) and extracts version details.
-
 ![image](https://user-images.githubusercontent.com/497520/175514841-91e0a8a6-98c4-4194-a289-6b9bb79fc611.png)
+**[Learn more about the emulator.](https://github.com/e-m-b-a/emba/wiki/Emulator)**
 
 - **S120 Check binaries with *cwe-checker***  
 Runs [*cwe-checker*](https://github.com/fkie-cad/cwe_checker) to check binary for common bug classes such as vicious functions or integer overflows. As the runtime is quite long, it needs to be activated separately via `-c` switch.
