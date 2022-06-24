@@ -194,7 +194,8 @@ Aggregates all found version numbers together from S06, S09, S25 and S116 and se
 **[Learn more about the aggregator.](https://github.com/e-m-b-a/emba/wiki/Aggregator)**
 
 - **F50 Final aggregator**   
-Generates the final summary and report of the firmware analysis.   
+Generates the final summary and report of the firmware analysis. 
+![image](https://user-images.githubusercontent.com/497520/175531195-4e4887f2-67a7-4496-b85c-fe8da2ae7130.png)
 ![image](https://user-images.githubusercontent.com/497520/175530149-8c2f38ef-aa70-439f-a666-00d787f51b02.png)
 ![image](https://user-images.githubusercontent.com/497520/175530189-05d8bee9-fac2-4c06-ba6f-2c52687b1707.png)
 **[Learn more about the aggregator.](https://github.com/e-m-b-a/emba/wiki/Aggregator)**
