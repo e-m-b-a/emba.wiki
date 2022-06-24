@@ -61,8 +61,8 @@ Searches for typical package archives like *.deb, *.ipk or *.apk and extracts th
 - **P99 Binary firmware basic analyzer**   
 This module performs some last preparation tasks before starting the analysis through the Core modules.
 
-#### Core modules (S):    
-##### These are the core modules of *EMBA*. This includes checks for possible vulnerabilities, hardening measures or just interesting details of the firmware. These modules are currently optimized for *Linux* systems.
+### Core modules (S):    
+#### These are the core modules of *EMBA*. This includes checks for possible vulnerabilities, hardening measures or just interesting details of the firmware. These modules are currently optimized for *Linux* systems.
 
 - **S05 Firmware and testing details**   
 Counts the number of files and executables in firmware and stores the firmware structure in the log files.
@@ -187,8 +187,8 @@ Scans result from S115 and extracts version numbers.
 - **S120 Check binaries with *cwe-checker***  
 Runs [*cwe-checker*](https://github.com/fkie-cad/cwe_checker) to check binary for common bug classes such as vicious functions or integer overflows. As the runtime is quite long, it needs to be activated separately via `-c` switch.
 
-#### Finishing modules (F):
-##### These modules are the last ones in an *EMBA* run. They are used for summarizing and presenting an overview of the results of previous modules.  
+### Finishing modules (F):
+#### These modules are the last ones in an *EMBA* run. They are used for summarizing and presenting an overview of the results of previous modules.  
 
 - **F10 License summary**   
 Collects license details and gives a list with binaries, identified version and the corresponding license (if available). The license details are maintained in the configuration file `config/bin_version_strings.cfg`.
