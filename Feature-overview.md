@@ -185,15 +185,16 @@ Runs [*cwe-checker*](https://github.com/fkie-cad/cwe_checker) to check binary fo
 #### These modules are the last ones in an *EMBA* run. They are used for summarizing and presenting an overview of the results of previous modules.  
 
 - **F10 License summary**   
-Collects license details and gives a list with binaries, identified version and the corresponding license (if available). The license details are maintained in the configuration file `config/bin_version_strings.cfg`.
+Collects license details and gives a list with binaries, identified version and the corresponding license (if available). The license details are maintained in the configuration file `config/bin_version_strings.cfg`.     
+![image](https://user-images.githubusercontent.com/497520/175529741-7c22d456-94a4-4f61-bd0e-a2ed0688c691.png)
 
 - **F20 Final CVE aggregator**   
-Aggregates all found version numbers together from S09, S25 and S115 and searches with [*cve-search*](https://github.com/cve-search/cve-search) for known vulnerabilities. Finally it checks multiple sources for known exploits that could possible be used against the target system.   
-[[images/f19_cve_aggregator.png]]
+Aggregates all found version numbers together from S06, S09, S25 and S116 and searches with [*cve-search*](https://github.com/cve-search/cve-search) for known vulnerabilities. Finally it checks multiple sources for known exploits that could possible be used against the target system.   
+![image](https://user-images.githubusercontent.com/497520/175530003-8b458e2f-03bd-47d7-9550-6c02dc7d0eb1.png)
 **[Learn more about the aggregator.](https://github.com/e-m-b-a/emba/wiki/Aggregator)**
 
 - **F50 Final aggregator**   
 Generates the final summary and report of the firmware analysis.   
-[[images/f50_base_aggregator1.png]]   
-[[images/f50_base_aggregator2.png]]   
+![image](https://user-images.githubusercontent.com/497520/175530149-8c2f38ef-aa70-439f-a666-00d787f51b02.png)
+![image](https://user-images.githubusercontent.com/497520/175530189-05d8bee9-fac2-4c06-ba6f-2c52687b1707.png)
 **[Learn more about the aggregator.](https://github.com/e-m-b-a/emba/wiki/Aggregator)**
