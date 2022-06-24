@@ -28,8 +28,9 @@ All installation modules. This is quite helpful, because our previous installer 
 #### `modules/`
 All *EMBA* features are available as separate modules. They are separated in three categories:
 
-**P..**: Pre-Modules, they are mostly for the firmware extraction.
-**S..**: Main-Modules
+**P..**: Pre-Modules, they are mostly for the firmware extraction.\
+**S..**: Main-Modules\
+**L..**: System-mode emulation Modules\
 **F..**: Final-Modules, they are collecting all the results from the main modules and aggregating them at the end.
 
 #### `scan-profiles/`
