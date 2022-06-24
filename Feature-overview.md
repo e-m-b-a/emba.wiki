@@ -73,7 +73,7 @@ Checks for typical marker of known distributions like Kali Linux, Debian or Open
 
 - **S09 Binary firmware version detection**   
 Iterates through all binaries of the firmware and does static version detection. These versions are used from the F20 module to detect outdated software components and the corresponding vulnerabilities (CVE) and possible exploits.   
-[[images/s09_binare_version_detetection.png]]
+![image](https://user-images.githubusercontent.com/497520/175515233-1cf2c871-3dd3-4507-b5b0-ca1a7a823691.png)
 
 - **S10 Check binaries**   
 This module was the first module that existed in *EMBA*. The main idea is to identify the binaries that are using interesting and weak functions (e.g. strcpy) and to establish a ranking of areas to look at first.   
@@ -105,10 +105,7 @@ Checks for bugs, stylistic errors, etc. in python scripts, then it lists the fou
 - **S22 Check php scripts with [*progpilot*](https://github.com/designsecurity/progpilot)**   
 Checks for bugs, stylistic errors, etc. in php scripts, then it lists the found error types. It also checks the `php.ini` file.
 
-- **S22 Check php scripts with [*progpilot*](https://github.com/designsecurity/progpilot)**   
-Checks for bugs, stylistic errors, etc. in php scripts, then it lists the found error types. It also checks the `php.ini` file.
-
-- **S24 Check kernel**   
+- **S24 Find kernel and startup parameters in extracted files**   
 Identifies the kernel file and the init command line.
 
 - **S25 Check kernel**   
