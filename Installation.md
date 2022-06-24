@@ -1,4 +1,4 @@
-We strongly recommend that you run *EMBA* inside a virtual machine with a actual Kali Linux and use the default docker mode. \
+We strongly recommend that you run *EMBA* inside a virtual machine with a current version of Kali Linux. Additionally the default (docker) mode should be used. \
 **WARNING: Do not use *EMBA* in *developer* mode (`-D`) as it can execute malicious code (e.g. s115 module) and harm your host system! Only use it if you know what you are doing.**
 
 *EMBA* can be run in two modes, Classic and Developer. In the classic variant, *EMBA* and all modules are executed inside the Docker container. Developer mode is intended to be used exclusively for development and not on a regular basis. The standard *Docker* variant only requires *Docker* and *cve-search* to be installed on the host (`sudo ./installer.sh -d`) and *EMBA* will install everything else in the *Docker* container itself during of the first run.
@@ -6,7 +6,7 @@ We strongly recommend that you run *EMBA* inside a virtual machine with a actual
 ## Prerequisites
 
 *EMBA* is using a lot of other tools in the background (mostly open-source). The needed system resources depend a lot on the firmware you are going to analyse. Usually *EMBA* runs quite smooth in the following environment:
-* VMware running a current Kali Linux (currently we are using 2022/01)
+* VMware running a current Kali Linux (currently we are using 2022/02)
 * RAM: 8GB-16GB   
   (8GB RAM is the bare minimum as the installer will fail if it's less - there are some workarounds, but in our use case it was always easier to add more RAM. If you are willing to fix it: [Look at this issue before attempting it.](https://github.com/e-m-b-a/emba/issues/118#issuecomment-876202630))
 * Processors: 4-8 CPU cores
