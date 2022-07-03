@@ -105,7 +105,6 @@ Additionally, there is a scan profile available for enabling system emulation on
 
 # Further areas of upcoming improvements
 
-* _Code and modules cleanup:_ The current code is fully working but needs further cleanup for long time maintenance
 * _Further Kernels:_ Porting the instrumented kernel and needed pre-compiled binaries and libraries to more architectures (x86, PPC, x64, ...)
 * _More check modules:_ Implement further analysis modules
 
