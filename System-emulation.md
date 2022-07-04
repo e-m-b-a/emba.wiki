@@ -50,7 +50,7 @@ For our initial benchmark we used the dataset that was published by the authors 
 
 We tested this dataset with firmadyne and with FirmAE for verification. Afterwards the complete dataset was tested with the fresh implementation from _EMBA_. The firmadyne and FirmAE tests were confirmed. The _EMBA_ tests were able to confirm a working re-implementation and additionally it was possible to confirm a _significant improvement_ of the emulation results.
 
-![image](https://user-images.githubusercontent.com/497520/174400237-7fe093d4-e4f4-4d02-8e2f-c2bb053891dd.png)
+![image](https://user-images.githubusercontent.com/497520/177111563-2625556e-c158-4974-89cb-066e04ffd92b.png)
 
 Further benchmarks with firmware files not covered by the original FirmAE testset showed a much higher successrate from _EMBA_ compared to firmadyne and FirmAE.
 
