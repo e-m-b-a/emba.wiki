@@ -20,7 +20,7 @@ There is a wide range of software that can analyze firmware, with a focus on Lin
 ## Publications, Talks and Live demos
 - EMBA - DEF CON 30 Demo Labs - USA 2022 (August 2022) [Schedule](https://forum.defcon.org/node/239774) _[EN]_
 - EMBA - Black Hat Arsenal - USA 2022 (August 2022) [Schedule](https://www.blackhat.com/us-22/arsenal/schedule/index.html#emba--open-source-firmware-security-testing-26596) _[EN]_
-- EMBA - Talk at the Troopers 2022 (June 2022) [Schedule](https://troopers.de/troopers22/agenda/tr22-1042-emba-open-source-firmware-security-testing/) _[EN]_
+- EMBA - Talk at the TROOPERS22 (June 2022) [Schedule](https://troopers.de/troopers22/agenda/tr22-1042-emba-open-source-firmware-security-testing/) _[EN]_
 - EMBA - Black Hat Asia Arsenal 2022 (May 2022) [Schedule](https://www.blackhat.com/asia-22/arsenal/schedule/index.html#emba-open-source-firmware-security-testing-26210) _[EN]_
 - EMBA - Talk at the Security Forum 2022 (May 2022) - [Schedule](https://www.securityforum.at/emba-open-source-firmware-security-testing/) _[DE]_
 - EMBA - Talk at the rC3 now/here 2021 (28.12.2021) [Fahrplan](https://cfp.franconian.net/end-of-year-event-2021/talk/NPQKX8/)/[Slides](https://cfp.franconian.net/media/end-of-year-event-2021/submissions/NPQKX8/resources/EMBA-Firmware-analysis-rC3-2021_hE7KV74.pdf) _[DE/EN]_
