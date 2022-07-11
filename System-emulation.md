@@ -64,7 +64,7 @@ The following overview highlights areas where the _EMBA_ reimplementation was op
 ![image](https://user-images.githubusercontent.com/497520/174435534-9155354c-5359-4b0b-9042-ec1edc604fc2.png)
 * _Multiple root directories:_ _EMBA_ supports multiple root directories including all identified init scripts/binaries and tests the emulation until an open TCP port is identified or _EMBA_ is running out of possibilities
 
-![image](https://user-images.githubusercontent.com/497520/174437916-e2e755c5-f161-4bd1-aa06-76a3d83ace22.png)
+![image](https://user-images.githubusercontent.com/497520/178284486-ec12ad9f-e373-488d-8929-357360645441.png)
 * _rdinit vs. init:_ If we identify a kernel panic we try the other mechanism
 
 ![image](https://user-images.githubusercontent.com/497520/174437846-7cbfde88-4afa-40b6-b63f-860dfc3cba7a.png)
