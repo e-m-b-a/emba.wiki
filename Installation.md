@@ -128,6 +128,7 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 - [*yara*](https://github.com/virustotal/yara)
 - [*Android payload dumper*](https://github.com/vm03/payload_dumper.git)
 - [*John the Ripper password cracker*](https://www.openwall.com/john/)
+- [*patool - portable archive file manager*](https://wummel.github.io/patool/)
 - yara rules:
   - [ahhh/YARA/crypto_signatures.yar](https://raw.githubusercontent.com/ahhh/YARA/master/crypto_signatures.yar)
   - [DiabloHorn/yara4pentesters/juicy_files.txt](https://raw.githubusercontent.com/DiabloHorn/yara4pentesters/master/juicy_files.txt)
