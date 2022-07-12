@@ -97,12 +97,8 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 
 - [*binwalk*](https://github.com/ReFirmLabs/binwalk)
 - [*Freetz-NG*](https://freetz-ng.github.io/freetz-ng/)
-- ~[*FACT extractor*](https://github.com/fkie-cad/fact_extractor) - removed after version 1.0.0~
 - [*EnGenius decryptor*](https://gist.github.com/ryancdotorg/914f3ad05bfe0c359b79716f067eaa99)
 - [*checksec*](https://github.com/slimm609/checksec.sh)
-- CVE and CVSS databases
-  - [cve.mitre.org database](https://cve.mitre.org)
-  - [nvd.nist.gov databases](https://nvd.nist.gov)
 - [*CISA known exploited vulnerabilities catalog*](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
 - [*CVE-Search*](https://github.com/CVE-Search/CVE-Search)
 - [*CVE-Searchsploit*](https://github.com/andreafioraldi/cve_searchsploit)
@@ -119,9 +115,7 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 - *OpenSSL*
 - [*uboot mkimage*](https://www.denx.de/wiki/DULG/UBootInstallTools)
 - [*objdump*](https://ftp.gnu.org/gnu/binutils)
-- ~*php* - optional (replaced by progpilot)~
 - [*pixd*](https://github.com/FireyFly/pixd)
-- ~[*pylint*](https://github.com/PyCQA/pylint) - optional (replaced by bandit(https://github.com/PyCQA/bandit))~
 - [*bandit*](https://github.com/PyCQA/bandit)
 - [*progpilot*](https://github.com/designsecurity/progpilot)
 - *qemu-user-static*
@@ -133,6 +127,7 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 - [*STACS - Static Token And Credential Scanner*](https://github.com/stacscan/stacs)
 - [*yara*](https://github.com/virustotal/yara)
 - [*Android payload dumper*](https://github.com/vm03/payload_dumper.git)
+- [*John the Ripper password cracker*](https://www.openwall.com/john/)
 - yara rules:
   - [ahhh/YARA/crypto_signatures.yar](https://raw.githubusercontent.com/ahhh/YARA/master/crypto_signatures.yar)
   - [DiabloHorn/yara4pentesters/juicy_files.txt](https://raw.githubusercontent.com/DiabloHorn/yara4pentesters/master/juicy_files.txt)
