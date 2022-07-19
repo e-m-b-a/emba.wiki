@@ -42,7 +42,7 @@ This category includes all system emulation modules. These modules are executed 
 * An emulation test run for identification of possible network settings
 * Setup networking
 * Run the firmware in an emulated environment
-* Do further analysis of the running system with tools like Nmap, Nikto, cutycapt, Arachni, testssl.sh
+* Do further analysis of the running system with tools like [Nmap](https://nmap.org/), [Nikto](https://cirt.net/Nikto2), [cutycapt](http://cutycapt.sourceforge.net/), [Arachni](https://www.arachni-scanner.com/), [testssl.sh](https://testssl.sh/)
 
 # Benchmark
 
