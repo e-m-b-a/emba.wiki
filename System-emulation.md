@@ -25,7 +25,7 @@ After a complete rework we published the new and improved system emulation modul
 * Multiple improvements of emulation capabilities are already in place
 * There is a lot of room for future improvements (e.g., new kernels, more testing modules, ...)
 
-# Adopted EMBA architecture
+# Enhanced EMBA architecture
 
 The basic design principles of _EMBA_ includes a highly modular and flexible architecture. Nevertheless, the new system emulation modules do not fit into the available module structure. With this in mind we created a new live tester module category (modules/L*).
 
