@@ -4,7 +4,7 @@
   - **[Referring sites](Referring-sites)**
 - **[Feature overview](Feature-overview)**
   - **[OS-Support](OS-support)**
-  - **[Usermode emulator](Usermode-Emulator)**
+  - **[User-mode emulator](User-mode-Emulator)**
   - **[Aggregator](Aggregator)**
   - **[Web report](Web-report)**
 - **[Installation](Installation)**
