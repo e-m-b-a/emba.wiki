@@ -79,10 +79,14 @@ Test firmware
 -g                Create grep-able log file in [log_path]/fw_grep.log
                   Schematic: MESSAGE_TYPE;MODULE_NUMBER;SUB_MODULE_NUMBER;MESSAGE
 -E                Enables automated qemu emulation tests (WARNING this module could harm your host!)
+-p [PROFILE]      Emba starts with a pre-defined profile (stored in ./scan-profiles)
+
+Developer options
 -D                Developer mode - EMBA runs on the host without container protection
 -S                STRICT mode - developer option to improve code quality (not enabled by default)
 -i                Ignores log path check
--p [PROFILE]      Emba starts with a pre-defined profile (stored in ./scan-profiles)
+-y                Overwrite log directory automaticially, even if it is not empty
+-j                No check for cve-search
 
 Web reporter
 -W                Activates web report creation in log path (overwrites -z)
@@ -114,7 +118,6 @@ Firmware details
 
 Help
 -h                Prints this help message
-
 ```
 
 ## Live systems *(NOT officially supported)*
