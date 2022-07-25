@@ -1,4 +1,5 @@
 * [DEF CON 30 Talk by Jay Lagorio - Tear Down this Zywall: Breaking Open Zyxel Encrypted Firmware](https://forum.defcon.org/node/241823#post241823) _[EN]_
+* [HackTricks book](https://book.hacktricks.xyz/hardware-physical-access/firmware-analysis) _[EN]_
 * [OWASP Firmware Security Testing Methodology](https://scriptingxss.gitbook.io/firmware-security-testing-methodology/) _[EN]_
 * [embedsysweekly.com newsletter issue 84](https://embedsysweekly.com/embedded-systems-issue84/) _[EN]_
 * [kitploit.com repository summary](https://www.kitploit.com/2021/01/emba-analyzer-for-linux-based-firmware.html) _[EN]_
