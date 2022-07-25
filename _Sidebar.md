@@ -11,6 +11,7 @@
   - **[Prerequisites](Installation#prerequisites)**
   - **[Classic](Installation#classic-installation)**
   - **[Developer](Installation#developer-installation)**
+  - **[Experimental WSL installation](Experimental-WSL-support)**
   - **[Dependencies](Installation#dependencies)**
   - **[System tools](Installation#system-tools)**
 - **[Usage](Usage)**
