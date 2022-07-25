@@ -84,3 +84,7 @@ With this in place we should be able to manually update the cve database:
 ```
 
 ![image](https://user-images.githubusercontent.com/497520/180618704-72f135d6-b331-400a-a9b6-ec80e7a2bd2d.png)
+
+If everything works you should be able to perform a firmware analysis with EMBA:
+
+![image](https://user-images.githubusercontent.com/497520/180701670-31c87f1c-0eca-4988-8644-e96a12889d7c.png)
