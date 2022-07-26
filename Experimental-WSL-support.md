@@ -1,4 +1,4 @@
-Thanks to https://twitter.com/jaylagorio we have tried to get EMBA running under WSL. There are some pitfalls that I want to show here. The following documentation is a quick howto to get EMBA up and running. In the near future I probably will integrate the relevant stuff into the installer.
+Lately we have tried to get EMBA running under WSL. There are some pitfalls that I want to show here. The following documentation is a quick howto to get EMBA up and running.
 
 Open Power Shell on your Windows host (with admin privs):
 ```
