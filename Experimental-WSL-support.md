@@ -1,4 +1,6 @@
-Lately we have tried to get EMBA running under WSL. There are some pitfalls that I want to show here. The following documentation is a quick howto to get EMBA up and running.
+Lately we have tried to get EMBA running under WSL ([Windows subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/)). There are some pitfalls that I want to show here. The following documentation is a quick howto to get EMBA up and running in such an environment.
+
+**WARNING: This feature is highlighted as experimental. We do not recommend using it on a productive system. Please refer to our [prerequisits section](https://github.com/e-m-b-a/emba/wiki/Installation#prerequisites)**
 
 Open Power Shell on your Windows host (with admin privs):
 ```
@@ -25,7 +27,7 @@ PS C:\WINDOWS\system32> wsl --list --verbose
 
 ![image](https://user-images.githubusercontent.com/497520/180599572-98d3d618-e410-45be-b7e9-f33ba65cd9e5.png)
 
-As I have used the default ubuntu image I got the 20.04 LTS version. This version is not officially supported from EMBA. Let's give it a try:
+As I have used the default ubuntu image I got the **20.04 LTS** version. This version is not officially supported from EMBA. Nevertheless, let's give it a try:
 ```
 m1k3@md3znjec:~$ cat /etc/lsb-release
 DISTRIB_ID=Ubuntu
@@ -33,7 +35,7 @@ DISTRIB_RELEASE=20.04
 DISTRIB_CODENAME=focal
 DISTRIB_DESCRIPTION="Ubuntu 20.04 LTS"
 ```
-First of all, I was running into issues with my DNS settings. So, I disabled the auto update and set it fixed to 8.8.8.8:
+First of all, I was running into issues with my _DNS settings_. So, I disabled the auto update and set it fixed to 8.8.8.8:
 ```
 m1k3@md3znjec:~$ sudo vim /etc/wsl.conf
 m1k3@md3znjec:~$ cat /etc/wsl.conf
@@ -46,7 +48,7 @@ m1k3@md3znjec:~$ cat /etc/resolv.conf
 # generateResolvConf = false
 nameserver 8.8.8.8
 ```
-After changing the DNS settings it was possible to resolve hostnames. Now, we need to update docker-compose. Another EMBA user (https://github.com/erd0spy) has already shown how this will work: https://github.com/e-m-b-a/emba/issues/247
+After changing the DNS settings it was working as expected. As our Ubuntu is quite old, we need to update docker-compose. Another EMBA user (https://github.com/erd0spy) has already shown how this will work: https://github.com/e-m-b-a/emba/issues/247
 ```
 sudo curl -L https://github.com/docker/compose/releases/download/1.28.5/docker-compose-`uname -s`-`uname -m` -o /usr/local/bin/docker-compose
 sudo chmod +x /usr/local/bin/docker-compose
@@ -61,12 +63,12 @@ m1k3@md3znjec:~/emba$ sudo ./installer.sh -d
 ```
 
 ## Possible issues
-* Sometimes dockerd is not starting as expected -> start it manually before the installation process:
+* Sometimes dockerd is not starting as expected -> start it manually before the EMBA installation process:
 ```
 m1k3@md3znjec:~/emba$ sudo dockerd &
 ```
 
-* Sometimes mongod is not starting/working as expected -> try the installation again or install/start it manually
+* Sometimes mongod is not starting/working as expected -> try the installation again or install/start it manually after the installer is failing:
 
 ```
 m1k3@md3znjec:~/emba$ sudo mongod --config /etc/mongod.conf &
