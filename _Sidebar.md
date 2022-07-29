@@ -11,7 +11,7 @@
   - **[Prerequisites](Installation#prerequisites)**
   - **[Classic](Installation#classic-installation)**
   - **[Developer](Installation#developer-installation)**
-  - **[Ubuntu](Ubuntu-installation-notes)**
+  - **[Ubuntu installation notes](Ubuntu-installation-notes)**
   - **[Experimental WSL installation](Experimental-WSL-support)**
   - **[Dependencies](Installation#dependencies)**
   - **[System tools](Installation#system-tools)**
