@@ -1,7 +1,7 @@
 **Supported version:**
 ---------------------
 * Ubuntu 22.04 LTS
-* Ubuntu 20.04 LTS with some preparations (see https://github.com/e-m-b-a/emba/issues/247)
+* Ubuntu 20.04 LTS with some preparations (see [Issue 247](https://github.com/e-m-b-a/emba/issues/247))
 
 **Installation:**
 -------------
