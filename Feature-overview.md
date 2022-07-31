@@ -154,10 +154,6 @@ Searches explicitly for binaries like `gcc` or `gdb` and also binaries for post 
 - **S100 Search areas for command injection**   
 Looks for web-based files in folders like `www` and searches for very basic code execution patterns inside of them. *This module is currently in a very early state and needs massive improvements.*
 
-- **S103 Deep analysis of files for patterns**   
-Searches for files with a specified string pattern like `passwd` or `root` inside.   
-[[images/s103_deep_search.png]]
-
 - **S106 Deep analysis of files for private keys**   
 Searches for files with a private key inside.
 
