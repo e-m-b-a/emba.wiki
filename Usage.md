@@ -80,6 +80,9 @@ Test firmware
                   Schematic: MESSAGE_TYPE;MODULE_NUMBER;SUB_MODULE_NUMBER;MESSAGE
 -E                Enables automated qemu emulation tests (WARNING this module could harm your host!)
 -p [PROFILE]      Emba starts with a pre-defined profile (stored in ./scan-profiles)
+-Q                Enables automated qemu system emulation tests (WARNING this module could harm your host!)
+-P                Overwrite auto MAX_MODS (maximum modules in parallel) configuration
+-T                Overwrite auto MAX_MOD_THREADS (maximum threads per module) configuration
 
 Developer options
 -D                Developer mode - EMBA runs on the host without container protection
