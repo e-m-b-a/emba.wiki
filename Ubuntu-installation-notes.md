@@ -7,4 +7,6 @@
 -------------
 ❗ EMBA requires the user to (temporarily) remove the `snapd`-package to use the full-system-emulation.
 
+[HERE](https://onlinux.systems/guides/20220524_how-to-disable-and-remove-snap-on-ubuntu-2204) is a nice guide on how to use firefox without snapd.
+
 `sudo apt purge snapd`
