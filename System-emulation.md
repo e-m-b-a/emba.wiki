@@ -1,5 +1,3 @@
-### This page describes a future feature. You have found it, enjoy the preview of the system emulation feature of _EMBA_ that will be released on August the 1st 2022.
-
 ***
 <p align="center">
 With emulation it is possible to move the static only firmware analysis process to the next level.
