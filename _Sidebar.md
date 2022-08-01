@@ -5,6 +5,7 @@
 - **[Feature overview](Feature-overview)**
   - **[OS-Support](OS-support)**
   - **[User-mode emulator](User-mode-Emulator)**
+  - **[System emulation](System-emulation)**
   - **[Aggregator](Aggregator)**
   - **[Web report](Web-report)**
 - **[Installation](Installation)**
