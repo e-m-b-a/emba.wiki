@@ -1,6 +1,6 @@
 - **[Home](home)**
   - **[Motivation](home#motivation)**
-  - **[Publications](home#publications)**
+  - **[Publications](home#publications-talks-and-live-demos)**
   - **[Referring sites](Referring-sites)**
 - **[Feature overview](Feature-overview)**
   - **[OS-Support](OS-support)**
