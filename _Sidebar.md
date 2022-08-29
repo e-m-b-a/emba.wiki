@@ -6,6 +6,7 @@
   - **[OS-Support](OS-support)**
   - **[User-mode emulator](User-mode-Emulator)**
   - **[System emulation](System-emulation)**
+  - **[UEFI analysis](UEFI-analysis)**
   - **[Aggregator](Aggregator)**
   - **[Web report](Web-report)**
 - **[Installation](Installation)**
