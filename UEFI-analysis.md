@@ -26,4 +26,9 @@ This step is not essentially needed for this kind of firmware files.
 
 * Module S02 - FwHunt on all available files
 
+* EMBA Web reporter
+
+![image](https://user-images.githubusercontent.com/497520/187161263-7565e6f1-75e1-4828-8f76-f2cdc99dc000.png)
+
+
 _Warning: As this feature is highly experimental it is nearly not tested on a broad firmware base._
