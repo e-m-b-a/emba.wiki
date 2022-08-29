@@ -1,1 +1,29 @@
-tmp
+With this [PR](https://github.com/e-m-b-a/emba/pull/291) we introduced a new feature for analysing UEFI firmware. This feature is massively based on the open source project [FwHunt](https://github.com/binarly-io/fwhunt-scan) from Binarly.
+
+**Warning: We introduce new features in a very early phase to get feedback from the EMBA users as early as possible! This UEFI analysis feature is in a very early state and nearly not tested!**
+
+## Quick start
+
+_Warning: As this feature is highly experimental it is nearly not tested on a broad firmware base._
+* Download UEFI firmware (the following firmware is currently the only tested firmware): https://www.intel.com/content/www/us/en/download/19683/bios-update-for-the-intel-nuc-m15-laptop-kit-lapbc510-lapbc710-bctgl357.html?
+* Download firmware version _0064_
+* Start EMBA with the following options:
+```
+sudo ./emba.sh -f ~/bc0064.cap -l ~/emba_log_bc0064 -t -W -m s02
+```
+
+## Further notes
+
+* After the usual health checks EMBA starts with the pre-checker phase:
+
+![image](https://user-images.githubusercontent.com/497520/187158403-b0f847af-1025-47da-be98-a5cb67119bc0.png)
+
+* As EMBA has detected an AMI firmware it starts the extraction process with the [AMI BIOS Guard Extractor](https://github.com/platomav/BIOSUtilities/tree/refactor#ami-bios-guard-extractor):
+
+![image](https://user-images.githubusercontent.com/497520/187158765-0c2faa75-d8cd-44a7-b24c-3c17a53e7fef.png)
+
+* The next step is to walk through all of the available files and extract whatever possible via the deep extraction mode:
+This step is not essentially needed for this kind of firmware files.
+
+* Module S02 - FwHunt on all available files
+
