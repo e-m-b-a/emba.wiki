@@ -1,6 +1,7 @@
 With this [PR](https://github.com/e-m-b-a/emba/pull/291) we introduced a new feature for analysing UEFI firmware. This feature is massively based on the open source project [FwHunt](https://github.com/binarly-io/fwhunt-scan) from [Binarly](https://www.binarly.io/).
 
-**Warning: We introduce new features in a very early phase to get feedback from the EMBA users as early as possible! This UEFI analysis feature is in a very early state and nearly not tested!**
+**Warning: We introduce new features in a very early phase to get feedback from the EMBA users as early as possible! This UEFI analysis feature is in such an early state and nearly not tested in the field!**\
+**Please [let us know](https://github.com/e-m-b-a/emba/issues) which firmwares you have tested and what was working and what was failing**
 
 ## Quick start
 
