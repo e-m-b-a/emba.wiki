@@ -1,10 +1,9 @@
-With this [PR](https://github.com/e-m-b-a/emba/pull/291) we introduced a new feature for analysing UEFI firmware. This feature is massively based on the open source project [FwHunt](https://github.com/binarly-io/fwhunt-scan) from Binarly.
+With this [PR](https://github.com/e-m-b-a/emba/pull/291) we introduced a new feature for analysing UEFI firmware. This feature is massively based on the open source project [FwHunt](https://github.com/binarly-io/fwhunt-scan) from [Binarly](https://www.binarly.io/).
 
 **Warning: We introduce new features in a very early phase to get feedback from the EMBA users as early as possible! This UEFI analysis feature is in a very early state and nearly not tested!**
 
 ## Quick start
 
-_Warning: As this feature is highly experimental it is nearly not tested on a broad firmware base._
 * Download UEFI firmware (the following firmware is currently the only tested firmware): https://www.intel.com/content/www/us/en/download/19683/bios-update-for-the-intel-nuc-m15-laptop-kit-lapbc510-lapbc710-bctgl357.html?
 * Download firmware version _0064_
 * Start EMBA with the following options:
@@ -27,3 +26,4 @@ This step is not essentially needed for this kind of firmware files.
 
 * Module S02 - FwHunt on all available files
 
+_Warning: As this feature is highly experimental it is nearly not tested on a broad firmware base._
