@@ -13,8 +13,8 @@ sudo ./emba.sh -f ~/bc0064.cap -l ~/emba_log_bc0064 -t -W -m s02
 ```
 ## Typical issues
 
+* Currently a test with only the s02 module will take multiple hours
 * If you start EMBA with all modules (default profile, full profile or no profile at all) it will run for a very long time (e.g. for multiple days)
-* Currently a test with only the s02 module will take a long time (multiple hours)
 
 ## Further notes
 
