@@ -1,4 +1,4 @@
-* [DEF CON 30 Talk by Jay Lagorio - Tear Down this Zywall: Breaking Open Zyxel Encrypted Firmware](https://forum.defcon.org/node/241823#post241823)/[Slides](https://media.defcon.org/DEF%20CON%2030/DEF%20CON%2030%20presentations/Jay%20Lagorio%20-%20Tear%20Down%20this%20Zywall%20Breaking%20Open%20Zyxel%20Encrypted%20Firmware.pdf) _[EN]_
+* DEF CON 30 Talk by Jay Lagorio - Tear Down this Zywall: Breaking Open Zyxel Encrypted Firmware [Schedule](https://forum.defcon.org/node/241823#post241823)/[Slides](https://media.defcon.org/DEF%20CON%2030/DEF%20CON%2030%20presentations/Jay%20Lagorio%20-%20Tear%20Down%20this%20Zywall%20Breaking%20Open%20Zyxel%20Encrypted%20Firmware.pdf) _[EN]_
 * [HackTricks book](https://book.hacktricks.xyz/hardware-physical-access/firmware-analysis) _[EN]_
 * [OWASP Firmware Security Testing Methodology](https://scriptingxss.gitbook.io/firmware-security-testing-methodology/) _[EN]_
 * [embedsysweekly.com newsletter issue 84](https://embedsysweekly.com/embedded-systems-issue84/) _[EN]_
