@@ -98,6 +98,7 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 - [*binwalk*](https://github.com/ReFirmLabs/binwalk)
 - [*Freetz-NG*](https://freetz-ng.github.io/freetz-ng/)
 - [*EnGenius decryptor*](https://gist.github.com/ryancdotorg/914f3ad05bfe0c359b79716f067eaa99)
+- [*Unblob extractor*](https://github.com/onekey-sec/unblob)
 - [*checksec*](https://github.com/slimm609/checksec.sh)
 - [*CISA known exploited vulnerabilities catalog*](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
 - [*CVE-Search*](https://github.com/CVE-Search/CVE-Search)
@@ -132,6 +133,7 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 - [*FwHunt - UEFI firmware analyzer*](https://github.com/binarly-io/fwhunt-scan)
 - [*BIOSUtilities*](https://github.com/platomav/BIOSUtilities/tree/refactor)
 - [*CycloneDX - SBOM converter*](https://github.com/CycloneDX/cyclonedx-cli)
+- [*jchroot - a chroot with more isolation*](https://github.com/vincentbernat/jchroot)
 - yara rules:
   - [ahhh/YARA/crypto_signatures.yar](https://raw.githubusercontent.com/ahhh/YARA/master/crypto_signatures.yar)
   - [DiabloHorn/yara4pentesters/juicy_files.txt](https://raw.githubusercontent.com/DiabloHorn/yara4pentesters/master/juicy_files.txt)
