@@ -76,7 +76,11 @@ To get a better understanding, how the modules are working, just have a look at 
 
 ## Code quality
 
-We use [Shellcheck](https://github.com/koalaman/shellcheck) to check the code. You can install Shellcheck from the package sources (under Kali). However, it can happen here that it is not the latest version.
+We use [Shellcheck](https://github.com/koalaman/shellcheck) to check the complete *EMBA* code. You can install Shellcheck from the package sources (under Kali). However, it can happen that not the latest version is used.
 With the automatic workflow on Github, we always test the code with the latest release of Shellcheck. Therefore you have to manually check the version of your installed Shellcheck and update it if necessary. Simply download the latest release [here](https://github.com/koalaman/shellcheck/releases), unzip it and copy over the original Shellcheck file. 
 
-As second code quality gate all new modules/code needs to fulfill the bash strict mode (see [here](http://redsymbol.net/articles/unofficial-bash-strict-mode/) and [here](https://github.com/tests-always-included/wick/blob/master/doc/bash-strict-mode.md)). *EMBA* can be run in strict mode with the `-S` option. Before initiating a PR ensure your code is strict mode compatible.
+As second code quality gate all new modules/code needs to pass a [semgrep](https://github.com/returntocorp/semgrep) check with the community [bash modules](https://github.com/returntocorp/semgrep-rules/tree/develop/bash).
+
+As additional code quality gate all new modules/code needs to fulfill the bash strict mode (see [here](http://redsymbol.net/articles/unofficial-bash-strict-mode/) and [here](https://github.com/tests-always-included/wick/blob/master/doc/bash-strict-mode.md)). *EMBA* can be run in strict mode with the `-S` option. Before initiating a PR ensure your code is strict mode compatible.
+
+All of these checks are included in the `check_project.sh` script. In general let this script check your code before commiting to *EMBA*.
