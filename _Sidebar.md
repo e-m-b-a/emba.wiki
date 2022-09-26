@@ -22,6 +22,7 @@
   - **[Developer](Usage#developer)**
   - **[Docker](Usage#docker)**
   - **[Arguments](Usage#arguments)**
+  - **[Tweaking EMBA](Tweak-your-scan)**
   - **[Live system](Usage#live-systems-not-officially-supported)**
 - **[Development](Development)**
   - **[Structure](Development#structure-of-emba)**
