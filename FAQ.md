@@ -10,7 +10,7 @@ A: First, run the installer (`sudo ./installer.sh`). Usually you are going to st
 
 ### Q: Do I need administrative privileges to run *EMBA*?
 
-A: Currently Yes. In theory is should be fine if you have the privileges to start a docker container. So, it should be mostly fine to add your user in the docker group. As this is not fully tested and implemented we currently check for admin privileges. In the future we will change this.
+A: Currently Yes. In theory is should be fine if you have the privileges to start a docker container. So, it should be mostly fine to add your user in the docker group. As this is not fully tested and implemented we currently check for admin privileges. In the future we will change this (see https://github.com/e-m-b-a/emba/pull/324).
 
 ***
 
