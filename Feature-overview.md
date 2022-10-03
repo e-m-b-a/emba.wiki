@@ -189,6 +189,9 @@ Analyzes the results from the user-mode emulator (S115) and extracts version det
 - **S120 Check binaries with *cwe-checker***  
 Runs [*cwe-checker*](https://github.com/fkie-cad/cwe_checker) to check binary for common bug classes such as vicious functions or integer overflows. As the runtime is quite long, it needs to be activated separately via `-c` switch.
 
+### Live testing modules (L):
+#### These modules are trying to emulate the embedded device in system emulation mode. See also this [wiki page](https://github.com/e-m-b-a/emba/wiki/System-emulation) for further details.
+
 ### Finishing modules (F):
 #### These modules are the last ones in an *EMBA* run. They are used for summarizing and presenting an overview of the results of previous modules.  
 
