@@ -46,9 +46,8 @@ Decrypt and extracts QNAP firmware images with [qnap-utils](https://github.com/m
 - **P19 Mount BSD UFS images**   
 Mounts and copies BSD UFS images to your disk.
 
-- **P22 Extracts Zyxel firmware updates images**
+- **P22 Extracts Zyxel firmware updates images**   
 See also the [DEF CON 30 Talk - Tear Down this Zywall: Breaking Open Zyxel Encrypted Firmware](https://forum.defcon.org/node/241823) by Jay Lagorio for further details.
-
 
 - **P25 Extracts Android OTA update files**   
 Generates filesystem directory with [payload_dumper](https://github.com/vm03/payload_dumper)
