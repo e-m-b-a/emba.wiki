@@ -49,9 +49,18 @@ Mounts and copies BSD UFS images to your disk.
 - **P25 Extracts Android OTA update files**   
 Generates filesystem directory with [payload_dumper](https://github.com/vm03/payload_dumper)
 
+- **P59 Binwalk firmware extractor**   
+Analyzes firmware with [*binwalk*](https://github.com/ReFirmLabs/binwalk), checks entropy and extracts firmware to the log directory.
+![image](https://user-images.githubusercontent.com/497520/193592107-5bbac4ff-41ca-4932-ab1c-e2e4ae9f1736.png)
+
+
 - **P60 Binary firmware extractor**   
-Analyzes firmware with [*binwalk*](https://github.com/ReFirmLabs/binwalk), checks entropy and extracts firmware to the log directory. If this fails *EMBA* walks through all files and tries to extract every file with the corresponding extractor module - this is the **deep extraction mode**.   
-[[images/p20-binwalk-extractor.png]]
+If the extraction process of *EMBA* was failing this module walks through all files and tries to extract every file with the corresponding extractor module - this is the so called **deep extraction mode**.   
+
+- **P61 Unblob firmware extractor (evaluation module)**
+This module uses the unblob firmware extractor for extracting the firmware file. Currently this module is an evaluation module and the results are not used for the further testing process.
+![image](https://user-images.githubusercontent.com/497520/193592250-1540abc5-6292-489a-bc7f-e4fbfffa063a.png)
+
 
 - **P65 Package extractor**
 Searches for typical package archives like *.deb, *.ipk or *.apk and extracts them to the root directory.
@@ -188,6 +197,11 @@ Collects license details and gives a list with binaries, identified version and 
 Aggregates all found version numbers together from S06, S09, S25 and S116 and searches with [*cve-search*](https://github.com/cve-search/cve-search) for known vulnerabilities. Finally it checks multiple sources for known exploits that could possible be used against the target system.   
 ![image](https://user-images.githubusercontent.com/497520/175530003-8b458e2f-03bd-47d7-9550-6c02dc7d0eb1.png)
 **[Learn more about the aggregator.](https://github.com/e-m-b-a/emba/wiki/Aggregator)**
+
+- **F21 CycloneDX SBOM converter**
+
+![image](https://user-images.githubusercontent.com/497520/193592456-e04f480c-b369-4aa7-b259-48a43538bbe7.png)
+
 
 - **F50 Final aggregator**   
 Generates the final summary and report of the firmware analysis. 
