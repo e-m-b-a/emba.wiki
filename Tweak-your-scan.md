@@ -13,10 +13,7 @@ S99_grepit
 
 To verify the new settings you can start a new EMBA scan. In the main log file (_emba.log_) the following entries are shown:
 
-```
-xxx
-```
-
+![image](https://user-images.githubusercontent.com/497520/194563865-5f49ade8-a793-4d8e-9277-375a8fd93351.png)
 
 ## Blacklist and whitelist CVEs
 
