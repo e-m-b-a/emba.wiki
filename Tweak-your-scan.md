@@ -41,4 +41,7 @@ Especially if your system is running into resource issues you are able to tweak 
 -j                No check for cve-search
 ```
 
+This setting also speeds up the initial startup process.
+**WARNING:** If the cve-search environment is not fully working EMBA is not able to detect it. This could result in incomplete scanning results.
+
 ## Write your profiles
