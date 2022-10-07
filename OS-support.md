@@ -10,7 +10,7 @@ Most known firmware analyzers are optimized for Linux based firmware analysis. N
 * Adonis
 * Siprotec (based on VxWorks)
 * QNX
-* and others
+* and others (if you are running into issues or think EMBA is missing some special check, please open an [issue](https://github.com/e-m-b-a/emba/issues))
 
 ## VxWorks based Siprotec firmware
 
