@@ -1,0 +1,15 @@
+Most known firmware analyzers are optimized for Linux based firmware analysis. Nevertheless, there are a lot of other firmware types out there in the wild and a firmware analysis environment should be able to deal with them in some way.
+
+EMBA for example is able to perform some basic analysis tasks on UEFI firmware with binarly’s [FwHunt](https://github.com/binarly-io/fwhunt-scan) vulnerability scanner. Additionally *EMBA* can also perform some identification and basic analysis tasks on other operating systems like _VxWorks_, _SIPROTEC _and many more.
+
+## VxWorks based Siprotec firmware
+
+## UEFI firmware
+
+![image](https://user-images.githubusercontent.com/497520/187169131-aaa4764f-5554-4d36-b55e-7ddf0854650c.png)
+
+![image](https://user-images.githubusercontent.com/497520/187161263-7565e6f1-75e1-4828-8f76-f2cdc99dc000.png)
+
+See also this [wiki page](https://github.com/e-m-b-a/emba/wiki/UEFI-analysis).
+
+## 
