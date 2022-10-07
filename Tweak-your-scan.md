@@ -1,4 +1,4 @@
-*EMBA* includes a lot of configuration possibilities to tweak your firmware analysis procedure. In the following article we try to summarize some of them.
+*EMBA* includes multiple configuration possibilities to tweak your firmware analysis procedure. In the following article we try to summarize some of them.
 
 ## Blacklist modules
 
