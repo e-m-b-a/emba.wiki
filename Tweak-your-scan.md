@@ -11,7 +11,7 @@ S110_yara_check
 S99_grepit
 ```
 
-To verify the new settings you can start a new EMBA scan. In the main log file (emba.log) the following entries are shown:
+To verify the new settings you can start a new EMBA scan. In the main log file (_emba.log_) the following entries are shown:
 
 ```
 xxx
