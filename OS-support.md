@@ -16,6 +16,9 @@ Most known firmware analyzers are optimized for Linux based firmware analysis. N
 
 The following analysis results are from a VwWorks based SIPROTEC 5 firmware. The shown RTOS integration is in a very early stage. We are very interested in your feedback on what is currently working as expected and what not. Please open feature [requests, issues](https://github.com/e-m-b-a/emba/issues) or a [discussion](https://github.com/e-m-b-a/emba/discussions) on this topic.
 
+![image](https://user-images.githubusercontent.com/497520/194584845-c906b677-aad9-4667-b7b4-836912d11a68.png)
+
+
 ## UEFI firmware
 
 The following UEFI analysis environment is based on FwHunt from Binarly. The EMBA integration is in a very early stage. We are very interested in your feedback on what is currently working as expected and what not. Please open feature [requests, issues](https://github.com/e-m-b-a/emba/issues) or a [discussion](https://github.com/e-m-b-a/emba/discussions) on this topic.
