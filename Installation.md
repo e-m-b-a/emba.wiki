@@ -149,6 +149,7 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
   - [Nikto web server analyzer](https://cirt.net/Nikto2)
   - [Arachni web application analyzer](https://www.arachni-scanner.com/)
   - [GH0st3rs Routersploit fork](https://github.com/GH0st3rs/routersploit.git)
+  - [Metasploit Framework](https://github.com/rapid7/metasploit-framework)
 
 ## System tools
 
