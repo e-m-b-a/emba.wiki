@@ -20,6 +20,8 @@ sudo ./emba.sh -f ~/bc0064.cap -l ~/emba_log_bc0064 -t -W -m s02
 
 * After the usual health checks EMBA starts with the pre-checker phase:
 
+![image](https://user-images.githubusercontent.com/497520/194718597-cbaaee95-34f3-4855-9445-10fa2b88c65f.png)
+
 ![image](https://user-images.githubusercontent.com/497520/187158403-b0f847af-1025-47da-be98-a5cb67119bc0.png)
 
 * As EMBA has detected an AMI firmware it starts the extraction process with the [AMI BIOS Guard Extractor](https://github.com/platomav/BIOSUtilities/tree/refactor#ami-bios-guard-extractor):
