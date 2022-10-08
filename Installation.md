@@ -123,8 +123,6 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 - *qemu-user-static*
 - [*shellcheck*](https://github.com/koalaman/shellcheck)
 - [*sshdcc*](https://github.com/sektioneins/sshdcc)
-- *tree*
-- *unzip*
 - [*sudo parser*](https://github.com/CiscoCXSecurity/sudo-parser)
 - [*STACS - Static Token And Credential Scanner*](https://github.com/stacscan/stacs)
 - [*yara*](https://github.com/virustotal/yara)
@@ -194,6 +192,7 @@ The *EMBA* installer installs all the necessary external tools for smooth operat
 - *tee*
 - *touch*
 - *tr*
+- *tree*
 - *uniq*
 - *unzip*
 - *wc*
