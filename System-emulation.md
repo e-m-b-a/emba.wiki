@@ -104,7 +104,7 @@ Additionally, there is a scan profile available for enabling system emulation on
 # Further areas of upcoming improvements
 
 * _Further Kernels:_ Porting the instrumented kernel and needed pre-compiled binaries and libraries to more architectures (x86, PPC, x64, ...)
-* _More check modules:_ Implement further analysis modules
+* _More check modules:_ Implement further analysis modules (e.g., ~~Nmap~~, ~~Webapp~~, ~~Routersploit~~, ~~Metasploit~~)
 
 # ACK and contribution
 
