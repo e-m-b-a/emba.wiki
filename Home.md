@@ -24,10 +24,10 @@ There is a wide range of software that can analyze firmware, with a focus on Lin
 - EMBA - Talk at TROOPERS22 (June 2022) [Schedule](https://troopers.de/troopers22/agenda/tr22-1042-emba-open-source-firmware-security-testing/)/[Slides](https://de.slideshare.net/MichaelM85042/emba-firmware-analysis-troopers22) _[EN/EN]_
 - EMBA - Black Hat Arsenal - Asia 2022 (May 2022) [Schedule](https://www.blackhat.com/asia-22/arsenal/schedule/index.html#emba-open-source-firmware-security-testing-26210)/[Slides](https://de.slideshare.net/MichaelM85042/emba-firmware-analysis-black-hat-2022)/[Recording](https://youtu.be/DcaVUchmAl8) _[EN/EN]_
 - EMBA - Talk at the Security Forum 2022 (May 2022) - [Schedule](https://www.securityforum.at/emba-open-source-firmware-security-testing/) _[DE]_
-- EMBA - Talk at the rC3 now/here 2021 (28.12.2021) [Fahrplan](https://cfp.franconian.net/end-of-year-event-2021/talk/NPQKX8/)/[Slides](https://cfp.franconian.net/media/end-of-year-event-2021/submissions/NPQKX8/resources/EMBA-Firmware-analysis-rC3-2021_hE7KV74.pdf) _[DE/EN]_
-- [EMBArk AMOS project presentation (14.07.2021)](https://youtu.be/8FeSpuRXvYA) _[EN]_
+- EMBA - Talk at the rC3 now/here 2021 (December 2021) [Fahrplan](https://cfp.franconian.net/end-of-year-event-2021/talk/NPQKX8/)/[Slides](https://cfp.franconian.net/media/end-of-year-event-2021/submissions/NPQKX8/resources/EMBA-Firmware-analysis-rC3-2021_hE7KV74.pdf) _[DE/EN]_
+- [EMBArk AMOS project presentation (July 2021)](https://youtu.be/8FeSpuRXvYA) _[EN]_
 - [How to Search for Vulnerabilities in Embedded Software (03.06.2021)](https://www.apriorit.com/dev-blog/731-embedded-vunerability-search) _[EN]_
-- [Overview of EMBA on medium.com (24.03.2021)](https://p4cx.medium.com/emba-b370ce503602) _[EN]_
+- [Overview of EMBA on medium.com (March 2021)](https://p4cx.medium.com/emba-b370ce503602) _[EN]_
 
 ##### _[Languages: DE = German / EN = English]_
 
