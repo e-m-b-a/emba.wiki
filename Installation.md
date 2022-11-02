@@ -14,7 +14,7 @@ We strongly recommend that you run *EMBA* inside a virtual machine with a curren
 * Hard disk: 30GB-100GB of free disk space (the more the better)
 * For a typical installation (installer option `-d`), docker-compose version 1.29.x is the only tested version
 
-If you are using a recent Kali Linux, then the installer and *EMBA* itself should work fine. We are currently not testing alternative Linux distributions, but feel free to test it and modify *EMBA*, if needed. Don't forget to open a PR with your changes!
+If you are using a recent Kali Linux, then the installer and *EMBA* itself should work fine. We are currently not testing alternative Linux distributions, but feel free to test it and modify *EMBA*, if needed. Don't forget to open a [PR](https://github.com/e-m-b-a/emba/issues) with your changes!
 
 ## Classic installation
 
