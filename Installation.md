@@ -22,13 +22,12 @@ To install the necessary environment, you only have to run the install script wi
 ```
 sudo ./installer.sh -d
 ```  
-   
+**WARNING: The prepared docker image is around 12G and you need to download it in a compressed state with around 6G.**
+
 You should use the `-d` switch with the installer to run a typical installation. This will install needed dependencies (e.g. cve-search) on the host. Additionally it will download the *EMBA* docker image. *We recommend using this for the initial installation.* The default usage of *EMBA* is with the protection of a *Docker* environment, and therefore is very easy to maintain.
 
 **Good to know:**   
 If you are using an older distribution, it can happen that some of the installed programs (especially docker-compose) in the package sources correspond to an older version than is required for *EMBA*. To work around this potential problem: use a modern Debian derivative or manually update these tools. 
-
-During the first run, *EMBA* checks for updates of the docker image and downloads new images automatically. *Please be patient here, it may take a while.*
 
 - To build the *EMBA* container manually:   
   ```
