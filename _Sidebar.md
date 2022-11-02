@@ -2,7 +2,7 @@
   - **[Motivation](home#motivation)**
   - **[Publications](#publications-talks-and-live-demos)**
   - **[Referring sites](Referring-sites)**
-  - **[Star history](Github-star-history)
+  - **[Star history](Github-star-history)**
 - **[Feature overview](Feature-overview)**
   - **[OS-Support](OS-support)**
   - **[User-mode emulator](User-mode-Emulator)**
