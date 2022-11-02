@@ -149,6 +149,8 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
   - [GH0st3rs Routersploit fork](https://github.com/GH0st3rs/routersploit.git)
   - [Metasploit Framework](https://github.com/rapid7/metasploit-framework)
 
+We try to keep track of all the used projects [here](https://github.com/EMBA-support-repos).
+
 ## System tools
 
 The *EMBA* installer installs all the necessary external tools for smooth operation, but *EMBA* requires many system-internal tools. During our development on Kali these tools have always been on the system, and therefore are not reinstalled. 
