@@ -29,5 +29,6 @@
   - **[Structure](Development#structure-of-emba)**
   - **[Modules](Development#development-of-modules)**
   - **[Shellcheck](Development#shellcheck)**
+  - **[Rebuilding system-emulator environment](Rebuilding-system-emulator-environment)**
 - **[FAQ](FAQ)**
 - **[EMBArk enterprise environment](https://github.com/e-m-b-a/embark)**
