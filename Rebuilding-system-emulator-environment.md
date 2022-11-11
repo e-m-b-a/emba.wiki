@@ -2,29 +2,27 @@ TODO - see all the repos here https://github.com/EMBA-support-repos/
 
 This documentation is work in progress! Do not trust the info :)
 
-Cross-compiler
-=====
+## Cross-compiler
 
+https://github.com/richfelker/musl-cross-make
 
-
-Busybox
-=====
+## Busybox
 
 https://busybox.net/downloads/busybox-1.29.3.tar.bz2
 
-Libnvram
-=====
+## Libnvram
 
-Console
-=====
+## Console
 
-Linux Kernel
-=====
+
+## Linux Kernel
+
+### MIPS architecture
 
 Since MIPS systems can be either big-endian or little-endian, this kernel should be compiled for both endianness. The below instructions produce a little-endian (mipsel) kernel, but should be repeated for a big-endian (mipseb) kernel.
 
-Little-Endian (MIPSEL)
-----------------------
+#### Little-Endian (MIPSEL)
+
 
 Create the kernel build output directory:
 
@@ -42,8 +40,8 @@ The output kernel image will be generated at the following location:
 
 `build/mipsel/vmlinux`
 
-Big-Endian (MIPSEB)
--------------------
+#### Big-Endian (MIPSEB)
+
 
 Create the kernel build output directory:
 
@@ -61,12 +59,17 @@ The output kernel image will be generated at the following location:
 
 `build/mipseb/vmlinux`
 
+#### MIPS64
 
-Addons
-=====
+#### ARMel (Little Endian)
 
-Addons - strace
------
+sf and hf
 
-Addons - gdb
------
+#### x86
+
+
+## Addons
+
+### Addons - strace
+
+### Addons - gdb
