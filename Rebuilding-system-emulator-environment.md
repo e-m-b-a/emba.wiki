@@ -2,6 +2,8 @@ TODO - see all the repos here https://github.com/EMBA-support-repos/
 
 This documentation is work in progress! Do not trust the info :)
 
+The following documentation describes the process of building the binaries and kernels used by the [**system-emulation module**](https://github.com/e-m-b-a/emba/wiki/System-emulation) from *EMBA*.
+
 ## Cross-compiler
 
 In order to build any of the binaries used by EMBA, you will need different cross-compilation toolchains. To simplify the process of building these toolchains, we recommend using [musl-cross-make](https://github.com/richfelker/musl-cross-make) project.
