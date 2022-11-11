@@ -4,7 +4,7 @@ This documentation is work in progress! Do not trust the info :)
 
 ## Cross-compiler
 
-https://github.com/richfelker/musl-cross-make
+In order to build any of the binaries used by EMBA, you will need different cross-compilation toolchains. To simplify the process of building these toolchains, we recommend using [musl-cross-make](https://github.com/richfelker/musl-cross-make) project.
 
 ## Busybox
 
@@ -73,3 +73,7 @@ sf and hf
 ### Addons - strace
 
 ### Addons - gdb
+
+# Credits
+
+This documentation is based on the original documentation of the [FirmAE](https://github.com/pr0v3rbs/FirmAE) and the [firmadyne](https://github.com/firmadyne/firmadyne) project!
