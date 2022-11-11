@@ -8,7 +8,7 @@ The following documentation describes the process of building the binaries and k
 
 In order to build any of the binaries used by EMBA, you will need different cross-compilation toolchains. To simplify the process of building these toolchains, we recommend using [musl-cross-make](https://github.com/richfelker/musl-cross-make) project.
 
-There are multiple TARGET configurations possible. The following definitions are some of the used definitions:
+There are multiple TARGET configurations possible. The following definitions are some of the used definitions for building the toolchains used by *EMBA*:
 
 ```
 TARGET = i486-linux-musl
@@ -46,18 +46,17 @@ https://busybox.net/downloads/busybox-1.29.3.tar.bz2
 
 ## Linux Kernel
 
+Currently we are using nearly the original FirmAE kernel. The *EMBA* fork of it can be found [here](https://github.com/EMBA-support-repos/FirmAE_kernel-v4.1.git).
 ```
 git clone https://github.com/EMBA-support-repos/FirmAE_kernel-v4.1.git
 cd FirmAE_kernel-v4.1/
 ```
-
 
 ### MIPS architecture
 
 Since MIPS systems can be either big-endian or little-endian, this kernel should be compiled for both endianness. The below instructions produce a little-endian (mipsel) kernel, but should be repeated for a big-endian (mipseb) kernel.
 
 #### Little-Endian (MIPSEL)
-
 
 Create the kernel build output directory:
 
@@ -76,7 +75,6 @@ The output kernel image will be generated at the following location:
 `build/mipsel/vmlinux`
 
 #### Big-Endian (MIPSEB)
-
 
 Create the kernel build output directory:
 
