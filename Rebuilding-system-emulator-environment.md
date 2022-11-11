@@ -8,6 +8,33 @@ The following documentation describes the process of building the binaries and k
 
 In order to build any of the binaries used by EMBA, you will need different cross-compilation toolchains. To simplify the process of building these toolchains, we recommend using [musl-cross-make](https://github.com/richfelker/musl-cross-make) project.
 
+There are multiple TARGET configurations possible. The following definitions are some of the used definitions:
+
+```
+TARGET = i486-linux-musl
+TARGET = x86_64-linux-musl
+TARGET = arm-linux-musleabi
+TARGET = arm-linux-musleabihf
+TARGET = mips64-linux-musln32
+TARGET = mips64-linux-musl
+TARGET = mips64el-linux-musl
+TARGET = powerpc-linux-musl
+TARGET = powerpc64-linux-musl
+TARGET = mips-linux-musl
+TARGET = mipsel-linux-musl
+```
+I recommend using the mips or mipsel TARGET definition as a starting point.
+
+Another quite important setting is the version of the gcc that should be build. In our case we set this to version `6.5.0`:
+```
+GCC_VER = 6.5.0
+```
+Finally, we set the OUTPUT definition to a useful directory where we would store the toolchains:
+```
+OUTPUT = /opt/cross
+```
+Now it should be possible to start building the toolchain with `make`. After finishing it a `sudo make install` installs the toolchain to the TARGET directory.
+
 ## Busybox
 
 https://busybox.net/downloads/busybox-1.29.3.tar.bz2
