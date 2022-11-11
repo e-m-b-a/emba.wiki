@@ -1,6 +1,6 @@
 TODO - see all the repos here https://github.com/EMBA-support-repos/
 
-_**This documentation is work in progress! Do not trust the info :)**_
+_**This documentation is work in progress! Currently it is not recommend to trust the information :)**_
 
 The following documentation describes the process of building the binaries and kernels used by the [**system-emulation environment**](https://github.com/e-m-b-a/emba/wiki/System-emulation) from *EMBA*.
 
