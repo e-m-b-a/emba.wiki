@@ -19,6 +19,12 @@ https://busybox.net/downloads/busybox-1.29.3.tar.bz2
 
 ## Linux Kernel
 
+```
+git clone https://github.com/EMBA-support-repos/FirmAE_kernel-v4.1.git
+cd FirmAE_kernel-v4.1/
+```
+
+
 ### MIPS architecture
 
 Since MIPS systems can be either big-endian or little-endian, this kernel should be compiled for both endianness. The below instructions produce a little-endian (mipsel) kernel, but should be repeated for a big-endian (mipseb) kernel.
