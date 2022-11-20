@@ -85,6 +85,14 @@ The following overview highlights areas where the _EMBA_ reimplementation was op
 
 ![image](https://user-images.githubusercontent.com/497520/174434395-90546eec-2447-4fda-a0cd-b0449257d72a.png)
 
+* Support for further architectures:
+  - ARM32 soft floating (original FirmAE support)
+  - MIPS32le/be (original FirmAE support)
+  - ARM32 hard float (new)
+  - ARM64 (new)
+  - MIPS64v1 (new)
+  - x86 (new)
+
 # Start a system emulation analysis
 
 The following command shows a useful combination of _EMBA_ parameters for initiating a system emulation analysis:
