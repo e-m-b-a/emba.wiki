@@ -29,6 +29,10 @@ There is a wide range of software that can analyze firmware, with a focus on Lin
 - [How to Search for Vulnerabilities in Embedded Software (June 2021)](https://www.apriorit.com/dev-blog/731-embedded-vunerability-search) _[EN]_
 - [Overview of EMBA on medium.com (March 2021)](https://p4cx.medium.com/emba-b370ce503602) _[EN]_
 
+### Black Hat sessions
+![Black Hat Arsenal](https://raw.githubusercontent.com/toolswatch/badges/master/arsenal/asia/2022.svg?sanitize=true)
+![Black Hat Arsenal](https://raw.githubusercontent.com/toolswatch/badges/master/arsenal/usa/2022.svg?sanitize=true)
+
 ##### _[Languages: DE = German / EN = English]_
 
 ## Disclaimer
