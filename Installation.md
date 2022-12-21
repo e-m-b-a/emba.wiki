@@ -10,7 +10,7 @@ We strongly recommend that you run *EMBA* inside a virtual machine with a curren
 * _Warning:_ EMBA is currently not running on other Linux Distributions without modifications
 * RAM: 16GB or more
   (8GB RAM is the bare minimum as the installer will fail if it's less - there are some workarounds, but in our use case it was always easier to add more RAM. If you are willing to fix it: [Look at this issue before attempting it.](https://github.com/e-m-b-a/emba/issues/118#issuecomment-876202630))
-* Processors: 4-8 CPU cores (8 cores minimum recommended)
+* Processors: 4 or more CPU cores (8 cores minimum recommended)
 * Hard disk: 30GB-100GB of free disk space (the more the better)
 * For a typical installation (installer option `-d`), docker-compose version 1.29.x is the only tested version
 
