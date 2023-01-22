@@ -100,8 +100,8 @@ A: Open an [issue](https://github.com/e-m-b-a/emba/issues) and add the label `qu
 A: Thank you for your interest in supporting *EMBA*. There are so many possibilities. Some examples:
 * You can test *EMBA* with different firmware files and report problems with dedicated [issues](https://github.com/e-m-b-a/emba/issues/new/choose) (For such tests we recommend enabling the strict mode with the -S option)
 * If you are a web guy you can check the web reporter for possibilities to make EMBA look more beautiful.
-* If you are a python guy you could also check [EMBArk](https://github.com/e-m-b-a/embark)
-* If you are a pentester and want to show us the insecurity of EMBA, you are welcome to find bugs, fix it and open an [issue](https://github.com/e-m-b-a/emba/issues/new/choose) or a [PR](https://github.com/e-m-b-a/emba/pulls)
+* If you are a python guy you could also check *[EMBArk](https://github.com/e-m-b-a/embark)*
+* If you are a pentester and want to show us the insecurity of *EMBA*, you are welcome to find bugs, fix it and open an [issue](https://github.com/e-m-b-a/emba/issues/new/choose) or a [PR](https://github.com/e-m-b-a/emba/pulls)
 * If you are no coder at all you could check the documentation. There is always room for improvement.
 * Additionally, we have an issue regarding the textblocks used in the reporter (see [here](https://github.com/e-m-b-a/emba/issues/216))
-* Finally, you can support EMBA as Sponsor [here](https://github.com/sponsors/e-m-b-a)
+* Finally, you can support *EMBA* as *Sponsor* [here](https://github.com/sponsors/e-m-b-a)
