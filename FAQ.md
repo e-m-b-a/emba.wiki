@@ -1,4 +1,4 @@
-### Q: Is EMBA in a productive state?
+### Q: Is *EMBA* in a productive state?
 
 *EMBA* is a platform for optimizing our research and testing tasks in the field of IoT, OT and general embedded analysis. Because of this, we include code quite early and sometimes in a very raw state. We do not recommend setting up *EMBA* as a productive environment or in an unprotected environment! If you are using *EMBA* you should know what you are doing.
 
@@ -27,11 +27,11 @@ _Update:_ *EMBA* supports Ubuntu in default mode! As this is currenlty not our m
 
 ***
 
-### Q: There are so many options I can use with emba. What are your typical options running EMBA?
+### Q: There are so many options I can use with *EMBA*. What are your typical options running *EMBA*?
 
-A: `sudo ./emba.sh -z -s -l ../emba_logs/logs_FIRMWARE_FILE -f ../testimages/FIRMWARE_FILE.bin -t -E -W -D` \
+A: `sudo ./emba.sh -z -s -l ../emba_logs/logs_FIRMWARE_FILE -f ../testimages/FIRMWARE_FILE.bin -t -E -W -Q` \
 or to keep it simple we can use the following profile: \
-A: `sudo ./emba.sh -l ../emba_logs/logs_FIRMWARE_FILE -f ../testimages/FIRMWARE_FILE.bin -p ./scan-profiles/default-scan.emba`
+A: `sudo ./emba.sh -l ../emba_logs/logs_FIRMWARE_FILE -f ../testimages/FIRMWARE_FILE.bin -p ./scan-profiles/default-scan-emulation.emba`
 ***
 
 ### Q: Can I use *EMBA* to test IoT devices like my D'link router?
@@ -49,7 +49,7 @@ A: For sure. Give it a try.
 ### Q: Is there a timeline for the first stable release?
 
 A: We have no timeline but you should check the current EMBA master branch or the current version [here](https://github.com/e-m-b-a/emba/releases)
-We see EMBA as a platform for optimizing our research and testing tasks in the field of IoT, OT, embedded analysis. As a stable or productive state is not our goal, EMBA will probably never reach it.
+We see EMBA as a platform for optimizing our research and testing tasks in the field of IoT, OT, embedded analysis. As a stable or productive state is not our goal, *EMBA* will probably never reach it.
 
 ***
 
@@ -65,15 +65,15 @@ A: You can include missing version identifiers in the config (`config/bin_versio
 
 ***
 
-### Q: Can I install EMBA behind a proxy?
+### Q: Can I install *EMBA* behind a proxy?
 
 A: See this issue: https://github.com/e-m-b-a/emba/issues/217
 
 ***
 
-### Q: Your system requirements are quite high. Can I install EMBA with lower CPU and RAM?
+### Q: Your system requirements are quite high. Can I install *EMBA* with lower CPU and RAM?
 
-A: You can give it a try. But be warned, EMBA will take a long time for testing firmware. See here: https://github.com/e-m-b-a/emba/issues/118#issuecomment-876202630
+A: You can give it a try. But be warned, *EMBA* will take a long time for testing firmware. See here: https://github.com/e-m-b-a/emba/issues/118#issuecomment-876202630
 
 ***
 
@@ -92,3 +92,16 @@ A: Great. Fix it and open a pull request or open an issue [here](https://github.
 ### Q: I have further questions, where can I ask them?
 
 A: Open an [issue](https://github.com/e-m-b-a/emba/issues) and add the label `question` to it. When we have time, we will answer.
+
+***
+
+### Q: I'm not a Bash coder but want to support *EMBA*. How can I help?
+
+A: Thank you for your interest in supporting *EMBA*. There are so many possibilities. Some examples:
+* You can test *EMBA* with different firmware files and report problems with dedicated [issues](https://github.com/e-m-b-a/emba/issues/new/choose) (For such tests we recommend enabling the strict mode with the -S option)
+* If you are a web guy you can check the web reporter for possibilities to make EMBA look more beautiful.
+* If you are a python guy you could also check [EMBArk](https://github.com/e-m-b-a/embark)
+* If you are a pentester and want to show us the insecurity of EMBA, you are welcome to find bugs, fix it and open an [issue](https://github.com/e-m-b-a/emba/issues/new/choose) or a [PR](https://github.com/e-m-b-a/emba/pulls)
+* If you are no coder at all you could check the documentation. There is always room for improvement.
+* Additionally, we have an issue regarding the textblocks used in the reporter (see [here](https://github.com/e-m-b-a/emba/issues/216))
+* Finally, you can support EMBA as Sponsor [here](https://github.com/sponsors/e-m-b-a)
