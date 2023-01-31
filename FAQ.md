@@ -91,7 +91,7 @@ A: Great. Fix it and open a pull request or open an issue [here](https://github.
 
 ### Q: I have further questions, where can I ask them?
 
-A: Open an [issue](https://github.com/e-m-b-a/emba/issues) and add the label `question` to it. When we have time, we will answer.
+A: Open an [issue](https://github.com/e-m-b-a/emba/issues) and add the label `question` to it. We will try to answer ASAP.
 
 ***
 
