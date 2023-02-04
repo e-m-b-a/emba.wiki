@@ -1,5 +1,6 @@
 * Shmoocon 2023 firetalk by Amit Serper - A 15-minute Crash Course to Building your Own IoT Hacking Lab at Home [Schedule](https://shmoocon.org/firetalks#ft3)/[Slides](https://drive.google.com/file/d/1iwqHZ4PpuDGuvnmLrOkVtudW4USPCsMO/view) _[EN]_
 * DEF CON 30 Talk by Jay Lagorio - Tear Down this Zywall: Breaking Open Zyxel Encrypted Firmware [Schedule](https://forum.defcon.org/node/241823#post241823)/[Slides](https://media.defcon.org/DEF%20CON%2030/DEF%20CON%2030%20presentations/Jay%20Lagorio%20-%20Tear%20Down%20this%20Zywall%20Breaking%20Open%20Zyxel%20Encrypted%20Firmware.pdf)/[Recording](https://www.youtube.com/watch?v=EOVWCHP1t_s) _[EN]_
+* [How to Search for Vulnerabilities in Embedded Software (June 2021)](https://www.apriorit.com/dev-blog/731-embedded-vunerability-search) _[EN]_
 * [HackTricks book](https://book.hacktricks.xyz/hardware-physical-access/firmware-analysis) _[EN]_
 * [OWASP Firmware Security Testing Methodology](https://scriptingxss.gitbook.io/firmware-security-testing-methodology/) _[EN]_
 * [embedsysweekly.com newsletter issue 84](https://embedsysweekly.com/embedded-systems-issue84/) _[EN]_
