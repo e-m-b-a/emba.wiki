@@ -1,7 +1,7 @@
 - **[Home](home)**
   - **[Motivation](home#motivation)**
   - **[Publications](#publications-talks-and-live-demos)**
-  - **[Referring sites](Referring-sites)**
+  - **[Referring sites and talks](Referring-sites-and-talks)**
   - **[Star history](Github-star-history)**
 - **[Feature overview](Feature-overview)**
   - **[OS-Support](OS-support)**
