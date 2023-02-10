@@ -1,3 +1,8 @@
+* BlueHat talk by Nate Warfield - 0-Day firmWarez [Schedule](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RWWInt)/[Slides](https://github.com/n0x08/ConferenceTalks/blob/master/0-Day_FirmWarez_BlueHat2023.pdf) _[EN]_
+
+![image](https://user-images.githubusercontent.com/497520/218138230-e2c8618d-3aa9-4106-85f4-4f5ef9ea9bc0.png)
+
+
 * Shmoocon 2023 firetalk by Amit Serper - A 15-minute Crash Course to Building your Own IoT Hacking Lab at Home [Schedule](https://shmoocon.org/firetalks#ft3)/[Slides](https://drive.google.com/file/d/1iwqHZ4PpuDGuvnmLrOkVtudW4USPCsMO/view) _[EN]_
 * DEF CON 30 Talk by Jay Lagorio - Tear Down this Zywall: Breaking Open Zyxel Encrypted Firmware [Schedule](https://forum.defcon.org/node/241823#post241823)/[Slides](https://media.defcon.org/DEF%20CON%2030/DEF%20CON%2030%20presentations/Jay%20Lagorio%20-%20Tear%20Down%20this%20Zywall%20Breaking%20Open%20Zyxel%20Encrypted%20Firmware.pdf)/[Recording](https://www.youtube.com/watch?v=EOVWCHP1t_s) _[EN]_
 * [How to Search for Vulnerabilities in Embedded Software (June 2021)](https://www.apriorit.com/dev-blog/731-embedded-vunerability-search) _[EN]_
