@@ -7,6 +7,7 @@ We strongly recommend that you run *EMBA* inside a virtual machine with a curren
 
 *EMBA* is using a lot of other tools in the background (mostly open-source). The needed system resources depend a lot on the firmware you are going to analyse. Usually *EMBA* runs quite smooth in the following environment:
 * VMware running a **current Kali Linux** (currently we are using 2022/03) or **Ubuntu:jammy** (22.04 LTS)
+* _Note:_ EMBA is only designed to run on x86-64 architecture and it is not running on ARM architecture.
 * _Warning:_ EMBA is currently not running on other Linux Distributions without modifications. (For Ubuntu 22.10 a workaround is documented [here](https://github.com/e-m-b-a/emba/issues/475))
 * RAM: 16GB or more
   (8GB RAM is the bare minimum as the installer will fail if it's less - there are some workarounds, but in our use case it was always easier to add more RAM. If you are willing to fix it: [Look at this issue before attempting it.](https://github.com/e-m-b-a/emba/issues/118#issuecomment-876202630))
