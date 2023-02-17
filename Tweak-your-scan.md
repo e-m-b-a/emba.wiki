@@ -15,6 +15,14 @@ To verify the new settings you can start a new EMBA scan. In the main log file (
 
 ![image](https://user-images.githubusercontent.com/497520/194563865-5f49ade8-a793-4d8e-9277-375a8fd93351.png)
 
+## Blacklist modules via profile
+
+The EMBA profile [scan-profiles/example-disable-module.emba](https://github.com/e-m-b-a/emba/blob/master/scan-profiles/example-disable-module.emba) shows a quick and easy possibility to disable modules with scan profiles. The main idea is to just build the `MODULE_BLACKLIST` array in the scan profile:
+
+```
+export MODULE_BLACKLIST=( "S99_grepit" "S110_yara_check" )
+```
+
 ## Blacklist and whitelist CVEs
 
 ## Override thread and module in parallel settings
@@ -41,4 +49,6 @@ Especially if your system is running into resource issues you are able to tweak 
 This setting also speeds up the initial startup process.
 **WARNING:** If the cve-search environment is not fully working EMBA is not able to detect it. This could result in incomplete scanning results.
 
-## Write your profiles
+## Password cracking wordlists
+
+The module [s109](https://github.com/e-m-b-a/emba/blob/master/modules/S109_jtr_local_pw_cracking.sh) uses the well known *John the ripper* password cracker in default mode. If you wish to use your own wordlist for attacking the identified password hashes you can place your list in `config/jtr_wordlist.txt`. The next time John is using your password list for cracking attacks.
