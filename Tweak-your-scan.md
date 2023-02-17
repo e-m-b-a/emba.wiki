@@ -52,3 +52,19 @@ This setting also speeds up the initial startup process.
 ## Password cracking wordlists
 
 The module [s109](https://github.com/e-m-b-a/emba/blob/master/modules/S109_jtr_local_pw_cracking.sh) uses the well known *John the ripper* password cracker in default mode. If you wish to use your own wordlist for attacking the identified password hashes you can place your list in `config/jtr_wordlist.txt`. The next time John is using your password list for cracking attacks.
+
+## Skipping an entire test phase
+
+Sometimes you need to skip an entire scan phase like the s-phase or the f-phase. You can do this quite easy with specifying a module that does not exist.
+
+The following *EMBA* call will skip all s-modules but executes the pre-checkers and the finishing modules:
+
+```
+sudo ./emba -f ~/firmware.bin -l ~/log_dir -p ./scan-profiles/default-scan.emba -m s199
+```
+
+The following *EMBA* call will skip all finishing modules:
+
+```
+sudo ./emba -f ~/firmware.bin -l ~/log_dir -p ./scan-profiles/default-scan.emba -m f199
+```
