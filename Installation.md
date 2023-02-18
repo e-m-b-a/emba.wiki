@@ -1,4 +1,4 @@
-We strongly recommend that you run *EMBA* inside a virtual machine with a current version of Kali Linux (**a current Kali Linux is recommend but a Ubuntu Jammy should also work**). Additionally the default (docker) mode should be used. \
+We strongly recommend that you run *EMBA* inside a virtual machine with a current version of Kali Linux (**a current Kali Linux is recommend but a Ubuntu Jammy should also work**). Additionally, the default (docker) mode should be used. \
 **WARNING: Do not use *EMBA* in *developer* mode (`-D`) as it can execute malicious code (e.g. s115 module) and harm your host system! Only use it if you know what you are doing.**
 
 *EMBA* can be run in two modes, Classic and Developer. In the classic variant, *EMBA* and all modules are executed inside the Docker container. Developer mode is intended to be used exclusively for development and not on a regular basis. The standard *Docker* variant only requires *Docker* and *cve-search* to be installed on the host (`sudo ./installer.sh -d`) and *EMBA* will install everything else in the *Docker* container itself during of the first run.
