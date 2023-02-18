@@ -187,6 +187,7 @@ The *EMBA* installer installs all the necessary external tools for smooth operat
 - *realpath*
 - *rm*
 - *rmdir*
+- *rpm*
 - *sed*
 - *seq*
 - *sleep*
