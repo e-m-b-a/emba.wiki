@@ -128,6 +128,7 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 - [*STACS - Static Token And Credential Scanner*](https://github.com/stacscan/stacs)
 - [*yara*](https://github.com/virustotal/yara)
 - [*Android payload dumper*](https://github.com/vm03/payload_dumper.git)
+- [*APKHunt*](https://github.com/Cyber-Buddy/APKHunt)
 - [*John the Ripper password cracker*](https://www.openwall.com/john/)
 - [*patool - portable archive file manager*](https://wummel.github.io/patool/)
 - [*FwHunt - UEFI firmware analyzer*](https://github.com/binarly-io/fwhunt-scan)
