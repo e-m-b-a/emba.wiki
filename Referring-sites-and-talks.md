@@ -1,4 +1,4 @@
-* BlueHat talk by Nate Warfield - 0-Day firmWarez [Schedule](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RWWInt)/[Slides](https://github.com/n0x08/ConferenceTalks/blob/master/0-Day_FirmWarez_BlueHat2023.pdf) _[EN]_
+* BlueHat talk by Nate Warfield - 0-Day firmWarez [Schedule](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RWWInt)/[Slides](https://github.com/n0x08/ConferenceTalks/blob/master/0-Day_FirmWarez_BlueHat2023.pdf)/[Recording](https://youtube.com/watch?v=yjfeTpTUu28&si=EnSIkaIECMiOmarE) _[EN]_
 
 ![image](https://user-images.githubusercontent.com/497520/218138230-e2c8618d-3aa9-4106-85f4-4f5ef9ea9bc0.png)
 
