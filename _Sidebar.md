@@ -30,5 +30,6 @@
   - **[Modules](Development#development-of-modules)**
   - **[Shellcheck](Development#shellcheck)**
   - **[Rebuilding system-emulator environment](Rebuilding-system-emulator-environment)**
+- **[Sponsor](https://github.com/sponsors/e-m-b-a)**
 - **[FAQ](FAQ)**
 - **[EMBArk enterprise environment](https://github.com/e-m-b-a/embark)**
