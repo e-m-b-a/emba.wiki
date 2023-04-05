@@ -97,10 +97,10 @@ The following overview highlights areas where the _EMBA_ reimplementation was op
 
 The following command shows a useful combination of _EMBA_ parameters for initiating a system emulation analysis:
 ```bash
-└─$ sudo ./emba.sh -f ~/firmware.bin -l ~/emba_logs -s -z -t -W -m S24 -m S25 -Q
+└─$ sudo ./emba.sh -f ~/firmware.bin -l ~/emba_logs -s -z -t -W -m S24 -Q
 ```
 * `-Q`: Enable system emulation modules
-* `-m S24 -m S25`: Uses the kernel modules from the analyzers. The results are improving the system emulation
+* `-m S24`: Uses the kernel module from the analyzers. The results are improving the system emulation
 * `-W`: Enable web report (not mandatory)
 * `-s -z -t`: Improve output of paths in log, colorize log, threading (all not mandatory, but recommended)
 
