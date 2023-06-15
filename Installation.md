@@ -29,7 +29,7 @@ You can choose to install your own docker image, instead of the default emba doc
 ```
 sudo ./installer.sh -d -c {name-of-the-container}
 ```
-If this environment variable is not used, EMBA will download the default docker image.
+If this flag is not used, EMBA will download the default docker image.
 
 You should use the `-d` switch with the installer to run a typical installation. This will install needed dependencies (e.g. cve-search) on the host. Additionally it will download the *EMBA* docker image. *We recommend using this for the initial installation.* The default usage of *EMBA* is with the protection of a *Docker* environment, and therefore is very easy to maintain.
 
