@@ -25,6 +25,14 @@ sudo ./installer.sh -d
 ```  
 **WARNING: The prepared docker image is around 12G and you need to download it in a compressed state with around 6G.**
 
+You can choose to install your own docker image, instead of the default emba docker, by exporting and setting the environment variable ```CONTAINER```.
+To do so it is first necessary to export it and then, since the installer must be run with root privileges, we must keep the environment variable once we are root:
+```
+export CONTAINER=name-of-docker
+sudo -E ./installer.sh -d
+```
+If this environment variable is not used, EMBA will download the default docker image.
+
 You should use the `-d` switch with the installer to run a typical installation. This will install needed dependencies (e.g. cve-search) on the host. Additionally it will download the *EMBA* docker image. *We recommend using this for the initial installation.* The default usage of *EMBA* is with the protection of a *Docker* environment, and therefore is very easy to maintain.
 
 **Good to know:**   
