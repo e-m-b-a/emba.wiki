@@ -1,3 +1,12 @@
+* ISSA Talk by Nate Warfield - Building on Shaky Ground: Unveiling the Vulnerabilities of Firmware [Schedule](https://sv-issa.org/meetings/building-shaky-ground-unveiling-vulnerabilities-firmware)/[Slides](https://github.com/n0x08/ConferenceTalks/blob/master/Building%20on%20Shaky%20Ground_ISSA_SV.pdf) _[EN]_
+
+EMBA: Overview             |  EMBA: Vulnerability Research
+:-------------------------:|:-------------------------:
+![](https://github.com/e-m-b-a/emba/assets/497520/8f761ac3-5ab0-41b5-b099-d342d8f9c0de)  |  ![](https://github.com/e-m-b-a/emba/assets/497520/9f2500d5-fb76-4694-906a-7cc392456b9b)
+
+
+
+
 * VENDOR RE-USE OPENS THE APERTURE ON MANY VULNERABILITIES - [Blog post from Nate Warfield](https://eclypsium.com/blog/vendor-re-use-opens-the-aperture-on-many-vulnerabilities/) _[EN]_
 * Small term paper on the topic of the Internet of Vulnerable Things by Tobias Müller - Hochschule Offenburg [Paper](https://github.com/otsmr/internet-of-vulnerable-things/blob/main/Internet_of_Vulnerable_Things.pdf)/[Github page](https://github.com/otsmr/internet-of-vulnerable-things) _[EN]_
 * BlueHat talk by Nate Warfield - 0-Day firmWarez [Schedule](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RWWInt)/[Slides](https://github.com/n0x08/ConferenceTalks/blob/master/0-Day_FirmWarez_BlueHat2023.pdf)/[Recording](https://youtube.com/watch?v=yjfeTpTUu28&si=EnSIkaIECMiOmarE) _[EN]_
