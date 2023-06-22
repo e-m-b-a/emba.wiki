@@ -4,9 +4,6 @@ EMBA: Overview             |  EMBA: Vulnerability Research
 :-------------------------:|:-------------------------:
 ![](https://github.com/e-m-b-a/emba/assets/497520/8f761ac3-5ab0-41b5-b099-d342d8f9c0de)  |  ![](https://github.com/e-m-b-a/emba/assets/497520/9f2500d5-fb76-4694-906a-7cc392456b9b)
 
-
-
-
 * VENDOR RE-USE OPENS THE APERTURE ON MANY VULNERABILITIES - [Blog post from Nate Warfield](https://eclypsium.com/blog/vendor-re-use-opens-the-aperture-on-many-vulnerabilities/) _[EN]_
 * Small term paper on the topic of the Internet of Vulnerable Things by Tobias Müller - Hochschule Offenburg [Paper](https://github.com/otsmr/internet-of-vulnerable-things/blob/main/Internet_of_Vulnerable_Things.pdf)/[Github page](https://github.com/otsmr/internet-of-vulnerable-things) _[EN]_
 * BlueHat talk by Nate Warfield - 0-Day firmWarez [Schedule](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RWWInt)/[Slides](https://github.com/n0x08/ConferenceTalks/blob/master/0-Day_FirmWarez_BlueHat2023.pdf)/[Recording](https://youtube.com/watch?v=yjfeTpTUu28&si=EnSIkaIECMiOmarE) _[EN]_
@@ -14,6 +11,13 @@ EMBA: Overview             |  EMBA: Vulnerability Research
 ![image](https://user-images.githubusercontent.com/497520/218138230-e2c8618d-3aa9-4106-85f4-4f5ef9ea9bc0.png)
 
 * Shmoocon 2023 firetalk by Amit Serper - A 15-minute Crash Course to Building your Own IoT Hacking Lab at Home [Schedule](https://shmoocon.org/firetalks#ft3)/[Slides](https://drive.google.com/file/d/1iwqHZ4PpuDGuvnmLrOkVtudW4USPCsMO/view) _[EN]_
+
+Intro             |  From a binary blob to a Linux filesystem
+:-------------------------:|:-------------------------:
+![](https://github.com/e-m-b-a/emba/assets/497520/2e5d9084-251e-4fa5-8df8-b5f3029cdd69)  |  ![](https://github.com/e-m-b-a/emba/assets/497520/277bbe3a-9b66-4f9f-a9ac-39153dfbcc27)
+
+
+
 * DEF CON 30 Talk by Jay Lagorio - Tear Down this Zywall: Breaking Open Zyxel Encrypted Firmware [Schedule](https://forum.defcon.org/node/241823#post241823)/[Slides](https://media.defcon.org/DEF%20CON%2030/DEF%20CON%2030%20presentations/Jay%20Lagorio%20-%20Tear%20Down%20this%20Zywall%20Breaking%20Open%20Zyxel%20Encrypted%20Firmware.pdf)/[Recording](https://www.youtube.com/watch?v=EOVWCHP1t_s) _[EN]_
 
 DEF CON             |  EMBA: The future
