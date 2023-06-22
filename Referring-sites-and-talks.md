@@ -16,7 +16,9 @@ EMBA: Overview             |  EMBA: Vulnerability Research
 * Shmoocon 2023 firetalk by Amit Serper - A 15-minute Crash Course to Building your Own IoT Hacking Lab at Home [Schedule](https://shmoocon.org/firetalks#ft3)/[Slides](https://drive.google.com/file/d/1iwqHZ4PpuDGuvnmLrOkVtudW4USPCsMO/view) _[EN]_
 * DEF CON 30 Talk by Jay Lagorio - Tear Down this Zywall: Breaking Open Zyxel Encrypted Firmware [Schedule](https://forum.defcon.org/node/241823#post241823)/[Slides](https://media.defcon.org/DEF%20CON%2030/DEF%20CON%2030%20presentations/Jay%20Lagorio%20-%20Tear%20Down%20this%20Zywall%20Breaking%20Open%20Zyxel%20Encrypted%20Firmware.pdf)/[Recording](https://www.youtube.com/watch?v=EOVWCHP1t_s) _[EN]_
 
-![image](https://user-images.githubusercontent.com/497520/218138998-aef0b023-2f74-4411-ae75-855c3c7b6b2f.png)
+DEF CON             |  EMBA: The future
+:-------------------------:|:-------------------------:
+![](https://user-images.githubusercontent.com/497520/218138998-aef0b023-2f74-4411-ae75-855c3c7b6b2f.png)  |  ![](https://github.com/e-m-b-a/emba/assets/497520/5a366169-499a-409a-8c77-afb9495cb76f)
 
 * [How to Search for Vulnerabilities in Embedded Software (June 2021)](https://www.apriorit.com/dev-blog/731-embedded-vunerability-search) _[EN]_
 * [HackTricks book](https://book.hacktricks.xyz/hardware-physical-access/firmware-analysis) _[EN]_
