@@ -1,4 +1,4 @@
-* Report on Qubo IoT Device Vulnerability (CVE-2023-22906) [Paper](https://github.com/nonamecoder/CVE-2023-22906/blob/main/CVE_2023_22906.pdf) _[EN]_
+* Report on Qubo IoT Device Vulnerability ([CVE-2023-22906](https://nvd.nist.gov/vuln/detail/CVE-2023-22906)) [Paper](https://github.com/nonamecoder/CVE-2023-22906/blob/main/CVE_2023_22906.pdf) _[EN]_
 
 CVE-2023-22906: Introduction             |  CVE-2023-22906: EMBA
 :-------------------------:|:-------------------------:
