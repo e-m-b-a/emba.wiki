@@ -1,3 +1,10 @@
+* Report on Qubo IoT Device Vulnerability [Paper](https://github.com/nonamecoder/CVE-2023-22906/blob/main/CVE_2023_22906.pdf) _[EN]_
+
+CVE-2023-22906: Introduction             |  CVE-2023-22906: EMBA
+:-------------------------:|:-------------------------:
+![image](https://github.com/e-m-b-a/emba/assets/497520/969a1c50-23f4-400a-b96d-6c12bd3310f5) | ![image](https://github.com/e-m-b-a/emba/assets/497520/617527f7-c3c9-4e0f-b616-a0029450180f)
+
+
 * ISSA Talk by Nate Warfield - Building on Shaky Ground: Unveiling the Vulnerabilities of Firmware [Schedule](https://sv-issa.org/meetings/building-shaky-ground-unveiling-vulnerabilities-firmware)/[Slides](https://github.com/n0x08/ConferenceTalks/blob/master/Building%20on%20Shaky%20Ground_ISSA_SV.pdf) _[EN]_
 
 EMBA: Overview             |  EMBA: Vulnerability Research
