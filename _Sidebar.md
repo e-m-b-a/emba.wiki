@@ -10,7 +10,7 @@
   - **[UEFI analysis](UEFI-analysis)**
   - **[Aggregator](Aggregator)**
   - **[Web report](Web-report)**
-  - **[AI](AI)**
+  - **[AI support](AI-support)**
 - **[Installation](Installation)**
   - **[Prerequisites](Installation#prerequisites)**
   - **[Classic](Installation#classic-installation)**
