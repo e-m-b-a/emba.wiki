@@ -1,4 +1,4 @@
-# Q02
+# EMBA AI integration
 
 As part of the introduction of quest-modules the q02 modules provides a simple way of querying the OpenAI-API with custom questions and code snippeds
 
