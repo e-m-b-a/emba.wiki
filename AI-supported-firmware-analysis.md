@@ -19,7 +19,7 @@ To generate a API key go to [OpenAI-API-keys](https://platform.openai.com/accoun
   
   `"model": "gpt-4"` 
 
-should enable gpt-4 functionality 
+should enable gpt-4 functionality (only available on payment plan)
 
 ## Configuration Step3 - enabling the Q02-module
 
