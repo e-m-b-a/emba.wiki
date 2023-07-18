@@ -4,10 +4,12 @@ As part of the introduction of quest-modules the q02 modules provides a simple w
 
 ## Configuration Step1 - Free
 
+Use the `config/gpt_config.env.template` file to generate the following.
+
 There are 3 Variables inside the `config/gpt_config.env` file:
-   * `# OPENAI_API_KEY="sk-XXXXXXXXXXXXXXXXXXXX"`
-   * `# GPT_QUESTION="For the following code I need you to tell me how an attacker could exploit it and point out all vulnerabilities:"`
-   * `# MINIMUM_GPT_PRIO=3`
+   * `OPENAI_API_KEY="sk-XXXXXXXXXXXXXXXXXXXX"`
+   * `GPT_QUESTION="For the following code I need you to tell me how an attacker could exploit it and point out all vulnerabilities:"`
+   * `MINIMUM_GPT_PRIO=3`
 -> The `OPENAI_API_KEY` variable has to be set to be able to make API calls
 
 To generate a API key go to [OpenAI-API-keys](https://platform.openai.com/account/api-keys)
