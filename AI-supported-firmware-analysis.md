@@ -18,7 +18,7 @@ After some poking with [OpenAI’s ChatGPT](https://chat.openai.com) via the Cha
 
 The main idea of the current GPT integration into EMBA is to use AI mechanisms to give the tester a better idea on the interesting areas of the firmware. Where should he spend his time for manual investigation? To optimize the pentesters time we already have a lot of different mechanisms included into _EMBA_. The AI integration is another valuable source for optimizing this task and pointing you to the next **0day** vulnerability.
 
-# EMBA AI integration
+# EMBA ChatGPT integration
 
 The new Q02 quest-module provides a simple way of querying the OpenAI-API with custom questions and code snippeds. The following notes give you a short overview on how to start **AI powered firmware analysis with EMBA**
 
