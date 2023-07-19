@@ -1,6 +1,6 @@
 Why not using AI for firmware analysis? This is the question we also thought about a while ago. 
 
-We started testing GPT for different possible usage scenarios like the integration of further CVE explanation:
+We started testing [OpenAI's ChatGPT](https://chat.openai.com) for different possible usage scenarios like the integration of further CVE explanation:
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/16a0efa7-7f9e-4f2a-8f58-14a2114f5820)
  
