@@ -8,9 +8,9 @@
   - **[User-mode emulator](User-mode-Emulator)**
   - **[System emulation](System-emulation)**
   - **[UEFI analysis](UEFI-analysis)**
+  - **[EMBA AI integration](AI-supported-firmware-analysis)**
   - **[Aggregator](Aggregator)**
   - **[Web report](Web-report)**
-  - **[EMBA AI integration](AI-supported-firmware-analysis)**
 - **[Installation](Installation)**
   - **[Prerequisites](Installation#prerequisites)**
   - **[Classic](Installation#classic-installation)**
