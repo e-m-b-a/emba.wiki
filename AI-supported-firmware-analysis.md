@@ -47,7 +47,7 @@ To enable the GPT integration in the next firmware analysis process you need to 
 
 The prefered way for enabling GPT is to setup a GPT enabled scan-profile like the example profile `scan-profiles/default-scan-gpt.emba`. This profile is optimised for GPT enabled firmware analysis.
 
-## GPT integration in EMBA
+## GPT during firmware analysis
 
 During the next firmware scan the API key gets automatically tested and used from _EMBA_.
 
