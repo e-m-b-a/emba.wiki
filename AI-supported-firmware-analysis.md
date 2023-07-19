@@ -49,9 +49,9 @@ The prefered way for enabling GPT is to setup a GPT enabled scan-profile like th
 
 During the next firmware scan the API key gets automatically tested and used.
 
-# FAQ
+## FAQ
 
-### Q: Where do I get this API key?
+### Q: Where do I get the needed API key?
 Go to https://platform.openai.com/account/api-keys and generate one.
 
 ***
