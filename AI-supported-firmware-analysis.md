@@ -90,3 +90,8 @@ Yes, we implemented it via a second running docker container that needs Internet
 
 ### Q: I have further ideas for a better GPT integration. How can I contact you?
 The easiest way is to open an issue [here](https://github.com/e-m-b-a/emba/issues)
+
+***
+
+### Q: I found a bug. How can I contact you?
+The easiest way is to open an issue [here](https://github.com/e-m-b-a/emba/issues)
