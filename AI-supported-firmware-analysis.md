@@ -58,3 +58,8 @@ Go to https://platform.openai.com/account/api-keys and generate one.
 
 ### Q: Do I need to pay for the OpenAI account?
 No, the default settings of EMBA are working quite good with the free account.
+
+***
+
+### Q: I have further ideas for a better GPT integration. How can I contact you?
+The easiest way is to open an issue [here](https://github.com/e-m-b-a/emba/issues)
