@@ -1,8 +1,24 @@
-Firmware analysis can profit from the latest enhancement of AI technology. 
+Why not using AI for firmware analysis? This is the question we also thought about a while ago. 
+
+We started testing GPT for different possible usage scenarios like the integration of further CVE explanation:
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/16a0efa7-7f9e-4f2a-8f58-14a2114f5820)
+ 
+Additionally, we thought about a quick lookup for potential exploit code or POC’s:
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/1ebad598-c1b1-4f81-a351-e8748a98e877)
+
+As you can see the available information is quite limited because of the limited dataset for this type of requests. Probably we will come back to this idea again later.
+
+After some poking with [OpenAI’s ChatGPT](https://chat.openai.com) via the Chat interface we decided to give it a try within _EMBA_. But, currently not for the explanation of CVE identifiers. We also found that GPT is quite good in highlighting possible weak spots in different scripting languages:
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/ebfe6fe2-3c51-491b-8f36-ec9d1f3bcc01)
+
+The main idea of the current GPT integration into EMBA is to use AI mechanisms to give the tester a better idea on the interesting areas of the firmware. Where should he spend his time for manual investigation? To optimize the pentesters time we already have a lot of different mechanisms included into _EMBA_. The AI integration is another valuable source for optimizing this task and pointing you to the next **0day** vulnerability.
 
 # EMBA AI integration
 
-As part of the introduction of quest-modules the q02 modules provides a simple way of querying the OpenAI-API with custom questions and code snippeds
+The new Q02 quest-module provides a simple way of querying the OpenAI-API with custom questions and code snippeds. The following notes give you a short overview on how to start **AI powered firmware analysis with EMBA**
 
 ## Configuration Step1 - Free
 
@@ -12,7 +28,7 @@ Use the `config/gpt_config.env.template` file to generate the following `config/
    * `MINIMUM_GPT_PRIO=3`
 -> The `OPENAI_API_KEY` variable has to be set to be able to make API calls
 
-To generate a API key go to [OpenAI-API-keys](https://platform.openai.com/account/api-keys)
+To generate an API key you need an OpenAI account and generate an [API-key](https://platform.openai.com/account/api-keys)
 
 ## Configuration Step2 (optional)- Requires Payment Plan for OpenAI-API
 
@@ -25,5 +41,8 @@ should enable gpt-4 functionality (only available on payment plan)
 
 ## Configuration Step3 - enabling the Q02-module
 
-Either enable it via `export GPT_OPTION=<1/2>`
-or use the scan profile under `scan-profiles/default-scan-gpt.emba`
+To enable the GPT integration in the next firmware analysis process you need to activate it via setting the _GPT_OPTION_ variable `export GPT_OPTION=<1/2>`.
+
+The prefered way for enabling GPT is to setup a GPT enabled scan-profile like the example profile `scan-profiles/default-scan-gpt.emba`. This profile is optimised for GPT enabled firmware analysis.
+
+During the next firmware scan the API key gets automatically tested and used.
