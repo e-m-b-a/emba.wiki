@@ -1,3 +1,5 @@
+# EMBA - The AI powered firmware security analyzer
+
 _Why not using AI for firmware analysis?_ This is the question we thought since the public release of OpenAI's GPT-4 earlier this year.
 
 We started testing [OpenAI's ChatGPT](https://chat.openai.com) for different possible usage scenarios like the integration of further CVE explanation:
