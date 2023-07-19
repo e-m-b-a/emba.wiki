@@ -54,5 +54,5 @@ Go to https://platform.openai.com/account/api-keys and generate one.
 
 ***
 
-### Q: Do I need to pay for OpenAI account?
+### Q: Do I need to pay for the OpenAI account?
 No, the default settings of EMBA are working quite good with the free account.
