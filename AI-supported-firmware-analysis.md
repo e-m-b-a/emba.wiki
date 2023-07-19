@@ -63,6 +63,13 @@ The monitoring should show the GPT requests and results during operation:
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/c36ac66f-a4d4-429a-8a1a-25376f1e1ca3)
 
+At the end of the firmware test, the finalyzer module F05 generates the relevant linking between the already available results and the GPT results:
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/a6a91e83-9416-4ead-8905-bf4d21c15026)
+
+The web report contains all the results that GPT provides to us:
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/82efe783-3462-4a38-9890-47051ea44255)
 
 ## FAQ
 
