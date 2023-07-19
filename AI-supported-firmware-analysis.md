@@ -61,11 +61,11 @@ After the container is started it can be further monitored with `docker ps` and 
 
 The monitoring should show the GPT requests and results during operation:
 
-![image](https://github.com/e-m-b-a/emba/assets/497520/c36ac66f-a4d4-429a-8a1a-25376f1e1ca3)
+![image](https://github.com/e-m-b-a/emba/assets/497520/35d3a759-500d-4e83-8650-f4266220382a)
 
 At the end of the firmware test, the finalyzer module F05 generates the relevant linking between the already available results and the GPT results:
 
-![image](https://github.com/e-m-b-a/emba/assets/497520/a6a91e83-9416-4ead-8905-bf4d21c15026)
+![image](https://github.com/e-m-b-a/emba/assets/497520/8547ab6c-27c1-4c27-a43f-3f62944e1003)
 
 The web report contains all the results that GPT provides to us:
 
