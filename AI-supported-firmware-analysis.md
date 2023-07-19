@@ -50,7 +50,9 @@ During the next firmware scan the API key gets automatically tested and used.
 # FAQ
 
 ### Q: Where do I get this API key?
-### A: Go to https://platform.openai.com/account/api-keys and generate one.
+Go to https://platform.openai.com/account/api-keys and generate one.
+
 ***
+
 ### Q: Do I need to pay for OpenAI account?
-### A: No, the default settings of EMBA are working quite good with the free account.
+No, the default settings of EMBA are working quite good with the free account.
