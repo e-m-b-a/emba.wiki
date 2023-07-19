@@ -49,9 +49,19 @@ The prefered way for enabling GPT is to setup a GPT enabled scan-profile like th
 
 ## GPT integration in EMBA
 
-During the next firmware scan the API key gets automatically tested and used.
+During the next firmware scan the API key gets automatically tested and used from _EMBA_.
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/c82f797c-fef8-4ba6-9641-b38f2da7662c)
+
+After the container is started it can be further monitored with `docker ps` and `docker logs`:
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/c230030a-5bf9-4f0c-9c37-d4fe8161342a)
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/0927f1f6-e594-46b1-a44a-b5f138231914)
+
+The monitoring should show the GPT requests and results during operation:
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/c36ac66f-a4d4-429a-8a1a-25376f1e1ca3)
 
 
 ## FAQ
