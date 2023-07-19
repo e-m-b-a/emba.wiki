@@ -61,5 +61,10 @@ No, the default settings of EMBA are working quite good with the free account.
 
 ***
 
+### Q: Does the hostsystem needs Internet access to query ChatGPT?
+Yes, we implemented it via a second running docker container that needs Internet access.
+
+***
+
 ### Q: I have further ideas for a better GPT integration. How can I contact you?
 The easiest way is to open an issue [here](https://github.com/e-m-b-a/emba/issues)
