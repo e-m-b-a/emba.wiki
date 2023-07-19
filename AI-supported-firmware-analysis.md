@@ -53,7 +53,7 @@ During the next firmware scan the API key gets automatically tested and used fro
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/c82f797c-fef8-4ba6-9641-b38f2da7662c)
 
-After the container is started it can be further monitored with `docker ps` and `docker logs`:
+After the _Q container_ is started it can be further monitored with `docker ps` and `docker logs`:
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/c230030a-5bf9-4f0c-9c37-d4fe8161342a)
 
