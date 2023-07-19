@@ -1,4 +1,4 @@
-Why not using AI for firmware analysis? This is the question we also thought about a while ago. 
+Why not using AI for firmware analysis? This is the question we also thought since the public release of OpenAI's ChatGPTv4 earlier this year.
 
 We started testing [OpenAI's ChatGPT](https://chat.openai.com) for different possible usage scenarios like the integration of further CVE explanation:
 
