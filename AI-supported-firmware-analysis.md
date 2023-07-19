@@ -12,7 +12,7 @@ Additionally, we thought about a quick lookup for potential exploit code or POC�
 
 It can be seen that the available information is quite limited because of the limited dataset for this type of requests. As we have already integrated multiple exploit databases we dropped this idea for now. Probably we will come back to this again later.
 
-After some poking with [OpenAI’s ChatGPT](https://chat.openai.com) via the Chat interface we decided to give it a try within _EMBA_. But, currently not for the explanation of CVE identifiers. We also found that GPT is quite good in highlighting possible weak spots in different scripting languages:
+After some poking with [OpenAI’s ChatGPT](https://chat.openai.com) via the Chat interface we decided to give it a try within _EMBA_. But, currently not for the explanation of CVE identifiers. During our testing we found out that GPT is quite good in highlighting possible weak spots in different scripting languages:
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/ebfe6fe2-3c51-491b-8f36-ec9d1f3bcc01)
 
