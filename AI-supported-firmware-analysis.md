@@ -1,6 +1,6 @@
 # EMBA - The AI powered firmware security analyzer
 
-_Why not using AI for firmware analysis?_ This is the question we thought since the public release of OpenAI's GPT-4 earlier this year.
+_Why not use AI for firmware analysis?_ This is the idea we had since the public release of OpenAI's GPT-3 and GPT-4 earlier this year.
 
 We started testing [OpenAI's ChatGPT](https://chat.openai.com) for different possible usage scenarios like the integration of further CVE explanation:
 
@@ -10,13 +10,13 @@ Additionally, we thought about a quick lookup for potential exploit code or POC�
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/1ebad598-c1b1-4f81-a351-e8748a98e877)
 
-It can be seen that the available information is quite limited because of the limited dataset for this type of requests. As we have already integrated multiple exploit databases we dropped this idea for now. Probably we will come back to this again later.
+It can be seen that the available information is quite limited because of the limited dataset for these types of requests. As we have already integrated multiple exploit databases, we dropped this idea for now. Probably/Hopefully we will come back to this in the future.
 
-After some poking with [OpenAI’s ChatGPT](https://chat.openai.com) via the Chat interface we decided to give it a try within _EMBA_. But, currently not for the explanation of CVE identifiers. During our testing we found out that GPT is quite good in highlighting possible weak spots in different scripting languages:
+After some poking with [OpenAI’s ChatGPT](https://chat.openai.com) via the Chat interface we decided to give it a try within _EMBA_. But, currently not for the explanation of CVE identifiers. During our testing we found out that GPT is quite good at highlighting possible weak spots in different scripting languages:
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/ebfe6fe2-3c51-491b-8f36-ec9d1f3bcc01)
 
-The main idea of the current GPT integration into EMBA is to use AI mechanisms to give the tester a better idea on the interesting areas of the firmware. Where should he spend his time for manual investigation? To optimize the pentesters time we already have a lot of different mechanisms included into _EMBA_. The AI integration is another valuable source for optimizing this task and pointing you to the next **0day** vulnerability.
+The main idea of the current GPT integration into EMBA is to use AI mechanisms to give the tester a better understanding of interesting areas inside the firmware. Where should he spend his time on manual investigation? To optimize the pentesters time, we already have a lot of different mechanisms integrated into _EMBA_. The AI integration is another valuable source of information for optimizing this task and pointing _YOU_ to the next **0day** vulnerability.
 
 # EMBA ChatGPT integration
 
@@ -28,7 +28,7 @@ Use the `config/gpt_config.env.template` file to generate the following `config/
    * `OPENAI_API_KEY="sk-XXXXXXXXXXXXXXXXXXXX"`
    * `GPT_QUESTION="For the following code I need you to tell me how an attacker could exploit it and point out all vulnerabilities:"`
    * `MINIMUM_GPT_PRIO=3`
--> The `OPENAI_API_KEY` variable has to be set to be able to make API calls
+-> The `OPENAI_API_KEY` variable has to be set to be able to make API calls, the other options are for tweaking results.
 
 To generate an API key you need an OpenAI account and generate an [API-key](https://platform.openai.com/account/api-keys)
 
@@ -45,7 +45,9 @@ should enable gpt-4 functionality (only available on payment plan)
 
 To enable the GPT integration in the next firmware analysis process you need to activate it via setting the _GPT_OPTION_ variable `export GPT_OPTION=<1/2>`.
 
-The prefered way for enabling GPT is to setup a GPT enabled scan-profile like the example profile `scan-profiles/default-scan-gpt.emba`. This profile is optimised for GPT enabled firmware analysis.
+_Note, that to do this you need to set it for the root user!_
+
+The preferred way for enabling GPT is to setup a GPT enabled scan-profile like the example profile `scan-profiles/default-scan-gpt.emba`. This profile is optimized for GPT enabled firmware analysis.
 
 ## GPT during firmware analysis
 
@@ -74,7 +76,7 @@ The web report contains all the results that GPT provides to us:
 ## FAQ
 
 ### Q: Where do I get the needed API key?
-Go to https://platform.openai.com/account/api-keys and generate one.
+Go to [https://platform.openai.com/account/api-keys](https://platform.openai.com/account/api-keys) and generate one.
 
 ***
 
@@ -83,8 +85,8 @@ No, the default settings of EMBA are working quite good with the free account.
 
 ***
 
-### Q: Does the hostsystem needs Internet access to query ChatGPT?
-Yes, we implemented it via a second running docker container that needs Internet access.
+### Q: Does the host system need Internet access to query OpenAI servers?
+Yes, there is a second, purpose built docker container that needs Internet access.
 
 ***
 
