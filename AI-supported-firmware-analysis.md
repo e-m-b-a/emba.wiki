@@ -69,7 +69,7 @@ At the end of the firmware test, the finalyzer module F05 generates the relevant
 
 The web report contains all the results that GPT provides to us:
 
-![image](https://github.com/e-m-b-a/emba/assets/497520/82efe783-3462-4a38-9890-47051ea44255)
+![image](https://github.com/e-m-b-a/emba/assets/497520/a33ba71f-8580-412f-90f6-37938196a8c7)
 
 ## FAQ
 
