@@ -20,7 +20,7 @@ The main idea of the current GPT integration into EMBA is to use AI mechanisms t
 
 # EMBA ChatGPT integration
 
-The new Q02 quest-module provides a simple way of querying the OpenAI-API with custom questions and code snippeds. The following notes give you a short overview on how to start **AI powered firmware analysis with EMBA**
+The new Q02 quest-module provides a simple way of querying the OpenAI-API with custom questions and code snippeds. The following notes give you a short overview on how to start **AI-assisted firmware analysis with EMBA**
 
 ## Configuration Step1 - Free
 
