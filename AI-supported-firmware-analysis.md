@@ -90,6 +90,11 @@ Yes, there is a second, purpose built docker container that needs Internet acces
 
 ***
 
+### Q: I'm always running into the "Rate limit handling". What can I do?
+This issue is well known with the free OpenAI account. EMBA is trying to handle these issues as good as possible. The only real fix is a payed account.
+
+***
+
 ### Q: I have further ideas for a better GPT integration. How can I contact you?
 The easiest way is to open an issue [here](https://github.com/e-m-b-a/emba/issues)
 
