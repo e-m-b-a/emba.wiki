@@ -32,7 +32,7 @@ Use the `config/gpt_config.env.template` file to generate the following `config/
 
 To generate an API key you need an OpenAI account and generate an [API-key](https://platform.openai.com/account/api-keys)
 
-## Configuration Step2 (optional)- Requires Payment Plan for OpenAI-API
+## Configuration Step2 (optional)- Requires Payment Plan for OpenAI-API (*currently in alpha phase*)
 
 1. `export GPT_OPTION=2` will enable the Module to make unrestricted API-calls
 2. changing the template under `config/gpt_template.json`, for example doing: 
@@ -95,6 +95,21 @@ This issue is well known with the free OpenAI account. EMBA is trying to handle 
 
 ***
 
+### Q: Is the complete firmware uploaded to OpenAI's ChatGPT?
+In case you enabled an AI-assisted scan of your firmware parts of your firmware are uploaded and analysed via OpenAI's GPT solution.
+
+***
+
+### Q: What modules have currently AI-assisted support?
+Currently the following modules have AI integration:
+* S20 - Shell analysis module
+* S21 - Python analysis module
+* S22 - PHP analysis module
+* S23 - Lua analysis module
+
+In the future more modules will be enabled.
+
+***
 ### Q: I have further ideas for a better GPT integration. How can I contact you?
 The easiest way is to open an issue [here](https://github.com/e-m-b-a/emba/issues)
 
