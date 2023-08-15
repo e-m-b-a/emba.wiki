@@ -2,7 +2,7 @@
 
 Training overview             |  EMBA live in class
 :-------------------------:|:-------------------------:
-![image](https://github.com/e-m-b-a/emba/assets/497520/eb53c6b7-92dc-4996-83d9-2f4ddd847d22) | ![image](https://github.com/e-m-b-a/emba/assets/497520/6e4bd118-ba35-43f2-a6ea-e64965418c4c)
+![image](https://github.com/e-m-b-a/emba/assets/497520/221645e3-be38-49c8-8992-841a101bd268) | ![image](https://github.com/e-m-b-a/emba/assets/497520/6e4bd118-ba35-43f2-a6ea-e64965418c4c)
 
 * Leveraging EMBA for Static Firmware Vulnerability Analysis in Physical Security Products - [Blog post](https://proptech.ai/static-firmware-analysis-of-physical-security-products/) _[EN]_
 
