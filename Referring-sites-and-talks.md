@@ -1,3 +1,9 @@
+* PRACTICAL IOT HACKING Training - [Black Hat USA 2023](https://www.blackhat.com/us-23/training/schedule/#practical-iot-hacking-30641) _[EN]_
+
+Training overview             |  EMBA live in class
+:-------------------------:|:-------------------------:
+![image](https://github.com/e-m-b-a/emba/assets/497520/eb53c6b7-92dc-4996-83d9-2f4ddd847d22) | ![image](https://github.com/e-m-b-a/emba/assets/497520/6e4bd118-ba35-43f2-a6ea-e64965418c4c)
+
 * Leveraging EMBA for Static Firmware Vulnerability Analysis in Physical Security Products - [Blog post](https://proptech.ai/static-firmware-analysis-of-physical-security-products/) _[EN]_
 
 Our Open-Source Initiative with EMBA             |  Example report
