@@ -16,9 +16,6 @@ If *EMBA* identify a *.zip, *.tar or *.tgz archive, then it will be extracted wi
 - **P10 VMDK extractor**   
 If *EMBA* was able to identify a VMDK image it tries to mount it via [`guestmount`](https://libguestfs.org/guestmount.1.html). If this mount was successful, the content will get copied to the firmware directory in the *EMBA* log directory for further analysis.
 
-- **P12 AVM firmware extractor**    
-Extract firmware of AVM devices (German manufacturer of home network devices) with [Freetz-NG](https://github.com/Freetz-NG/freetz-ng).
-
 - **P14 Mount ext2 images**   
 Mounts and copies ext images to your disk. Using binwalk with those images kills the permissions and the symlinks and therefore mounting and copying them is the better choice.
 
