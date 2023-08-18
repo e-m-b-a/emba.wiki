@@ -10,9 +10,6 @@ Gives some very basic information about the provided firmware binary. The main t
   * Does some visualisation via [pixd](https://github.com/p4cx/pixd_image)   
 [[images/p02-pixd-visualize.png]]
 
-- **P03 Firmware VirusTotal check**   
-If activated, it uploads the firmware to [virustotal.com](https://virustotal.com) (VT). To use this tool, you have to add a VT key in the config file `./config/vt_api_key.txt`. This key is avilable via your VT profile. _This module is not available in default (docker) mode._
-
 - **P05 archive extractor**   
 If *EMBA* identify a *.zip, *.tar or *.tgz archive, then it will be extracted with [patool](https://wummel.github.io/patool/).
 
