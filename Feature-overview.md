@@ -25,9 +25,6 @@ Extracts UBI filesystems via [ubireader_extract_images](https://github.com/jrspr
 - **P17 Extract gpg compressed images**   
 Extracts gpg compressed firmware images (mostly seen to be used by Linksys/Belkin).
 
-- **P18 Decrypt and extracts QNAP images**   
-Decrypt and extracts QNAP firmware images with [qnap-utils](https://github.com/max-boehm/qnap-utils).
-
 - **P19 Mount BSD UFS images**   
 Mounts and copies BSD UFS images to your disk.
 
