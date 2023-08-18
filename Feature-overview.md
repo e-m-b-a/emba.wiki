@@ -31,6 +31,9 @@ Mounts and copies BSD UFS images to your disk.
 - **P20 Foscam Decryptor**   
 Extracts encrypted firmware images from the vendor Foscam.
 
+- **P21 Buffalo Decryptor**   
+Extracts encrypted firmware images from the vendor Buffalo.
+
 - **P22 Extracts Zyxel firmware updates images**   
 See also the [DEF CON 30 Talk - Tear Down this Zywall: Breaking Open Zyxel Encrypted Firmware](https://forum.defcon.org/node/241823) by Jay Lagorio for further details.
 
