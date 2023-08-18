@@ -28,6 +28,9 @@ Extracts gpg compressed firmware images (mostly seen to be used by Linksys/Belki
 - **P19 Mount BSD UFS images**   
 Mounts and copies BSD UFS images to your disk.
 
+- **P20 Foscam Decryptor**   
+Extracts encrypted firmware images from the vendor Foscam.
+
 - **P22 Extracts Zyxel firmware updates images**   
 See also the [DEF CON 30 Talk - Tear Down this Zywall: Breaking Open Zyxel Encrypted Firmware](https://forum.defcon.org/node/241823) by Jay Lagorio for further details.
 
