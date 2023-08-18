@@ -44,7 +44,7 @@ Mounts and extracts Qemu QCOW2 images.
 Generates filesystem directory with [payload_dumper](https://github.com/vm03/payload_dumper)
 
 - **P35 UEFI Extractor**   
-Extracts UEFI images with [BIOSUtilities](https://github.com/platomav/BIOSUtilities/tree/refactor).
+Extracts UEFI images with [BIOSUtilities](https://github.com/platomav/BIOSUtilities/tree/main).
 
 - **P59 Binwalk firmware extractor**   
 Analyzes firmware with [*binwalk*](https://github.com/ReFirmLabs/binwalk), checks entropy and extracts firmware to the log directory.
