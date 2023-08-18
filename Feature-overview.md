@@ -19,9 +19,6 @@ If *EMBA* was able to identify a VMDK image it tries to mount it via [`guestmoun
 - **P12 AVM firmware extractor**    
 Extract firmware of AVM devices (German manufacturer of home network devices) with [Freetz-NG](https://github.com/Freetz-NG/freetz-ng).
 
-- **P13 Uboot internals**   
-This modules shows the internals of a uboot image, if *EMBA* found one.
-
 - **P14 Mount ext2 images**   
 Mounts and copies ext images to your disk. Using binwalk with those images kills the permissions and the symlinks and therefore mounting and copying them is the better choice.
 
