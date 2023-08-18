@@ -22,9 +22,6 @@ Mounts and copies ext images to your disk. Using binwalk with those images kills
 - **P15 UBI filesystems extractor**   
 Extracts UBI filesystems via [ubireader_extract_images](https://github.com/jrspruitt/ubi_reader/blob/master/scripts/ubireader_extract_images) and [ubireader_extract_files](https://github.com/jrspruitt/ubi_reader/blob/master/scripts/ubireader_extract_files).
 
-- **P16 EnGenius decryptor**   
-Extracts encrypted firmware images from EnGenius with the [decryptor by @ryancdotorg](https://twitter.com/ryancdotorg/status/1473807312242442240).
-
 - **P17 Extract gpg compressed images**   
 Extracts gpg compressed firmware images (mostly seen to be used by Linksys/Belkin).
 
