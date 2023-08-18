@@ -37,6 +37,9 @@ Extracts encrypted firmware images from the vendor Buffalo.
 - **P22 Extracts Zyxel firmware updates images**   
 See also the [DEF CON 30 Talk - Tear Down this Zywall: Breaking Open Zyxel Encrypted Firmware](https://forum.defcon.org/node/241823) by Jay Lagorio for further details.
 
+- **P23 Mount Qemu QCOW2**   
+Mounts and extracts Qemu QCOW2 images.
+
 - **P25 Extracts Android OTA update files**   
 Generates filesystem directory with [payload_dumper](https://github.com/vm03/payload_dumper)
 
