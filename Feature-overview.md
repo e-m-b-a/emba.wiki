@@ -43,6 +43,9 @@ Mounts and extracts Qemu QCOW2 images.
 - **P25 Extracts Android OTA update files**   
 Generates filesystem directory with [payload_dumper](https://github.com/vm03/payload_dumper)
 
+- **P35 UEFI Extractor**   
+Extracts UEFI images with [BIOSUtilities](https://github.com/platomav/BIOSUtilities/tree/refactor).
+
 - **P59 Binwalk firmware extractor**   
 Analyzes firmware with [*binwalk*](https://github.com/ReFirmLabs/binwalk), checks entropy and extracts firmware to the log directory.
 ![image](https://user-images.githubusercontent.com/497520/193592107-5bbac4ff-41ca-4932-ab1c-e2e4ae9f1736.png)
