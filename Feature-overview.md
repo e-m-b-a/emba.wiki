@@ -46,17 +46,12 @@ Generates filesystem directory with [payload_dumper](https://github.com/vm03/pay
 - **P35 UEFI Extractor**   
 Extracts UEFI images with [BIOSUtilities](https://github.com/platomav/BIOSUtilities/tree/main).
 
-- **P59 Binwalk firmware extractor**   
-Analyzes firmware with [*binwalk*](https://github.com/ReFirmLabs/binwalk), checks entropy and extracts firmware to the log directory.
-![image](https://user-images.githubusercontent.com/497520/193592107-5bbac4ff-41ca-4932-ab1c-e2e4ae9f1736.png)
-
+- **P55 Unblob firmware extractor**
+This module uses the unblob firmware extractor for extracting the firmware file.
+![image](https://user-images.githubusercontent.com/497520/193592250-1540abc5-6292-489a-bc7f-e4fbfffa063a.png)
 
 - **P60 Binary firmware extractor**   
 If the extraction process of *EMBA* was failing this module walks through all files and tries to extract every file with the corresponding extractor module - this is the so called **deep extraction mode**.   
-
-- **P61 Unblob firmware extractor (evaluation module)**
-This module uses the unblob firmware extractor for extracting the firmware file. Currently this module is an evaluation module and the results are not used for the further testing process.
-![image](https://user-images.githubusercontent.com/497520/193592250-1540abc5-6292-489a-bc7f-e4fbfffa063a.png)
 
 
 - **P65 Package extractor**
