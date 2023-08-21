@@ -65,6 +65,9 @@ This module performs some last preparation tasks before starting the analysis th
 ### Core modules (S):    
 #### These are the core modules of *EMBA*. This includes checks for possible vulnerabilities, hardening measures or just interesting details of the firmware. These modules are currently optimized for *Linux* systems.
 
+- **S02 UEFI FwHunt**   
+Uses FwHunt for identification of vulnerabilities in possible UEFI firmware images. 
+
 - **S05 Firmware and testing details**   
 Counts the number of files and executables in firmware and stores the firmware structure in the log files.
 It also searches through possible release files `config/release_files.cfg` for operating system identifiers.
