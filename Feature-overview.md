@@ -197,6 +197,7 @@ Aggregates all found version numbers together from S06, S09, S25 and S116 and se
 **[Learn more about the aggregator.](https://github.com/e-m-b-a/emba/wiki/Aggregator)**
 
 - **F21 CycloneDX SBOM converter**
+This module generates a minimal json SBOM from the identified software inventory via cyclonedx.
 ![image](https://user-images.githubusercontent.com/497520/193592456-e04f480c-b369-4aa7-b259-48a43538bbe7.png)
 
 
