@@ -1,3 +1,10 @@
+* Free IoT Security Seminar by KU Leuven - [Web site](https://iotseminar.github.io/DamnVulnerableDevice/) _[EN]_
+
+Training overview             |  EMBA in Walkthrough documentation
+:-------------------------:|:-------------------------:
+![image](https://github.com/e-m-b-a/emba/assets/497520/acdd5631-90e3-4c20-bd8d-e3a377068246) | ![image](https://github.com/e-m-b-a/emba/assets/497520/873fd1fc-d33b-4427-befb-9a15dbbe6e5a)
+
+
 * PRACTICAL IOT HACKING Training - [Black Hat USA 2023](https://www.blackhat.com/us-23/training/schedule/#practical-iot-hacking-30641) _[EN]_
 
 Training overview             |  EMBA live in class
