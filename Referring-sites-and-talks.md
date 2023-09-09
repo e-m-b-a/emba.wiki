@@ -1,3 +1,5 @@
+* [Software Bill of Materials (SBOM) in Practice](https://www.basicinputoutput.com/2023/08/software-bill-of-materials-sbom-in.html)
+
 * Free IoT Security Seminar by KU Leuven - [Web site](https://iotseminar.github.io/DamnVulnerableDevice/) _[EN]_
 
 Training overview             |  EMBA in Walkthrough documentation
