@@ -96,6 +96,7 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 - [CVE-search issues because of network failure](https://github.com/e-m-b-a/emba/issues/187)
 - [Installing EMBA on Ubuntu 20.04 - LTS](https://github.com/e-m-b-a/emba/issues/247)
 - [Vagrant installation project - EMBAbox](https://github.com/x7-labs/EMBAbox)
+- [EMBA installation on a big multi core environment](https://github.com/e-m-b-a/emba/issues/187#issuecomment-1715782057)
 
 ## Dependencies
 
