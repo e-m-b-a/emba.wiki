@@ -1,4 +1,4 @@
-**Note: **Preview information! Not finished! Currently not in EMBA included!
+**Note:** Preview information! Not finished! Currently not in EMBA included!
 
 New `-o` option available:
 ```
