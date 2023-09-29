@@ -1,7 +1,6 @@
-Note: Preview information!
+**Note: **Preview information! Not finished! Currently not in EMBA included!
 
-New option `-o`
-
+New `-o` option available:
 ```
 sudo ./emba -f ~/DIR600B1_2_FW205b01.zip -o ~/DIR600B_FW206b01_FOR_Hardware_B.bin -l ~/emba_logs_dir600-diff
 ```
