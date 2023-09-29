@@ -1,6 +1,6 @@
 **Note:** Preview information! Not finished! Currently not in EMBA included! Planned for v1.3.1 :)
 
-New `-o` option available:
+New `-o` option for configuring the 2nd firmware. This is usually the newer firmware version:
 ```
 sudo ./emba -f ~/DIR600B1_2_FW205b01.zip -o ~/DIR600B_FW206b01_FOR_Hardware_B.bin -l ~/emba_logs_dir600-diff
 ```
