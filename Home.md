@@ -7,7 +7,7 @@
 ***
 
 ### tl;dr   
-**EMBA* is an incredibly versatile and easy-to-use firmware analyzer. Clone it, install it with the installer script: `sudo ./installer.sh -d` and then run it with `sudo ./emba.sh -f ../firmware.bin -l ../log_dir -p ./scan-profiles/default-scan.emba`.*
+**EMBA* is an incredibly versatile and easy-to-use firmware analyzer. Clone it, install it with the installer script: `sudo ./installer.sh -d` and then run it with `sudo ./emba -f ../firmware.bin -l ../log_dir -p ./scan-profiles/default-scan.emba`.*
 *After the scan has gone through, just look at the `../log_dir/html_report/index.html` in the browser. Have fun.*
 
 ***
