@@ -1,4 +1,4 @@
-* BrucCON 0x0F Talk by Nate Warfield - Ghost in the machine - [Schedule](https://brucon0x0f.sched.com/event/1NhvW?iframe=no) _[EN]_
+* [BrucCON 0x0F](https://www.brucon.org/2023/) Talk by Nate Warfield - Ghost in the machine - [Schedule](https://brucon0x0f.sched.com/event/1NhvW?iframe=no) _[EN]_
 
 Picture from BruCON (thx to [@twallutis](https://twitter.com/twallutis))            |  Talk on the stream
 :-------------------------:|:-------------------------:
