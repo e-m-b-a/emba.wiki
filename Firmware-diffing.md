@@ -1,6 +1,6 @@
 **Note: Preview information! Not finished! Currently not in EMBA included! Planned for v1.3.1 :)**
 
-Sometimes it is quite helpful to identify the changes between different firmware versions. For example, in exploit development you are interested in the changes between two firmware versions. The vulnerable version compared to the fixed version. As it is usually quite hard to extract enough useful information from the published advisories or the CVE details, the only thing is to check the differences between the firmware releases to tear down the fixed vulnerability.
+Sometimes it is quite helpful to identify the changes between different firmware versions. For example, in exploit development you are interested in the changes between two firmware versions. The vulnerable version compared to the fixed version. As it is usually quite hard to extract enough useful information from the published advisories or the CVE details, the only possibility you have is to check the real differences between the relevant firmware releases. This allows you to tear down the fixed vulnerability and write an exploit for it.
 
 _EMBA_ can support you in your tear down process as it is able to identify the differences between different firmware versions using fuzzy hash diffing with [ssdeep](https://ssdeep-project.github.io/ssdeep/index.html).
 
