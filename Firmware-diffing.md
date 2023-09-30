@@ -1,11 +1,17 @@
 **Note:** Preview information! Not finished! Currently not in EMBA included! Planned for v1.3.1 :)
 
-New `-o` option for configuring the 2nd firmware. This is usually the newer firmware version:
+In different security areas around firmware it is quite helpful to identify the changes between different firmware versions. For example, in exploit development you are probably interested in the changes between the latest two firmware versions. As it is usually quite hard to extract enough useful information from the published advisories or the CVE details, the only thing is to check the differences between firmware releases to tear down the fixed vulnerability.
+
+EMBA is able to identify the differences between different firmware versions using fuzzy hash diffing with [ssdeep](https://ssdeep-project.github.io/ssdeep/index.html).
+
+The `-o` option allows the setup of a 2nd firmware. This is usually the newer firmware version:
 ```
 sudo ./emba -f ~/DIR600B1_2_FW205b01.zip -o ~/DIR600B_FW206b01_FOR_Hardware_B.bin -l ~/emba_logs_dir600-diff
 ```
 
 ## Overview of both firmware images
+
+In diff mode _EMBA_ first gives some details of both firmware images.
 
 ### 1st firmware overview:
 ![image](https://github.com/e-m-b-a/emba/assets/497520/d682807f-29b9-49d9-b603-8221368e00a9)
