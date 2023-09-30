@@ -4,7 +4,12 @@ Sometimes it is quite helpful to identify the changes between different firmware
 
 _EMBA_ can support you in your tear down process as it is able to identify the differences between different firmware versions using [fuzzy hashing](https://en.wikipedia.org/wiki/Fuzzy_hashing) with [ssdeep](https://ssdeep-project.github.io/ssdeep/index.html).
 
-For this diff mechanisms we introduced the `-o` option. This allows the setup of a 2nd firmware. This is usually the newer firmware version. Start _EMBA_ with the following options to perform the firmware diffing procedure:
+For this diff mechanisms we introduced the `-o` option. This allows the setup of a 2nd firmware. 
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/8e09ec21-e972-43a6-b656-89c9bb113516)
+
+
+The 2nd firmware is usually the newer firmware version (the fixed one). Start _EMBA_ with the following options to perform the firmware diffing procedure:
 
 ```
 sudo ./emba -f ~/DIR600B1_2_FW205b01.zip -o ~/DIR600B_FW206b01_FOR_Hardware_B.bin -l ~/emba_logs_dir600-diff
