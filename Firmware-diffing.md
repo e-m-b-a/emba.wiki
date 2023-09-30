@@ -9,7 +9,7 @@ For this diff mechanisms we introduced the `-o` option. This allows the setup of
 ```
 sudo ./emba -f ~/DIR600B1_2_FW205b01.zip -o ~/DIR600B_FW206b01_FOR_Hardware_B.bin -l ~/emba_logs_dir600-diff
 ```
-*Note:* _EMBA_ does not perform a usual firmware analysis in this mode!
+**Note:** _EMBA_ does not perform a usual firmware analysis in this mode!
 
 
 ## Overview of both firmware images
