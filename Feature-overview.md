@@ -75,6 +75,15 @@ It also searches through possible release files `config/release_files.cfg` for o
 - **S06 Linux distribution detection**   
 Checks for typical marker of known distributions like Kali Linux, Debian or OpenWRT. 
 
+- **S07 Check bootloader and system startup**   
+Scans for device tree blobs, bootloader and startup files and checks for the default runlevel.
+
+- **S08 Package management extractor** 
+Extracts package details from the following package management systems:
+* RPM
+* OpenWRT
+* Debian
+
 - **S09 Binary firmware version detection**   
 Iterates through all binaries of the firmware and does static version detection. These versions are used from the F20 module to detect outdated software components and the corresponding vulnerabilities (CVE) and possible exploits.   
 ![image](https://user-images.githubusercontent.com/497520/175515233-1cf2c871-3dd3-4507-b5b0-ca1a7a823691.png)
@@ -95,9 +104,6 @@ If this module failes using objdump, the module S14 tries to disassemble the bin
 
 - **S14 Weak function check with radare2**   
 As S13 it iterates through all executables and generates a disassembly with [*radare2*](https://github.com/radareorg/radare2). All other steps are quite similar to S13. As the module runs quite long with high CPU load it only gets executed when the objdump module fails.
-
-- **S15 Check bootloader and system startup**   
-Scans for device tree blobs, bootloader and startup files and checks for the default runlevel.
 
 - **S20 Check shell scripts with [*shellchecker*](https://github.com/koalaman/shellcheck)**   
 Checks for bugs, stylistic errors, etc. in shell scripts, then it lists the found error types.   
