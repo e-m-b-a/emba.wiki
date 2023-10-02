@@ -112,7 +112,7 @@ Checks for bugs, stylistic errors, etc. in shell scripts, then it lists the foun
 - **S21 Check python scripts with bandit**   
 Checks for bugs, stylistic errors, etc. in python scripts, then it lists the found error types.
 
-- **S22 Check php scripts with multiple SAST tools**
+- **S22 Check php scripts with multiple SAST tools**        
 Checks for bugs, stylistic errors, etc. in php scripts, then it lists the found error types. It also checks the `php.ini` file.
 
 - **S24 Find kernel and startup parameters in extracted files**   
