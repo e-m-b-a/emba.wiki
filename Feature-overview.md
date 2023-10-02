@@ -80,9 +80,9 @@ Scans for device tree blobs, bootloader and startup files and checks for the def
 
 - **S08 Package management extractor** 
 Extracts package details from the following package management systems:
-* RPM
-* OpenWRT
-* Debian
+  * RPM
+  * OpenWRT
+  * Debian
 
 - **S09 Binary firmware version detection**   
 Iterates through all binaries of the firmware and does static version detection. These versions are used from the F20 module to detect outdated software components and the corresponding vulnerabilities (CVE) and possible exploits.   
