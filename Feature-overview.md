@@ -78,7 +78,7 @@ Checks for typical marker of known distributions like Kali Linux, Debian or Open
 - **S07 Check bootloader and system startup**   
 Scans for device tree blobs, bootloader and startup files and checks for the default runlevel.
 
-- **S08 Package management extractor**     
+- **S08 Package management extractor**        
 Extracts package details from the following package management systems:
   * RPM
   * OpenWRT
