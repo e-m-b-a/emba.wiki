@@ -1,5 +1,13 @@
 *EMBA* includes multiple configuration possibilities to tweak your firmware analysis procedure. In the following article we try to summarize some of them.
 
+## Proxy settings
+
+For accessing the Internet via the Quest containers (used by the AI modules), _EMBA_ needs Internet connnection. If you usually use you environment variables for configuring the relevant http(s)_proxy environment variables, you can now start _EMBA_ with "sudo -E ./emba ...":
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/2a0c5bf6-5d12-4e41-afa7-5b5206454c42)
+
+_EMBA_ will then automatically detect your proxy settings and configure them in the relevant container.
+
 ## Blacklist modules
 
 Some modules are running quite long and/or produce so much data that someone probably does not want to run them. *EMBA* has the possibilities to blacklist some module in the file `./config/module_blacklist.txt`. To blacklist a module just add the basename of the module (without the fileending .sh) to the configuration file. This could result in the following settings:
