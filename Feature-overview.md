@@ -105,14 +105,14 @@ If this module failes using objdump, the module S14 tries to disassemble the bin
 - **S14 Weak function check with radare2**   
 As S13 it iterates through all executables and generates a disassembly with [*radare2*](https://github.com/radareorg/radare2). All other steps are quite similar to S13. As the module runs quite long with high CPU load it only gets executed when the objdump module fails.
 
-- **S20 Check shell scripts with [*shellchecker*](https://github.com/koalaman/shellcheck)**   
+- **S20 Check shell scripts with multiple SAST tools**   
 Checks for bugs, stylistic errors, etc. in shell scripts, then it lists the found error types.   
 [[images/s20_shell_check.png]]
 
-- **S21 Check python scripts with [*pylint*](https://github.com/PyCQA/pylint)**   
+- **S21 Check python scripts with bandit**   
 Checks for bugs, stylistic errors, etc. in python scripts, then it lists the found error types.
 
-- **S22 Check php scripts with [*progpilot*](https://github.com/designsecurity/progpilot)**   
+- **S22 Check php scripts with multiple SAST tools**
 Checks for bugs, stylistic errors, etc. in php scripts, then it lists the found error types. It also checks the `php.ini` file.
 
 - **S24 Find kernel and startup parameters in extracted files**   
