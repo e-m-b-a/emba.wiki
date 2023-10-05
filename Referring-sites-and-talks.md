@@ -1,4 +1,4 @@
-* [BrucCON 0x0F](https://www.brucon.org/2023/) Talk by Nate Warfield - Ghost in the machine - [Schedule](https://brucon0x0f.sched.com/event/1NhvW?iframe=no)/Slides/[Recording](https://youtu.be/qCgfr7pOkWc?si=bLjxBi3TLc9tEDDi) _[EN]_
+* [BrucCON 0x0F](https://www.brucon.org/2023/) Talk by Nate Warfield - Ghost in the machine - [Schedule](https://brucon0x0f.sched.com/event/1NhvW?iframe=no)/[Slides](https://github.com/n0x08/ConferenceTalks/blob/master/Ghosts%20in%20the%20Machine%20-%20BruCON%200x0F.pdf)/[Recording](https://youtu.be/qCgfr7pOkWc?si=bLjxBi3TLc9tEDDi) _[EN]_
 
 Picture from live BruCON (thx to [@twallutis](https://twitter.com/twallutis))            |  EMBA on the stream
 :-------------------------:|:-------------------------:
