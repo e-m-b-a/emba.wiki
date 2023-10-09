@@ -1,3 +1,7 @@
+* CyMed: A Framework for Testing Cybersecurity of Connected Medical Devices - [paper](https://www.researchgate.net/publication/374476939_CyMed_A_Framework_for_Testing_Cybersecurity_of_Connected_Medical_Devices)
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/1638a900-9227-4dc8-bb3e-bee84d0de007)
+
 * [BrucCON 0x0F](https://www.brucon.org/2023/) Talk by Nate Warfield - Ghost in the machine - [Schedule](https://brucon0x0f.sched.com/event/1NhvW?iframe=no)/[Slides](https://github.com/n0x08/ConferenceTalks/blob/master/Ghosts%20in%20the%20Machine%20-%20BruCON%200x0F.pdf)/[Recording](https://youtu.be/qCgfr7pOkWc?si=bLjxBi3TLc9tEDDi) _[EN]_
 
 Picture from live BruCON (thx to [@twallutis](https://twitter.com/twallutis))            |  EMBA on the stream
