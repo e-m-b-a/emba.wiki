@@ -17,15 +17,20 @@ sudo ./emba -f ~/DIR600B1_2_FW205b01.zip -o ~/DIR600B_FW206b01_FOR_Hardware_B.bi
 
 ## Overview of both firmware images
 
-In diff mode _EMBA_ first gives some details of both firmware images.
+In diff mode _EMBA_ first gives some details of both firmware images. This is similar to the already known [P02 module](https://github.com/e-m-b-a/emba/blob/master/modules/P02_firmware_bin_file_check.sh) but for both firmware images.
 
 ### 1st firmware overview:
+
+In the following screenshot some details of the firmware images are shown. Currently, the available details are the output of the file command, entropy analysis, checksum and a the output of the first few bytes as hexdump:
+
 ![image](https://github.com/e-m-b-a/emba/assets/497520/d682807f-29b9-49d9-b603-8221368e00a9)
 
 ### 2nd firmware overview:
 ![image](https://github.com/e-m-b-a/emba/assets/497520/d494f566-ebc5-4673-bf0a-0591838121fd)
 
 ## Extraction of both firmware images
+
+For further analysis it is needed to extract both firmware images before comparing them. As usual we are using Unblob as our main extractor:
 
 ### 1st firmware extraction:
 ![image](https://github.com/e-m-b-a/emba/assets/497520/5f9ae6fe-591c-4583-bd20-cbaa0ddf6987)
@@ -35,7 +40,12 @@ In diff mode _EMBA_ first gives some details of both firmware images.
 
 ## Fuzz diffing firmware
 
+Finally _EMBA_ tries to find every file from the first directory/firmware als in the second extracted firmware directory. If the file is available we automatically check if it is a binary or something clear text. 
+
 ### Overview page:
+
+The overview page is the main page of the firmware diffing results. It shows if a file is modified, if it is something kind of ascii or binary and finally it links to further results:
+
 ![image](https://github.com/e-m-b-a/emba/assets/497520/3e6cd757-8231-4bbf-a9b9-1095cae3a670)
 
 ### ASCII diffing details:
