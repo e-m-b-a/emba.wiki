@@ -12,7 +12,7 @@ The 2nd firmware is usually the newer firmware version (the fixed one). Start _E
 ```
 sudo ./emba -f ~/DIR600B1_2_FW205b01.zip -o ~/DIR600B_FW206b01_FOR_Hardware_B.bin -l ~/emba_logs_dir600-diff
 ```
-**Note:** _EMBA_ does not perform a usual firmware analysis in this mode! After the diffing check you can also perform your usual firmware analysis of the firmware images.
+**Note:** _EMBA_ does not perform a usual firmware analysis in this mode!
 
 
 ## Overview of both firmware images
