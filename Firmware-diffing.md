@@ -1,4 +1,4 @@
-The identification of the relevant changes between firmware releases is an essential step in bug hunting. For example, in exploit development you are interested in the changes between two firmware versions. The vulnerable version compared to the fixed version. As it is usually quite hard to extract enough useful information from the published advisories or the CVE details, the only possibility you have is to check the real differences between the relevant firmware releases. This allows you to tear down the fixed vulnerability and write an exploit for it.
+The identification of the relevant changes between firmware releases is an essential step in bug hunting. For example, in exploit development you are sometimes interested in the changes between two firmware versions - The vulnerable version compared to the fixed version. As it is usually quite hard to extract enough useful information from the published advisories or the CVE details, the only possibility is to check the real differences between the relevant firmware releases. This allows a tear down of the fixed vulnerability and probably write an exploit for it.
 
 _EMBA_ can support you in your tear down process as it is able to identify the differences between different firmware versions using [fuzzy hashing](https://en.wikipedia.org/wiki/Fuzzy_hashing) with [ssdeep](https://ssdeep-project.github.io/ssdeep/index.html).
 
@@ -12,7 +12,7 @@ The 2nd firmware is usually the newer firmware version (the fixed one). Start _E
 ```
 sudo ./emba -f ~/DIR600B1_2_FW205b01.zip -o ~/DIR600B_FW206b01_FOR_Hardware_B.bin -l ~/emba_logs_dir600-diff
 ```
-**Note:** _EMBA_ does not perform a usual firmware analysis in this mode!
+**Note:** _EMBA_ does not perform a usual firmware analysis in this mode! After the diffing check you can also perform your usual firmware analysis of the firmware images.
 
 
 ## Overview of both firmware images
