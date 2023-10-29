@@ -102,12 +102,12 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 
 *EMBA* uses numerous external tools, which are installed with the installer script. The applications that the installer needs to compile, parse or install are not listed here. If there are used tools missing, then please open an issue and we will add them here. 
 
-- [*binwalk*](https://github.com/ReFirmLabs/binwalk)
-- [*cpu_rec*](https://github.com/airbus-seclab/cpu_rec)
-- [*Freetz-NG*](https://freetz-ng.github.io/freetz-ng/)
 - [*FIT-Image extractor*](https://boxmatrix.info/wiki/FIT-Image)
 - [*EnGenius decryptor*](https://gist.github.com/ryancdotorg/914f3ad05bfe0c359b79716f067eaa99)
 - [*Unblob extractor*](https://github.com/onekey-sec/unblob)
+- [*BMC decryptor*](https://github.com/c0d3z3r0/smcbmc)
+- [*binwalk*](https://github.com/ReFirmLabs/binwalk)
+- [*cpu_rec*](https://github.com/airbus-seclab/cpu_rec)
 - [*checksec*](https://github.com/slimm609/checksec.sh)
 - [*CISA known exploited vulnerabilities catalog*](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
 - [*CVE-Search*](https://github.com/CVE-Search/CVE-Search)
