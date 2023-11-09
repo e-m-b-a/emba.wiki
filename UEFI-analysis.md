@@ -28,17 +28,17 @@ sudo ./emba.sh -f ~/bc0064.cap -l ~/emba_log_bc0064 -t -W -m s02
 
 ![image](https://user-images.githubusercontent.com/497520/187158765-0c2faa75-d8cd-44a7-b24c-3c17a53e7fef.png)
 
-* The next step is to walk through all of the available files and extract whatever possible via the deep extraction mode:
-This step is not essentially needed for this kind of firmware files.
+* The next optional step is to walk through all of the available files and extract whatever possible via the deep extraction mode:
+This step is not essentially needed for this kind of firmware files. If the identification of an UEFI firmware was verified _EMBA_ does not perform the deep extraction anymore.
 
 * Module S02 - FwHunt on all available files
 
+If only the module s02 is activated, _EMBA_ will now user FwHunt to analyse the UEFI firmware in detail:
+
 ![image](https://user-images.githubusercontent.com/497520/187169131-aaa4764f-5554-4d36-b55e-7ddf0854650c.png)
 
+If _EMBA_ was started with the default profile or with some other settings, the corresponding modules will be used for further analysis.
 
 * EMBA Web reporter
 
 ![image](https://user-images.githubusercontent.com/497520/187161263-7565e6f1-75e1-4828-8f76-f2cdc99dc000.png)
-
-
-_Warning: As this feature is highly experimental it is nearly not tested on a broad firmware base._
