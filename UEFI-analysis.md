@@ -12,7 +12,7 @@ With [PR 291](https://github.com/e-m-b-a/emba/pull/291) we introduced a new feat
 sudo ./emba.sh -f ~/bc0064.cap -l ~/emba_log_bc0064 -t -W -m s02
 ```
 
-## Further notes
+## Further analysis details
 
 * After the usual health checks EMBA starts with the pre-checker phase:
 
