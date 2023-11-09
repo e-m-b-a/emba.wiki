@@ -27,6 +27,10 @@ sudo ./emba.sh -f ~/bc0064.cap -l ~/emba_log_bc0064 -t -W -m s02
 * The next optional step is to walk through all of the available files and extract whatever possible via the deep extraction mode:
 This step is not essentially needed for this kind of firmware files. If _EMBA_ was able to verify an UEFI firmware the deep-extraction will not be executed anymore.
 
+* Final pre-checker overview with details about the identified firmware
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/2930cd54-ac06-43c0-81b0-41c338ff688c)
+
 * Module S02 - FwHunt on all available files
 
 If only the module s02 is activated, _EMBA_ will now user FwHunt to analyse the UEFI firmware in detail:
