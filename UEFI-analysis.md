@@ -1,8 +1,5 @@
 With [PR 291](https://github.com/e-m-b-a/emba/pull/291) we introduced a new feature for analysing UEFI firmware. This feature is massively based on the open source project [FwHunt](https://github.com/binarly-io/fwhunt-scan) from [Binarly](https://www.binarly.io/).
 
-**Warning: We introduce new features in a very early phase to get feedback from the EMBA users as early as possible! This UEFI analysis feature is in such an early state and nearly not tested in the field!**\
-**Please [let us know](https://github.com/e-m-b-a/emba/issues) which firmwares you have tested and what was working and what was failing**
-
 ## Quick start
 
 * Download UEFI firmware (the following firmware is currently the only tested firmware): [Firmware download](https://www.intel.com/content/www/us/en/download/19683/bios-update-for-the-intel-nuc-m15-laptop-kit-lapbc510-lapbc710-bctgl357.html?) / [Intel Advisory](https://www.intel.com/content/www/us/en/security-center/advisory/intel-sa-00712.html) / [Binarly writeup](https://www.binarly.io/posts/Black_Hat_2022_The_Intel_PPAM_attack_story/index.html)
