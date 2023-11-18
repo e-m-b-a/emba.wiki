@@ -11,9 +11,11 @@ We strongly recommend that you run *EMBA* inside a virtual machine with a curren
 * _Warning:_ EMBA is currently not running on other Linux Distributions without modifications. (For Ubuntu 22.10 a workaround is documented [here](https://github.com/e-m-b-a/emba/issues/475))
 * RAM: 16GB or more
   (8GB RAM is the bare minimum as the installer will fail if it's less - there are some workarounds, but in our use case it was always easier to add more RAM. If you are willing to fix it: [Look at this issue before attempting it.](https://github.com/e-m-b-a/emba/issues/118#issuecomment-876202630))
-* Processors: 4 or more CPU cores (8 cores minimum recommended)
-* Hard disk: 30GB-100GB of free disk space (the more the better)
+* Processors: 8 cores minimum recommended (with 12 cores EMBA will run quite smooth)
+* The more cores your system has for EMBA, the more RAM is needed. _Rule of thumb:_ Double the cores and you have the minimum RAM in GB -> 12 cores results in at least 24GB of RAM. **If EMBA is crashing your system or your desktop environment, please check the output of `dmesg` for OOM messages which are indicators that your system was running out of memory.**
 * For a typical installation (installer option `-d`), docker-compose version 1.29.x is the only tested version
+* Hard disk: 30GB-100GB of free disk space (the more the better)
+
 
 If you are using a recent Kali Linux, then the installer and *EMBA* itself should work fine. We are currently not testing alternative Linux distributions, but feel free to test it and modify *EMBA*, if needed. Don't forget to open a [PR](https://github.com/e-m-b-a/emba/issues) with your changes!
 
