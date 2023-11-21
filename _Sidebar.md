@@ -11,6 +11,7 @@
   - **[UEFI analysis](UEFI-analysis)**
   - **[EMBA AI integration](AI-supported-firmware-analysis)**
   - **[Firmware diffing](Firmware-diffing)**
+  - **[Vulnerability detection](Vulnerability-detection)**
   - **[Aggregator](Aggregator)**
   - **[Web report](Web-report)**
 - **[Installation](Installation)**
