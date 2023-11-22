@@ -104,4 +104,4 @@ A: Thank you for your interest in supporting *EMBA*. There are so many possibili
 * If you are a pentester and want to show us the insecurity of *EMBA*, you are welcome to find bugs, fix it and open an [issue](https://github.com/e-m-b-a/emba/issues/new/choose) or a [PR](https://github.com/e-m-b-a/emba/pulls)
 * If you are no coder at all you could check the documentation. There is always room for improvement.
 * Additionally, we have an issue regarding the textblocks used in the reporter (see [here](https://github.com/e-m-b-a/emba/issues/216))
-* Finally, you can support *EMBA* as *Sponsor* [here](https://github.com/sponsors/e-m-b-a)
+* Finally, you can support *EMBA* as *Sponsor* [here](https://github.com/sponsors/e-m-b-a) or you can buy us some beer [here](https://www.buymeacoffee.com/securefirmware)
