@@ -89,7 +89,6 @@ Developer options
 -S                STRICT mode - developer option to improve code quality (not enabled by default)
 -i                Ignores log path check
 -y                Overwrite log directory automaticially, even if it is not empty
--j                No check for cve-search
 
 Web reporter
 -W                Activates web report creation in log path (overwrites -z)
