@@ -68,25 +68,6 @@ m1k3@md3znjec:~/emba$ sudo ./installer.sh -d
 m1k3@md3znjec:~/emba$ sudo dockerd &
 ```
 
-* Sometimes mongod is not starting/working as expected -> try the installation again or install/start it manually after the installer is failing:
-
-```
-m1k3@md3znjec:~/emba$ sudo mongod --config /etc/mongod.conf &
-[2] 11498
-m1k3@md3znjec:~/emba$ sudo /etc/init.d/redis-server start
-Starting redis-server: redis-server.
-```
-
-With this in place we should be able to manually update the cve database:
-
-```
-./external/cve-search/sbin/db_mgmt_cpe_dictionary.py -p
-./external/cve-search/sbin/db_mgmt_json.py -p
-./external/cve-search/sbin/db_updater.py -f
-```
-
-![image](https://user-images.githubusercontent.com/497520/180618704-72f135d6-b331-400a-a9b6-ec80e7a2bd2d.png)
-
 If everything works you should be able to perform a firmware analysis with EMBA:
 
 ![image](https://user-images.githubusercontent.com/497520/180701670-31c87f1c-0eca-4988-8644-e96a12889d7c.png)
