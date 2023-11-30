@@ -22,6 +22,7 @@
   - **[Experimental WSL installation](Experimental-WSL-support)**
   - **[Dependencies](Installation#dependencies)**
   - **[System tools](Installation#system-tools)**
+  - **[EMBA update](EMBA-update)**
 - **[Usage](Usage)**
   - **[Classic](Usage#classic)**
   - **[Developer](Usage#developer)**
