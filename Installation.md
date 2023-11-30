@@ -45,61 +45,12 @@ If you are using an older distribution, it can happen that some of the installed
   ```
   (you can skip this step, then *EMBA* download a fresh docker image on its first run from [hub.docker.com](https://hub.docker.com/r/embeddedanalyzer/emba))
 
-## *CVE-Search* installation
-### (just in case the installer fails - please open an issue, because it shouldn't happen anymore)
-
-*This chapter only exists in case you encounter a problem installing cve-search. We are also constantly improving the EMBA installer and have automated this formerly manual step.*
-
-To be able to use *CVE-Search*, the database with all CVE entries must be installed and populated on the host. *CVE-Search* will be installed by the install script and also the database will be automatically be filled.
-     
-- Install [*mongoDB*](https://www.mongodb.com/de):
-  ```
-  wget -qO - https://www.mongodb.org/static/pgp/server-4.4.asc | sudo apt-key add -
-  echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu focal/mongodb-org/4.4 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.4.list
-  sudo apt-get update
-  sudo apt-get install -y mongodb-org
-  sudo systemctl daemon-reload
-  sudo systemctl start mongod
-  ```
-- Verify status of *mongoDB*:
-  ```
-  sudo systemctl status mongod
-  ```
-- If everything is ok, enable the *mongoDB* service to start on system boot
-  ```
-  sudo systemctl enable mongod
-  ```
-- And finally, you need to [populate the CVE database](https://CVE-Search.github.io/CVE-Search/database/database.html#pop-db ):
-  ```
-  sudo ./sbin/db_mgmt_cpe_dictionary.py -p
-  sudo ./sbin/db_mgmt_json.py -p
-  sudo ./sbin/db_updater.py -c
-  ```
-  --> This will take >45minutes on a decent machine, please be patient
-
-**NOTE:** On latest tests we had some issues with the database. Quick solution was to drop the datatabase and repopulate it with the following command:
-```
-└─$ sudo /etc/init.d/redis-server restart
-└─$ sudo ./external/cve-search/sbin/db_updater.py -f
-```
-See also this issue: https://github.com/e-m-b-a/emba/issues/118
-
-**NOTE:** There were some memory issues on systems with less than 4GB of memory. See also this issue: https://github.com/e-m-b-a/emba/issues/118#issuecomment-876202630
-- Test *CVE-Search*
-  ```
-  ./external/cve-search/bin/search.py -p busybox
-  ```
-
-If there are problems, please check the [documentation of *CVE-Search*](https://CVE-Search.github.io/CVE-Search/) first, before submitting an issue.
 
 ## Random installation topics
 
 - [Hints on installation behind a proxy](https://github.com/e-m-b-a/emba/issues/217)
-- [Redis issues on systems with less than 4GB of memory](https://github.com/e-m-b-a/emba/issues/118#issuecomment-876202630)
-- [CVE-search issues because of network failure](https://github.com/e-m-b-a/emba/issues/187)
 - [Installing EMBA on Ubuntu 20.04 - LTS](https://github.com/e-m-b-a/emba/issues/247)
 - [Vagrant installation project - EMBAbox](https://github.com/x7-labs/EMBAbox)
-- [EMBA installation on a big multi core environment](https://github.com/e-m-b-a/emba/issues/187#issuecomment-1715782057)
 - [EMBA/EMBArk installation on proxmox](https://github.com/e-m-b-a/embark/issues/162#issuecomment-1794546133)
 
 ## Dependencies
@@ -114,7 +65,7 @@ If there are problems, please check the [documentation of *CVE-Search*](https://
 - [*cpu_rec*](https://github.com/airbus-seclab/cpu_rec)
 - [*checksec*](https://github.com/slimm609/checksec.sh)
 - [*CISA known exploited vulnerabilities catalog*](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
-- [*CVE-Search*](https://github.com/CVE-Search/CVE-Search)
+- [~*CVE-Search*~](https://github.com/CVE-Search/CVE-Search) - removed in version 1.3.2
 - [*CVE-Searchsploit*](https://github.com/andreafioraldi/cve_searchsploit)
 - [*cwe-checker*](https://github.com/fkie-cad/cwe_checker)
   - *RUST*
