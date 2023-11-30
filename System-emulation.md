@@ -113,6 +113,7 @@ Additionally, there is a scan profile available for enabling system emulation on
 
 * _Further Kernels:_ Porting the instrumented kernel and needed pre-compiled binaries and libraries to more architectures (~x86~, ~ARM64~, ~MIPS64~, PPC, x64, ...)
 * _More check modules:_ Implement further analysis modules (e.g., ~~Nmap~~, ~~Webapp~~, ~~Routersploit~~, ~~Metasploit~~)
+* _WARNING:_ The firmware emulation environment is designed in a way that it simply allows remote code execution by design. So, do not run untrusted firmware images without further security mechanisms in place.
 
 # ACK and contribution
 
