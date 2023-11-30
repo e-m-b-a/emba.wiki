@@ -13,7 +13,7 @@ git pull
 └─$ docker pull embeddedanalyzer/emba
 ```
 
-* Updating the CVE database
+* Updating the NVD CVE JSON feed
 
 After a default installation the update process needs to be performed as root user:
 ```
