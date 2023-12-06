@@ -1,3 +1,7 @@
+* We do not know if the training is worth the money but you can learn some IoT stuff with EMBA at [Hard box training](https://hardbox.training) _[EN]_
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/3b14823c-ced8-42f3-ab0b-764845e2f6aa)
+
 * 41 Open-source and Free Vulnerability Scanners For Pentesting and Web App Security - [Link](https://medevel.com/41-v-scanners/) _[EN]_
 
 * CyMed: A Framework for Testing Cybersecurity of Connected Medical Devices - [Paper](https://www.researchgate.net/publication/374476939_CyMed_A_Framework_for_Testing_Cybersecurity_of_Connected_Medical_Devices) _[EN]_
