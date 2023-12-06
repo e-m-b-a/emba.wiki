@@ -48,17 +48,6 @@ Especially if your system is running into resource issues you are able to tweak 
 -T                Overwrite auto MAX_MOD_THREADS (maximum threads per module) configuration
 ```
 
-## Skip cve-search check during the firmware testing process
-
-*EMBA* performs regular tests that the CVE-search environment is available and fully working. Sometimes this is not needed and can be disabled with the following command line options:
-
-```
--j                No check for cve-search
-```
-
-This setting also speeds up the initial startup process.
-**WARNING:** If the cve-search environment is not fully working EMBA is not able to detect it. This could result in incomplete scanning results.
-
 ## Password cracking wordlists
 
 The module [s109](https://github.com/e-m-b-a/emba/blob/master/modules/S109_jtr_local_pw_cracking.sh) uses the well known *John the ripper* password cracker in default mode. If you wish to use your own wordlist for attacking the identified password hashes you can place your list in `config/jtr_wordlist.txt`. The next time John is using your password list for cracking attacks.
