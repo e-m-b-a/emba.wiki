@@ -33,6 +33,8 @@ export MODULE_BLACKLIST=( "S99_grepit" "S110_yara_check" )
 
 ## Blacklist and whitelist CVEs
 
+See [config/cve-blacklist.txt](https://github.com/e-m-b-a/emba/blob/master/config/cve-blacklist.txt) and [config/cve-whitelist.txt](https://github.com/e-m-b-a/emba/blob/master/config/cve-whitelist.txt)
+
 ## Override thread settings
 
 *EMBA* tries to automatically identify how many cores your host has and calculates the maximum modules in parallel and maximum threads (within a module) in parallel. The identified settings are shown in the beginning of a firmware test:
