@@ -54,9 +54,6 @@ sudo ./emba -l ./log -f /firmware
 ```
 - You can specify some [arguments](https://github.com/e-m-b-a/emba/wiki/Usage#arguments).
 
-Limitations:
-- *CVE-Search* needs the database exposed by the host
-
 ## Arguments
 
 Print the possible command line options with 
