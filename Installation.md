@@ -66,12 +66,13 @@ If you are using an older distribution, it can happen that some of the installed
 - [~*CVE-Search*~](https://github.com/CVE-Search/CVE-Search) - removed in version 1.3.2
 - [*CVE-Searchsploit*](https://github.com/andreafioraldi/cve_searchsploit)
 - [*cwe-checker*](https://github.com/fkie-cad/cwe_checker)
-  - *RUST*
-  - *GHIDRA*
-  - *OpenJDK*
+- *RUST*
+- *OpenJDK*
 - *Docker*
   - *docker-compose*
   - *docker.io*
+- [*GHIDRA*](https://ghidra-sre.org)
+  - [Haruspex Ghidra script](https://github.com/0xdea/ghidra-scripts/blob/main/Haruspex.java)
 - [*Radare2*](https://github.com/radareorg/radare2)
 - *fdtdump* (device-tree-compiler)
 - [*linux-exploit-suggester*](https://github.com/mzet-/linux-exploit-suggester)
@@ -81,6 +82,9 @@ If you are using an older distribution, it can happen that some of the installed
 - [*pixd*](https://github.com/FireyFly/pixd)
 - [*bandit*](https://github.com/PyCQA/bandit)
 - [*progpilot*](https://github.com/designsecurity/progpilot)
+- *semgrep*
+  - [semgrep community rules](https://github.com/semgrep/semgrep-rules)
+  - [semgrep rules for C/C++ by 0xdea](https://github.com/0xdea/semgrep-rules)
 - *qemu-user-static*
 - [*shellcheck*](https://github.com/koalaman/shellcheck)
 - [*sshdcc*](https://github.com/sektioneins/sshdcc)
