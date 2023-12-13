@@ -1,4 +1,9 @@
-* We do not know if the training is worth the money but you can learn some IoT stuff with EMBA at [Hard box training](https://hardbox.training) _[EN]_
+* [Unveiling Vulnerabilities: A Deep Dive into WiFi Camera Security](https://ds-security.com/post/wifi-camera-security-analysis/) _[EN]_
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/56281c4e-1a3d-4c96-9097-ccacd9638b3e)
+
+
+* You can learn some more IoT stuff with EMBA at [Hard box training](https://hardbox.training) _[EN]_
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/3b14823c-ced8-42f3-ab0b-764845e2f6aa)
 
