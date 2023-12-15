@@ -1,5 +1,9 @@
 ## 2023
 
+* Paul's Security Weekly - LogoFAIL, Default Passwords and Android Hacking – [PSW #810](https://www.scmagazine.com/podcast-show/pauls-security-weekly)
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/87915ef4-2172-407f-9096-fd815985c309)
+
 * Unveiling Vulnerabilities: A Deep Dive into WiFi Camera Security - [Link](https://ds-security.com/post/wifi-camera-security-analysis/) _[EN]_
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/56281c4e-1a3d-4c96-9097-ccacd9638b3e)
