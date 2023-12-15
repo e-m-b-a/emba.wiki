@@ -1,3 +1,10 @@
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/81c6ce1d-0bad-4f29-88a3-024ece2226a8)
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/73c56950-7727-495d-9e70-0735ace09301)
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/194ddd45-1cf3-4165-9535-37db4cadd95d)
+
 ![image](https://github.com/e-m-b-a/emba/assets/497520/4a993de5-484c-45fa-9d7f-fa202cea4943)
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/5dda899d-1e76-4867-b44e-add87efe8aee)
