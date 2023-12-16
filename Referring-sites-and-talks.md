@@ -84,9 +84,14 @@ EMBA: Overview             |  EMBA: Vulnerability Research
 
 * VENDOR RE-USE OPENS THE APERTURE ON MANY VULNERABILITIES - [Blog post from Nate Warfield](https://eclypsium.com/blog/vendor-re-use-opens-the-aperture-on-many-vulnerabilities/) _[EN]_
 
+![image](https://github.com/e-m-b-a/emba/assets/497520/4afac2b7-470c-48c6-a625-1dc79429d5bc)
+
+
 ***
 
 * Small term paper on the topic of the Internet of Vulnerable Things by Tobias Müller - Hochschule Offenburg [Paper](https://github.com/otsmr/internet-of-vulnerable-things/blob/main/Internet_of_Vulnerable_Things.pdf)/[Github page](https://github.com/otsmr/internet-of-vulnerable-things) _[EN]_
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/2ee21e6c-e0fc-4207-8831-966de2ecd4cb)
 
 ***
 
