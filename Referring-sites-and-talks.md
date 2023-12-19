@@ -1,5 +1,12 @@
 ## 2023
 
+* HELP NET SECURITY - EMBA: Open-source security analyzer for embedded devices - [Link](https://www.helpnetsecurity.com/2023/12/19/emba-open-source-security-analyzer-embedded-devices/)
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/f4d50b47-9cbc-4904-aa2c-ca1c420b2de5)
+
+
+***
+
 * Paul's Security Weekly - LogoFAIL, Default Passwords and Android Hacking – [PSW #810](https://www.scmagazine.com/podcast-show/pauls-security-weekly)
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/87915ef4-2172-407f-9096-fd815985c309)
