@@ -1,9 +1,14 @@
 ## 2023
 
+* EXPLORING EMBA: UNRAVELING FIRMWARE SECURITY WITH CONFIDENCE by Paul Asadoorian - [Link](https://eclypsium.com/blog/exploring-emba-unraveling-firmware-security-with-confidence/)
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/b24b8544-33c6-4756-af68-3861897241ff)
+
+***
+
 * HELP NET SECURITY - EMBA: Open-source security analyzer for embedded devices - [Link](https://www.helpnetsecurity.com/2023/12/19/emba-open-source-security-analyzer-embedded-devices/)
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/f4d50b47-9cbc-4904-aa2c-ca1c420b2de5)
-
 
 ***
 
