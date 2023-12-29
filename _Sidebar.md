@@ -33,7 +33,7 @@
 - **[Development](Development)**
   - **[Structure](Development#structure-of-emba)**
   - **[Modules](Development#development-of-modules)**
-  - **[Shellcheck](Development#shellcheck)**
+  - **[Code quality](Development#code-quality)**
   - **[Rebuilding system-emulator environment](Rebuilding-system-emulator-environment)**
 - **[Sponsoring EMBA](https://github.com/sponsors/e-m-b-a)**
 - **[FAQ](FAQ)**
