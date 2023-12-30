@@ -1,5 +1,11 @@
 ## 2023
 
+* Difficulties in Dynamic Analysis of Drone Firmware and Its Solutions - [Paper](https://arxiv.org/ftp/arxiv/papers/2312/2312.16818.pdf)
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/0696981d-1c4a-44f3-b4d6-52ad3cb4fbbb)
+
+***
+
 * EXPLORING EMBA: UNRAVELING FIRMWARE SECURITY WITH CONFIDENCE by Paul Asadoorian - [Link](https://eclypsium.com/blog/exploring-emba-unraveling-firmware-security-with-confidence/)
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/b24b8544-33c6-4756-af68-3861897241ff)
