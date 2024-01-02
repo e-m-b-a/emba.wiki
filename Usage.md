@@ -13,7 +13,7 @@ Before running *EMBA* make sure that you have [installed](https://github.com/e-m
   ```bash
   sudo ./emba -l ./log -f ./firmware -p ./scan-profiles/default-scan.emba
   ```
-  Instead of looking for the right parameters for an optimized *EMBA* run, we've selected an ideal combination of options for you so you don't have to.
+  Instead of looking for the right parameters for an optimized *EMBA* run, we've selected an mostly ideal combination of options for your quick start ... so you don't have to.
 
 ### Test kernel config
 - Test only a kernel configuration with the kernel checker of [*checksec*](https://github.com/slimm609/checksec.sh):   
