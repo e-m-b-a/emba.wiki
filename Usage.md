@@ -23,7 +23,7 @@ Before running *EMBA* make sure that you have [installed](https://github.com/e-m
 - If you add `-f ./firmware`, it will ignore `-k`
 - You can specify some [arguments](https://github.com/e-m-b-a/emba/wiki/Usage#arguments).
 
-### Good to know:**
+### Good to know:
 - `sudo` is necessary for some modules to run properly, e.g. `S115_usermode_emulator.sh`
 - Currently only tested on [*Kali Linux*](https://kali.org/downloads) (2023.04). We try to always update *EMBA* to the newest *Kali Linux* version and won't check if it stays compatible with older versions.
 - *EMBA* needs quite a lot of free disk space for logging
