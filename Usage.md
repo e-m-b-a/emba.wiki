@@ -20,7 +20,7 @@ Before running *EMBA* make sure that you have [installed](https://github.com/e-m
   ```bash
   sudo ./emba -l ./logs/kernel_conf -k ./kernel.config
   ```
-- If you add `-f ./firmware`, it will ignore `-k` and search for a kernel config inside the firmware
+- If you add `-f ./firmware`, it will ignore `-k`
 - You can specify some [arguments](https://github.com/e-m-b-a/emba/wiki/Usage#arguments).
 
 **Good to know:**
