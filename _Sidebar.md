@@ -12,6 +12,7 @@
   - **[EMBA AI integration](AI-supported-firmware-analysis)**
   - **[Firmware diffing](Firmware-diffing)**
   - **[Vulnerability detection](Vulnerability-detection)**
+  - **[Linux Kernel vulnerability verification](Linux-Kernel-vulnerability-verification)**
   - **[Aggregator](Aggregator)**
   - **[Web report](Web-report)**
 - **[Installation](Installation)**
