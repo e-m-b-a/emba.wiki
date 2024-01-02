@@ -28,8 +28,8 @@ There is a wide range of software that can analyze firmware, with a focus on Lin
 - EMBA - **Black Hat Arsenal** - Asia 2022 (May 2022) [Schedule](https://www.blackhat.com/asia-22/arsenal/schedule/index.html#emba-open-source-firmware-security-testing-26210)/[Slides](https://de.slideshare.net/MichaelM85042/emba-firmware-analysis-black-hat-2022)/[Recording](https://youtu.be/DcaVUchmAl8) _[EN]_
 - EMBA - **Security Forum** 2022 (May 2022) - [Schedule](https://www.securityforum.at/emba-open-source-firmware-security-testing/) _[DE]_
 - EMBA - **CCC - rC3 now/here** 2021 (December 2021) [Fahrplan](https://cfp.franconian.net/end-of-year-event-2021/talk/NPQKX8/)/[Slides](https://cfp.franconian.net/media/end-of-year-event-2021/submissions/NPQKX8/resources/EMBA-Firmware-analysis-rC3-2021_hE7KV74.pdf) _[DE/EN]_
-- [EMBArk AMOS project presentation (July 2021)](https://youtu.be/8FeSpuRXvYA) _[EN]_
-- [Overview of EMBA on medium.com (March 2021)](https://p4cx.medium.com/emba-b370ce503602) _[EN]_
+- EMBArk - AMOS project presentation (July 2021) - [Youtube](https://youtu.be/8FeSpuRXvYA) _[EN]_
+- EMBA - Article on medium.com (March 2021) - [Medium.com](https://p4cx.medium.com/emba-b370ce503602) _[EN]_
 
 ### Black Hat sessions
 ![Black Hat Arsenal](https://raw.githubusercontent.com/toolswatch/badges/master/arsenal/asia/2022.svg?sanitize=true)
