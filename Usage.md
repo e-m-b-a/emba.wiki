@@ -15,7 +15,7 @@ Before running *EMBA* make sure that you have [installed](https://github.com/e-m
   ```
   Instead of looking for the right parameters for an optimized *EMBA* run, we've selected an mostly ideal combination of options for your quick start ... so you don't have to.
 
-### Test kernel config
+### Test kernel config (under maintenance)
 - Test only a kernel configuration with the kernel checker of [*checksec*](https://github.com/slimm609/checksec.sh):   
   ```bash
   sudo ./emba -l ./logs/kernel_conf -k ./kernel.config
