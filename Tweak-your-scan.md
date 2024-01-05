@@ -23,6 +23,8 @@ To verify the new settings you can start a new EMBA scan. In the main log file (
 
 ![image](https://user-images.githubusercontent.com/497520/194563865-5f49ade8-a793-4d8e-9277-375a8fd93351.png)
 
+**Note:** Blacklisting of pre-checker modules is currently not supported and will result in unexpected behavior.
+
 ## Blacklist modules via profile
 
 The EMBA profile [scan-profiles/example-disable-module.emba](https://github.com/e-m-b-a/emba/blob/master/scan-profiles/example-disable-module.emba) shows a quick and easy possibility to disable modules with scan profiles. The main idea is to just build the `MODULE_BLACKLIST` array in the scan profile:
