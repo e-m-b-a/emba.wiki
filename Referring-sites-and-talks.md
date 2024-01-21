@@ -1,3 +1,11 @@
+## 2024
+
+* Multiple vulnerabilities in Lantronix EDS-MD IoT gateway for medical devices - [Pentagrid advisory](https://www.pentagrid.ch/en/blog/multiple-vulnerabilties-in-lantronix-eds-md-iot-gateway/)
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/2f738778-86be-42f2-8aa7-88bbbef8f04a)
+
+***
+
 ## 2023
 
 * Difficulties in Dynamic Analysis of Drone Firmware and Its Solutions - [Paper](https://arxiv.org/ftp/arxiv/papers/2312/2312.16818.pdf)
