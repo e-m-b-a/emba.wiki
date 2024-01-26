@@ -20,7 +20,7 @@ After a default installation the update process needs to be performed as root us
 cd emba_installation_dir/external/nvd-json-data-feeds
 sudo git pull
 ```
-It is possible to update the permissions to you own user to update in the future without sudo:
+It is possible to update the permissions to your own user to update in the future without sudo:
 ```
 sudo chown <USER>:<GROUP> emba_installation_dir/external/nvd-json-data-feeds -R
 cd emba_installation_dir/external/nvd-json-data-feeds
