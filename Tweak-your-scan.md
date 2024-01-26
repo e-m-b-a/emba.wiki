@@ -69,3 +69,11 @@ The following *EMBA* call will skip all finishing modules:
 ```
 sudo ./emba -f ~/firmware.bin -l ~/log_dir -p ./scan-profiles/default-scan.emba -m f199
 ```
+
+## Get rid of the dots
+
+EMBA usually shows you that she is thinking with a huge amount of dots printed to the screen. To disable this method of showing you the love of EMBA you can set the following option in your scan-profile:
+```
+export DISABLE_DOTS=1
+```
+An example scan-profile is available [here](https://github.com/e-m-b-a/emba/blob/master/scan-profiles/default-scan-no-notify.emba)
