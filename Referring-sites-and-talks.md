@@ -1,5 +1,11 @@
 ## 2024
 
+* Automated firmware security static analysis tools - [Blog](https://www.iotsecurity101.org/blog/automated-firmware-security-static-analysis-tools:)
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/cc8b5c02-5ff6-4c44-b1b1-d345ea1b7cee)
+
+***
+
 * Multiple vulnerabilities in Lantronix EDS-MD IoT gateway for medical devices - [Pentagrid advisory](https://www.pentagrid.ch/en/blog/multiple-vulnerabilties-in-lantronix-eds-md-iot-gateway/)
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/2f738778-86be-42f2-8aa7-88bbbef8f04a)
