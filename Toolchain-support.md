@@ -4,7 +4,7 @@ With the module [F02](https://github.com/m-1-k-3/emba/blob/master/modules/F02_to
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/ba212638-f554-4e26-842d-089efc3d1372)
 
-These details give the tester a good overview which components are relevant and how old is a possible build chain. The next step could be to check a Linux distribution of choice of this age and start compiling.
+These details give the tester a good overview which components (with versions) are relevant and how old the original build chain probably is. The next step could be to check a Linux distribution of choice of this age and start compiling.
 
 The following scripts give some impression of how such a build script could look like. A big shoutout to [Tom](https://github.com/TomSie) whos work is the base for the F02 EMBA module and the following documentation.
 
