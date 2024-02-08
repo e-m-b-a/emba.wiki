@@ -1,6 +1,6 @@
 This page contains the documentation of how we succeeded building certain buildchains. Over time, new ones will be added. If you made one yourself. Please let us know with opening an [issue](https://github.com/e-m-b-a/emba/issues), so we can add it here!
 
-With the module F02 EMBA gives the tester further details on a possible toolchain. This includes the used kernel, version, release date and the same kind of information for an identified GCC:
+With the module [F02](https://github.com/m-1-k-3/emba/blob/master/modules/F02_toolchain.sh) EMBA gives the tester further details on a possible toolchain. This includes the used kernel, version, release date and the same kind of information for an identified GCC:
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/ba212638-f554-4e26-842d-089efc3d1372)
 
