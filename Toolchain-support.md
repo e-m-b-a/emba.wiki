@@ -6,7 +6,7 @@ With the module [F02](https://github.com/m-1-k-3/emba/blob/master/modules/F02_to
 
 These details give the tester a good overview which components (with versions) are relevant and how old the original build chain probably is. The next step could be to check a Linux distribution of choice of this age and start compiling.
 
-The following scripts give some impression of how such a build script could look like. A big shoutout to [Tom](https://github.com/TomSie) whos work is the base for the F02 EMBA module and the following documentation.
+The following scripts give some impression of how such a build script could look like. A big shoutout to [Tom](https://github.com/TomSie) and his great work which is the base for the F02 EMBA module and the following documentation.
 
 # uClibc-0.9.28-Linux_Kernel_3.4.84-mipsisa32r2-gcc-3.4.3
 
