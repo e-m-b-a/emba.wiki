@@ -13,6 +13,7 @@
   - **[Firmware diffing](Firmware-diffing)**
   - **[Vulnerability detection](Vulnerability-detection)**
   - **[Linux Kernel vulnerability verification](Linux-Kernel-vulnerability-verification)**
+  - **[Toolchain support overview](Toolchain-support)**
   - **[Aggregator](Aggregator)**
   - **[Web report](Web-report)**
 - **[Installation](Installation)**
