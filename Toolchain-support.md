@@ -1,4 +1,4 @@
-asdf
+This page contains the documentation of how we succeeded building certain buildchains. Over time, new ones will be added. If you made one yourself. Please let us know, so we can add it here!
 
 
 # uClibc-0.9.28-Linux_Kernel_3.4.84-mipsisa32r2-gcc-3.4.3
@@ -163,8 +163,6 @@ readelf -d nmap
 readelf -h nmap
 cd ..
 
-
-# --disable-__cxa_atexit --enable-target-optspace --with-gnu-ld --disable-libssp --disable-tls --enable-shared  --disable-nls --enable-threads  --disable-decimal-float --with-abi=32 --with-tune=mips32 --disable-largefile : 
 ```
 
 # uClibc-0.9.28-Linux_Kernel_3.4.84-mipsisa32r2-gcc-4.3.2
@@ -347,8 +345,6 @@ cd nmap-6.00
 make
 cd ..
 
-
-# --disable-__cxa_atexit --enable-target-optspace --with-gnu-ld --disable-libssp --disable-tls --enable-shared  --disable-nls --enable-threads  --disable-decimal-float --with-abi=32 --with-tune=mips32 --disable-largefile : 
 
 ```
 
