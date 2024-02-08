@@ -6,7 +6,7 @@ With the module F02 EMBA gives the tester further details on a possible toolchai
 
 These details give the tester a good overview which components are relevant and how old is a possible build chain. The next step could be to check a Linux distribution of choice of this age and start compiling.
 
-The following scripts give some impression of how such a build script could look like. A big shoutout to [Tom]()
+The following scripts give some impression of how such a build script could look like. A big shoutout to [Tom](https://github.com/TomSie) whos work is the base for the F02 EMBA module and the following documentation.
 
 # uClibc-0.9.28-Linux_Kernel_3.4.84-mipsisa32r2-gcc-3.4.3
 
