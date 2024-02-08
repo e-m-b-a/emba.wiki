@@ -1,4 +1,6 @@
-This page contains the documentation of how we succeeded building certain buildchains. Over time, new ones will be added. If you made one yourself. Please let us know, so we can add it here!
+This page contains the documentation of how we succeeded building certain buildchains. Over time, new ones will be added. If you made one yourself. Please let us know with opening an [issue](https://github.com/e-m-b-a/emba/issues), so we can add it here!
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/ba212638-f554-4e26-842d-089efc3d1372)
 
 
 # uClibc-0.9.28-Linux_Kernel_3.4.84-mipsisa32r2-gcc-3.4.3
