@@ -1,5 +1,14 @@
 ## 2024
 
+* FLATLINED: ANALYZING PULSE SECURE FIRMWARE AND BYPASSING INTEGRITY CHECKING - [Blog](https://eclypsium.com/blog/flatlined-analyzing-pulse-secure-firmware-and-bypassing-integrity-checking/)
+
+Paper intro            |  EMBA results
+:-------------------------:|:-------------------------:
+![image](https://github.com/e-m-b-a/emba/assets/497520/f25a053b-10c2-4d79-b74d-2538ea607ebd) | ![image](https://github.com/e-m-b-a/emba/assets/497520/f8d00f9f-58c9-49fd-91e6-75050c18c9cb)
+
+
+***
+
 * Automated firmware security static analysis tools - [Blog](https://www.iotsecurity101.org/blog/automated-firmware-security-static-analysis-tools:)
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/cc8b5c02-5ff6-4c44-b1b1-d345ea1b7cee)
