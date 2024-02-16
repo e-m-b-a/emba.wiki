@@ -8,7 +8,7 @@ For accessing the Internet via the Quest container (used by the [AI modules](htt
 
 _EMBA_ will then automatically detect your proxy settings and configure them in the relevant container.
 
-## No update checks
+## Update checks
 
 During the dependency check EMBA tries to reach a dedicated github [repo](https://github.com/EMBA-support-repos/onlinecheck) for getting the current version details for the following details:
 * current EMBA release version
