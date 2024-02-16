@@ -2,7 +2,7 @@
 
 ## Proxy settings
 
-For accessing the Internet via the Quest container (used by the [AI modules](https://github.com/e-m-b-a/emba/wiki/AI-supported-firmware-analysis)), _EMBA_ needs Internet connnection. If you usually use your environment variables for configuring the relevant _http(s)\_proxy_ environment variables, you can now start _EMBA_ with "sudo -E ./emba ...":
+For accessing the Internet via the Quest container (used by the [AI modules](https://github.com/e-m-b-a/emba/wiki/AI-supported-firmware-analysis)), _EMBA_ needs Internet connnection. If you usually use your environment variables for configuring the relevant _http(s)\_proxy_ environment variables, you can now start _EMBA_ with `sudo -E ./emba ...`:
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/2a0c5bf6-5d12-4e41-afa7-5b5206454c42)
 
