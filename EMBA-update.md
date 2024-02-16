@@ -1,4 +1,8 @@
-Updating EMBA is usually quite easy:
+The dependency checker of EMBA shows which components should be updated:
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/5d7bcc12-c170-42e1-8617-f1070da949f6)
+
+Updating the different EMBA components is usually quite easy:
 
 * Updating the main EMBA repository:
 
