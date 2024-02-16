@@ -17,12 +17,17 @@ During the dependency check EMBA tries to reach a dedicated github [repo](https:
 * current EMBA container hash
 
 This is quite cool to get a notice as soon as there are updates available.
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/10a44e78-4460-4ac7-9164-7c42709c43a3)
+
 If EMBA has no internet connection these checks can't be performed and the user of EMBA needs to check his installation manually.
 It is also possible to disable these checks in the following way:
 
 ```
 NO_UPDATE_CHECK=1 sudo -E ./emba <further EMBA parameters>
 ```
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/916bfd58-5d9a-4c2e-8367-45bae393f196)
 
 ## Blacklist modules
 
