@@ -10,17 +10,17 @@ _EMBA_ will then automatically detect your proxy settings and configure them in 
 
 ## Update checks
 
-During the dependency check EMBA tries to reach a dedicated github [repo](https://github.com/EMBA-support-repos/onlinecheck) for getting the current version details for the following details:
-* current EMBA release version
-* current EMBA github short hash
-* current EMBA NVD database github short hash
-* current EMBA container hash
+During the dependency check EMBA tries to reach a dedicated github [repo](https://github.com/EMBA-support-repos/onlinecheck) for getting the current version details for the following components:
+* Latest EMBA release version
+* Latest EMBA github short hash
+* Latest EMBA NVD database github short hash
+* Latest EMBA container hash
 
-This is quite cool to get a notice as soon as there are updates available.
+This is quite cool to get an automatic note as soon as there are updates available.
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/10a44e78-4460-4ac7-9164-7c42709c43a3)
 
-If EMBA has no internet connection these checks can't be performed and the user of EMBA needs to check his installation manually.
+If EMBA has no internet connection these checks can't be performed and the user needs to check his installation manually.
 It is also possible to disable these checks in the following way:
 
 ```
