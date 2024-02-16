@@ -8,6 +8,22 @@ For accessing the Internet via the Quest container (used by the [AI modules](htt
 
 _EMBA_ will then automatically detect your proxy settings and configure them in the relevant container.
 
+## No update checks
+
+During the dependency check EMBA tries to reach a dedicated github [repo](https://github.com/EMBA-support-repos/onlinecheck) for getting the current version details for the following details:
+* current EMBA release version
+* current EMBA github short hash
+* current EMBA NVD database github short hash
+* current EMBA container hash
+
+This is quite cool to get a notice as soon as there are updates available.
+If EMBA has no internet connection these checks can't be performed and the user of EMBA needs to check his installation manually.
+It is also possible to disable these checks in the following way:
+
+```
+NO_UPDATE_CHECK=1 sudo -E ./emba <further EMBA parameters>
+```
+
 ## Blacklist modules
 
 Some modules are running quite long and/or produce so much data that someone probably does not want to run them. *EMBA* has the possibilities to blacklist some module in the file `./config/module_blacklist.txt`. To blacklist a module just add the basename of the module (without the fileending .sh) to the configuration file. This could result in the following settings:
