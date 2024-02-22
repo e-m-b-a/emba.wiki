@@ -81,6 +81,7 @@ If you are using an older distribution, it can happen that some of the installed
 - [*pixd*](https://github.com/FireyFly/pixd)
 - [*bandit*](https://github.com/PyCQA/bandit)
 - [*progpilot*](https://github.com/designsecurity/progpilot)
+- [*Zarn*](https://github.com/htrgouvea/zarn)
 - [*semgrep*](https://semgrep.dev)
   - [semgrep community rules](https://github.com/semgrep/semgrep-rules)
   - [semgrep rules for C/C++ by 0xdea](https://github.com/0xdea/semgrep-rules)
