@@ -91,6 +91,22 @@ The following *EMBA* call will skip all finishing modules:
 sudo ./emba -f ~/firmware.bin -l ~/log_dir -p ./scan-profiles/default-scan.emba -m f199
 ```
 
+## Disable status bar
+
+From EMBA version 1.4.0 ongoing the status bar is enabled in most of the pre-shipped scan-profiles.
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/36fb1d06-b5f2-4ac1-92da-57e6484c5607)
+
+The silent mode and the status bar can be adjusted with the following two variables in your used scan profile:
+
+```
+# enable silent mode and status bar
+export DISABLE_STATUS_BAR=0
+export SILENT=1
+```
+Adjusting these variables (or removing it from the profile) can be used to configure the silent mode and status bar to your needs.
+
+
 ## Get rid of the dots
 
 EMBA usually shows you that she is thinking with a huge amount of dots printed to the screen. To disable this method of showing you the love of EMBA you can set the following option in your scan-profile:
