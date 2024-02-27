@@ -97,7 +97,7 @@ From EMBA version 1.4.0 ongoing the status bar is enabled in most of the pre-shi
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/36fb1d06-b5f2-4ac1-92da-57e6484c5607)
 
-The silent mode and the status bar can be adjusted with the following two variables in your used scan profile:
+The silent mode and the status bar can be adjusted with the following two variables in your favorite scan profile:
 
 ```
 # enable silent mode and status bar
