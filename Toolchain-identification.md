@@ -139,8 +139,9 @@ cp -r $WHEREVER/deviceroot .
 cp $WHEREVER/netcat-0.7.1.tar.gz .
 tar -xzf netcat-0.7.1.tar.gz
 cd netcat-0.7.1
-./configure CC="mipsisa32r2-linux-uclibc-gcc" --host=x86_64-pc-linux-gnu
+./configure CC="mipsisa32r2-linux-uclibc-gcc" LDFLAGS="-Wl,--dynamic-linker -Wl,/lib/ld-uClibc.so.0" --host=x86_64-pc-linux-gnu
 make
+readelf -l src/netcat
 readelf -d src/netcat
 readelf -h src/netcat
 cd ..
@@ -150,7 +151,7 @@ cd ..
 cp $WHEREVER/nmap-6.00.tgz .
 tar -xzf nmap-6.00.tgz
 cd nmap-6.00
-./configure CC="mipsisa32r2-linux-uclibc-gcc" CXX="mipsisa32r2-linux-uclibc-c++" --host=x86_64-pc-linux-gnu --with-pcap=linux  --with-liblua=included --with-libpcap=included  --prefix=/home/csa/Desktop/myself/deviceroot/usr
+./configure CC="mipsisa32r2-linux-uclibc-gcc" CXX="mipsisa32r2-linux-uclibc-c++" LDFLAGS="-Wl,--dynamic-linker -Wl,/lib/ld-uClibc.so.0" --host=x86_64-pc-linux-gnu --with-pcap=linux  --with-liblua=included --with-libpcap=included  --prefix=/home/csa/Desktop/myself/deviceroot/usr
 make lua_build
 make liblinear_build
 make pcre_build
@@ -159,17 +160,28 @@ make nbase_build
 make nsock_build
 make pcap_build
 make ncat_build
+readelf -l ncat/ncat
 readelf -d ncat/ncat
 readelf -h ncat/ncat
 make netutil_build
 make build-nping
+readelf -l nping/nping
 readelf -d nping/nping
 readelf -h nping/nping
 make nmap
+readelf -l nmap
 readelf -d nmap
 readelf -h nmap
 cd ..
 
+#Build helloworld
+mkdir test
+vim hello.c
+mipsisa32r2-linux-uclibc-gcc -Wl,--dynamic-linker -Wl,/lib/ld-uClibc.so.0 -o hello hello.c
+readelf -l hello
+readelf -h hello
+readelf -d hello
+cd ..
 ```
 
 # uClibc-0.9.28-Linux_Kernel_3.4.84-mipsisa32r2-gcc-4.3.2
