@@ -91,7 +91,7 @@ The following *EMBA* call will skip all finishing modules:
 sudo ./emba -f ~/firmware.bin -l ~/log_dir -p ./scan-profiles/default-scan.emba -m f199
 ```
 
-## Disable status bar
+## Configure status bar
 
 From EMBA version 1.4.0 ongoing the status bar is enabled in most of the pre-shipped scan-profiles.
 
