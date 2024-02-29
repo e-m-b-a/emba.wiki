@@ -23,7 +23,7 @@ To install the necessary environment, you only have to run the install script wi
 ```
 sudo ./installer.sh -d
 ```  
-**WARNING: The prepared docker image is around 12G and you need to download it in a compressed state with around 6G.**
+**WARNING: The prepared docker image is around 14G and you need to download it in a compressed state with around 6G.**
 
 You can choose to install your own docker image, instead of the default emba docker, by using the c flag followed by the name of the container:
 ```
