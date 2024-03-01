@@ -1,5 +1,15 @@
 ## 2024
 
+* SNHACK Attack: How Hackers Could Turn Your Smart Pet Feeder into an All-You-Can-Eat Buffet
+
+Paper intro            |  EMBA reference
+:-------------------------:|:-------------------------:
+![image](https://github.com/e-m-b-a/emba/assets/497520/908b3f90-41ce-4f87-9c32-da9857b56216) | ![image](https://github.com/e-m-b-a/emba/assets/497520/233f0c61-1461-4b0f-b60e-a55ecf52abec)
+
+
+
+***
+
 * FITS: Inferring Intermediate Taint Sources for Effective Vulnerability Analysis of IoT Device Firmware - [Paper](https://dl.acm.org/doi/abs/10.1145/3623278.3624759)
 
 Paper intro            |  EMBA reference
