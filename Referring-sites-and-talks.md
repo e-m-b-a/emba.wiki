@@ -1,6 +1,6 @@
 ## 2024
 
-* SNHACK Attack: How Hackers Could Turn Your Smart Pet Feeder into an All-You-Can-Eat Buffet
+* SNHACK Attack: How Hackers Could Turn Your Smart Pet Feeder into an All-You-Can-Eat Buffet - [Post](https://www.linkedin.com/pulse/snhack-attack-how-hackers-could-turn-your-smart-pet-feeder-bongiorni-fxtsf/?trk=organization_guest_main-feed-card_feed-article-content)
 
 Paper intro            |  EMBA reference
 :-------------------------:|:-------------------------:
