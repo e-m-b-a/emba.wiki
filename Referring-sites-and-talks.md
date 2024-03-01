@@ -1,5 +1,15 @@
 ## 2024
 
+* FITS: Inferring Intermediate Taint Sources for Effective Vulnerability Analysis of IoT Device Firmware - [Paper](https://dl.acm.org/doi/abs/10.1145/3623278.3624759)
+
+Paper intro            |  EMBA reference
+:-------------------------:|:-------------------------:
+![image](https://github.com/e-m-b-a/emba/assets/497520/05d9ab44-c4d4-4f8c-a34e-9bda308622c2) | ![image](https://github.com/e-m-b-a/emba/assets/497520/5bb986a5-c029-491a-94f7-bc6049cc56ff)
+
+
+
+***
+
 * FLATLINED: ANALYZING PULSE SECURE FIRMWARE AND BYPASSING INTEGRITY CHECKING - [Blog](https://eclypsium.com/blog/flatlined-analyzing-pulse-secure-firmware-and-bypassing-integrity-checking/)
 
 Paper intro            |  EMBA results
