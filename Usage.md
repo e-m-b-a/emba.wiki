@@ -65,30 +65,19 @@ Print the possible command line options with
 USAGE
 
 Test firmware
--a [MIPS]         Architecture of the linux firmware [MIPS, ARM, x86, x64, PPC]
--A [MIPS]         Force Architecture of the linux firmware [MIPS, ARM, x86, x64, PPC] (disable architecture check)
--l [./path]       Log path
--f [./path]       Firmware path
--e [./path]       Exclude paths from testing (multiple usage possible)
+-l [~/path]       Log path
+-f [~/path]       Firmware path
 -m [MODULE_NO.]   Test only with set modules [e.g. -m p05 -m s10 ... or -m p to run all p modules]
-                  (multiple usage possible, case insensitive, final modules aren't selectable, if firmware isn't a binary, the p modules won't run)
--c                Enable cwe-checker
--g                Create grep-able log file in [log_path]/fw_grep.log
-                  Schematic: MESSAGE_TYPE;MODULE_NUMBER;SUB_MODULE_NUMBER;MESSAGE
--E                Enables automated qemu emulation tests (WARNING this module could harm your host!)
+                                    (multiple usage possible, case insensitive)
 -p [PROFILE]      EMBA starts with a pre-defined profile (stored in ./scan-profiles)
--Q                Enables automated qemu system emulation tests (WARNING this module could harm your host!)
+-t                Activate multi threading (destroys regular console output)
 -P                Overwrite auto MAX_MODS (maximum modules in parallel) configuration
 -T                Overwrite auto MAX_MOD_THREADS (maximum threads per module) configuration
 
 Developer options
 -D                Developer mode - EMBA runs on the host without container protection
 -S                STRICT mode - developer option to improve code quality (not enabled by default)
--i                Ignores log path check
 -y                Overwrite log directory automaticially, even if it is not empty
-
-Web reporter
--W                Activates web report creation in log path (overwrites -z)
 
 System check
 -d [1/2]          Only checks dependencies (1 - on host and in container, 2 - only container)
@@ -97,18 +86,23 @@ System check
 -V                Show EMBA version
 
 Special tests
--k [./config]     Kernel config path
+-k [~/config]     Kernel config path
 -C [container id] Extract and analyze a local docker container via container id
--x                Enable deep extraction - try to extract every file two times with binwalk (WARNING: Uses a lot of disk space)
--t                Activate multi threading (destroys regular console output)
 -r                Remove temporary firmware directory after testing
 -b                Just print a random banner and exit
--o [./path]       2nd Firmware path to diff against the main firmware file - diff mode only (no other firmware analysis)
+-o [~/path]       2nd Firmware path to diff against the main firmware file - diff mode only (no other firmware analysis)
+-c                Enable extended binary analysis
+-E                Enables automated qemu user emulation tests (WARNING this module could harm your host!)
+-Q                Enables automated qemu system emulation tests (WARNING this module could harm your host!)
+-a [MIPS]         Architecture of the linux firmware [MIPS, ARM, x86, x64, PPC] (usually not needed)
+-A [MIPS]         Force Architecture of the linux firmware [MIPS, ARM, x86, x64, PPC] (disable architecture check - usually not needed)
+-e [./path]       Exclude paths from testing (multiple usage possible - usually not needed)
 
-Modify output
+Reporter options
+-W                Activates web report creation in log path (overwrites -z)
+-g                Create grep-able log file in [log_path]/fw_grep.log
 -s                Prints only relative paths
 -z                Adds ANSI color codes to log
--B                Enables status bar (Warning: unstable on some firmware images)
 
 Firmware details
 -X [version]      Firmware version (versions aka 1.2.3-a:b only)
