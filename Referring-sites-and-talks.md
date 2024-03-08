@@ -1,5 +1,13 @@
 ## 2024
 
+* S4x24 talk ["Binary Code Analysis for IEC 62443-4-1 SVV-3"](https://whova.com/embedded/session/1y3xiJrQdOBQUQxoAMwB2IV1tEJhRzkCSEdu3CKgCwI%3D/3453737/) by [Hugo Genesse](https://whova.com/embedded/speaker/1y3xiJrQdOBQUQxoAMwB2IV1tEJhRzkCSEdu3CKgCwI%3D/34382314/)
+
+Agenda            |  EMBA on stage
+:-------------------------:|:-------------------------:
+![image](https://github.com/e-m-b-a/emba/assets/497520/0427216a-7351-48af-b6ac-9283eb70e512) | ![image](https://github.com/e-m-b-a/emba/assets/497520/066ce50b-e8f8-4dd5-88bc-0d5ae0cbe5e5)
+
+
+
 * SNHACK Attack: How Hackers Could Turn Your Smart Pet Feeder into an All-You-Can-Eat Buffet - [Post](https://www.linkedin.com/pulse/snhack-attack-how-hackers-could-turn-your-smart-pet-feeder-bongiorni-fxtsf/?trk=organization_guest_main-feed-card_feed-article-content)
 
 Paper intro            |  EMBA reference
