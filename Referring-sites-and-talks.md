@@ -1,6 +1,6 @@
 ## 2024
 
-* Blackbox-Fuzzing of IoT Devices Using the Router TL-WR902AC as Example
+* Blackbox-Fuzzing of IoT Devices Using the Router TL-WR902AC as Example - [Paper](https://github.com/otsmr/blackbox-fuzzing)
 
 Introducution            |  EMBA in the paper
 :-------------------------:|:-------------------------:
