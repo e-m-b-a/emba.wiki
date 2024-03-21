@@ -1,5 +1,13 @@
 ## 2024
 
+* LINUX SUPPLY CHAIN VALIDATION CHEAT SHEET - [Blog](https://eclypsium.com/blog/linux-supply-chain-validation-cheat-sheet/)
+
+Introducution            |  EMBA reference
+:-------------------------:|:-------------------------:
+![image](https://github.com/e-m-b-a/emba/assets/497520/231c4fe4-1bdb-49f0-8bb6-108d33fb596c) | ![image](https://github.com/e-m-b-a/emba/assets/497520/4767542e-9826-4994-8d6b-64f142ab89c7)
+
+***
+
 * Blackbox-Fuzzing of IoT Devices Using the Router TL-WR902AC as Example - [Paper](https://github.com/otsmr/blackbox-fuzzing)
 
 Introducution            |  EMBA in the paper
