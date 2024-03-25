@@ -1,5 +1,14 @@
 ## 2024
 
+* 20 essential open-source cybersecurity tools that save you time - [Article](https://www.helpnetsecurity.com/2024/03/25/essential-open-source-cybersecurity-tools/)
+
+Introducution            |  EMBA reference
+:-------------------------:|:-------------------------:
+![image](https://github.com/e-m-b-a/emba/assets/497520/97bcf694-ea19-4692-a99f-3da79cc91d8d) | ![image](https://github.com/e-m-b-a/emba/assets/497520/dcd94c07-457f-43e4-914f-05e9e2416e48)
+
+
+***
+
 * LINUX SUPPLY CHAIN VALIDATION CHEAT SHEET - [Blog](https://eclypsium.com/blog/linux-supply-chain-validation-cheat-sheet/)
 
 Introducution            |  EMBA reference
