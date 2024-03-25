@@ -2,16 +2,15 @@
 
 * 20 essential open-source cybersecurity tools that save you time - [Article](https://www.helpnetsecurity.com/2024/03/25/essential-open-source-cybersecurity-tools/)
 
-Introducution            |  EMBA reference
+Introduction            |  EMBA reference
 :-------------------------:|:-------------------------:
 ![image](https://github.com/e-m-b-a/emba/assets/497520/97bcf694-ea19-4692-a99f-3da79cc91d8d) | ![image](https://github.com/e-m-b-a/emba/assets/497520/dcd94c07-457f-43e4-914f-05e9e2416e48)
-
 
 ***
 
 * LINUX SUPPLY CHAIN VALIDATION CHEAT SHEET - [Blog](https://eclypsium.com/blog/linux-supply-chain-validation-cheat-sheet/)
 
-Introducution            |  EMBA reference
+Introduction            |  EMBA reference
 :-------------------------:|:-------------------------:
 ![image](https://github.com/e-m-b-a/emba/assets/497520/231c4fe4-1bdb-49f0-8bb6-108d33fb596c) | ![image](https://github.com/e-m-b-a/emba/assets/497520/4767542e-9826-4994-8d6b-64f142ab89c7)
 
@@ -19,7 +18,7 @@ Introducution            |  EMBA reference
 
 * Blackbox-Fuzzing of IoT Devices Using the Router TL-WR902AC as Example - [Paper](https://github.com/otsmr/blackbox-fuzzing)
 
-Introducution            |  EMBA in the paper
+Introduction            |  EMBA in the paper
 :-------------------------:|:-------------------------:
 ![image](https://github.com/e-m-b-a/emba/assets/497520/abb1aa4e-4de1-405b-96a4-31897bc09b8a) | ![image](https://github.com/e-m-b-a/emba/assets/497520/1aefa0e7-0322-4bd3-a01c-b924363ebed7)
 
