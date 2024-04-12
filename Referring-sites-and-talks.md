@@ -1,5 +1,14 @@
 ## 2024
 
+* Packet Protector PP009: Don't Forget the Firmware - [Podcast](https://packetpushers.net/podcasts/packet-protector/pp009-dont-forget-the-firmware/)
+
+PP009            |  EMBA reference
+:-------------------------:|:-------------------------:
+![image](https://github.com/e-m-b-a/emba/assets/497520/c7602e82-4f58-4669-8a46-6985c4cce275) | ![image](https://github.com/e-m-b-a/emba/assets/497520/c5454a78-1768-48bb-a0fe-2945b713f4a1)
+
+
+***
+
 * 20 essential open-source cybersecurity tools that save you time - [Article](https://www.helpnetsecurity.com/2024/03/25/essential-open-source-cybersecurity-tools/)
 
 Introduction            |  EMBA reference
