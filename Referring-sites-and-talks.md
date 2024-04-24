@@ -1,5 +1,13 @@
 ## 2024
 
+* Corpus Christi: Establishing Replicability when Sharing the Bread is Not Allowed - [Paper](https://arxiv.org/pdf/2404.11977.pdf)
+
+***
+
+* A Crash Course in Hardware Hacking Methodology: The Ones and Zeros - [Article](https://www.guidepointsecurity.com/blog/a-crash-course-in-hardware-hacking-methodology-the-ones-and-zeros/)
+
+***
+
 * Packet Protector PP009: Don't Forget the Firmware - [Podcast](https://packetpushers.net/podcasts/packet-protector/pp009-dont-forget-the-firmware/)
 
 PP009            |  EMBA reference
