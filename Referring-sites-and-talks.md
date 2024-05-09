@@ -1,5 +1,9 @@
 ## 2024
 
+* Internet of Things Security: Firmware Approach - [Paper](https://jte.edu.vn/index.php/jte/libraryFiles/downloadPublic/45)
+
+***
+
 * Corpus Christi: Establishing Replicability when Sharing the Bread is Not Allowed - [Paper](https://arxiv.org/pdf/2404.11977.pdf)
 
 ***
