@@ -6,6 +6,17 @@ Introduction            |  Evaluation of SBOM matching
 :-------------------------:|:-------------------------:
 ![image](https://github.com/e-m-b-a/emba/assets/497520/4fda374d-0f37-472e-b50e-1b3764fced8f) | ![image](https://github.com/e-m-b-a/emba/assets/497520/c78b9c5d-8c2e-45a1-88b6-42346ed8fbd5)
 
+***
+
+* Using Open Source and Built-In Tools for Supply Chain Validation - [Eclypsium webinar](https://youtu.be/utLZMFwWTxM)
+
+Analyzing Firmware with EMBA |  EMBA Tips and Tricks
+:-------------------------:|:-------------------------:
+![image](https://github.com/e-m-b-a/emba/assets/497520/87184134-da77-417a-bdce-763e05374fe6) | ![image](https://github.com/e-m-b-a/emba/assets/497520/1d33f635-a344-4ce7-8747-64dc53f55e09)
+
+
+
+
 
 ***
 
