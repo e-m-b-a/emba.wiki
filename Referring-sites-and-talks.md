@@ -1,6 +1,6 @@
 ## 2024
 
-* ERS0: Enhancing Military Cybersecurity with AI-Driven SBOM for Firmware Vulnerability Detection and Asset Management - [Paper](https://ccdcoe.org/uploads/2024/05/CyCon_2024_Beninger_Charland_Ding_Fung-1.pdf)
+* ERS0: Enhancing Military Cybersecurity with AI-Driven SBOM for Firmware Vulnerability Detection and Asset Management - [Paper](https://ccdcoe.org/uploads/2024/05/CyCon_2024_Beninger_Charland_Ding_Fung-1.pdf) / [16th International Conference on Cyber Conflict: Over the Horizon](https://ccdcoe.org/library/publications/16th-international-conference-on-cyber-conflict-over-the-horizon/)
 
 Introduction            |  Evaluation of SBOM matching
 :-------------------------:|:-------------------------:
