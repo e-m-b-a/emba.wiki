@@ -1,5 +1,14 @@
 ## 2024
 
+* ERS0: Enhancing Military Cybersecurity with AI-Driven SBOM for Firmware Vulnerability Detection and Asset Management - [Paper](https://ccdcoe.org/uploads/2024/05/CyCon_2024_Beninger_Charland_Ding_Fung-1.pdf)
+
+Introduction            |  Evaluation of SBOM matching
+:-------------------------:|:-------------------------:
+![image](https://github.com/e-m-b-a/emba/assets/497520/4fda374d-0f37-472e-b50e-1b3764fced8f) | ![image](https://github.com/e-m-b-a/emba/assets/497520/c78b9c5d-8c2e-45a1-88b6-42346ed8fbd5)
+
+
+***
+
 * Internet of Things Security: Firmware Approach - [Paper](https://jte.edu.vn/index.php/jte/libraryFiles/downloadPublic/45)
 
 ***
