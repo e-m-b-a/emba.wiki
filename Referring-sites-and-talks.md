@@ -1,5 +1,14 @@
 ## 2024
 
+* ECLYPSIUM TOOLBOX: EXTENDING SUPPLY CHAIN SECURITY TO NEW IT/OT/IOT DEVICES - [Blog](https://eclypsium.com/blog/eclypsium-toolbox-extending-supply-chain-security-to-new-it-ot-iot-devices/)
+
+Introduction            |  Eclypsium Toolbox
+:-------------------------:|:-------------------------:
+![image](https://github.com/e-m-b-a/emba/assets/497520/85a115e0-66a0-4c80-bafb-2fcc354b53a6) | ![image](https://github.com/e-m-b-a/emba/assets/497520/0ca09b92-e2ac-44b0-821e-5a322a805603)
+
+
+***
+
 * ERS0: Enhancing Military Cybersecurity with AI-Driven SBOM for Firmware Vulnerability Detection and Asset Management - [Paper](https://ccdcoe.org/uploads/2024/05/CyCon_2024_Beninger_Charland_Ding_Fung-1.pdf) / [16th International Conference on Cyber Conflict: Over the Horizon](https://ccdcoe.org/library/publications/16th-international-conference-on-cyber-conflict-over-the-horizon/)
 
 Introduction            |  Evaluation of SBOM matching
