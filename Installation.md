@@ -62,6 +62,7 @@ If you are using an older distribution, it can happen that some of the installed
 - [*cpu_rec*](https://github.com/airbus-seclab/cpu_rec)
 - [*checksec*](https://github.com/slimm609/checksec.sh)
 - [*CISA known exploited vulnerabilities catalog*](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)
+- [*EPSS data*](https://github.com/EMBA-support-repos/EPSS-data)
 - [~*CVE-Search*~](https://github.com/CVE-Search/CVE-Search) - removed in version 1.3.2
 - [*CVE-Searchsploit*](https://github.com/andreafioraldi/cve_searchsploit)
 - [*cwe-checker*](https://github.com/fkie-cad/cwe_checker)
