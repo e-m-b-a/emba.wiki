@@ -65,6 +65,7 @@ If you are using an older distribution, it can happen that some of the installed
 - [~*CVE-Search*~](https://github.com/CVE-Search/CVE-Search) - removed in version 1.3.2
 - [*CVE-Searchsploit*](https://github.com/andreafioraldi/cve_searchsploit)
 - [*cwe-checker*](https://github.com/fkie-cad/cwe_checker)
+- [*capa*](https://github.com/mandiant/capa?tab=readme-ov-file)
 - *RUST*
 - *OpenJDK*
 - *Docker*
