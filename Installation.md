@@ -107,12 +107,12 @@ If you are using an older distribution, it can happen that some of the installed
   - [Yara-Rules/rules/packer_compiler_signatures.yar](https://raw.githubusercontent.com/Yara-Rules/rules/master/packers/packer_compiler_signatures.yar)
 - *Full system emulator*
   - [Qemu system mode emulator](https://www.qemu.org/)
-  - [FirmAE kernels](https://github.com/pr0v3rbs/FirmAE)
+  - [~FirmAE kernels~](https://github.com/pr0v3rbs/FirmAE)
   - [Nmap portscanner](https://nmap.org/)
   - [SNMP check](https://www.kali.org/tools/snmpcheck/)
   - [TestSSL.sh](https://testssl.sh/)
   - [Nikto web server analyzer](https://cirt.net/Nikto2)
-  - [Arachni web application analyzer](https://www.arachni-scanner.com/)
+  - [~Arachni web application analyzer~](https://www.arachni-scanner.com/)
   - [GH0st3rs Routersploit fork](https://github.com/GH0st3rs/routersploit.git)
   - [Metasploit Framework](https://github.com/rapid7/metasploit-framework)
 
