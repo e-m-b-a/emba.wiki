@@ -1,11 +1,18 @@
 ## 2024
 
+* CyMed: A Framework for Testing Cybersecurity of Connected Medical Devices - [Paper](https://www.researchgate.net/publication/381860954_CyMed_A_Framework_for_Testing_Connected_Medical_Devices) _[EN]_
+
+Paper abstract            |  EMBA in the paper
+:-------------------------:|:-------------------------:
+![image](https://github.com/e-m-b-a/emba/assets/497520/a2c4ebf5-90a5-415a-80bf-7a033e95ad3e) | ![image](https://github.com/e-m-b-a/emba/assets/497520/ad504d5d-ba58-4387-899b-0f8613fc7e6d)
+
+***
+
 * ECLYPSIUM TOOLBOX: EXTENDING SUPPLY CHAIN SECURITY TO NEW IT/OT/IOT DEVICES - [Blog](https://eclypsium.com/blog/eclypsium-toolbox-extending-supply-chain-security-to-new-it-ot-iot-devices/)
 
 Introduction            |  Eclypsium Toolbox
 :-------------------------:|:-------------------------:
 ![image](https://github.com/e-m-b-a/emba/assets/497520/85a115e0-66a0-4c80-bafb-2fcc354b53a6) | ![image](https://github.com/e-m-b-a/emba/assets/497520/0ca09b92-e2ac-44b0-821e-5a322a805603)
-
 
 ***
 
@@ -161,14 +168,6 @@ Paper intro            |  EMBA results
 ***
 
 * 41 Open-source and Free Vulnerability Scanners For Pentesting and Web App Security - [Link](https://medevel.com/41-v-scanners/) _[EN]_
-
-***
-
-* CyMed: A Framework for Testing Cybersecurity of Connected Medical Devices - [Paper](https://www.researchgate.net/publication/374476939_CyMed_A_Framework_for_Testing_Cybersecurity_of_Connected_Medical_Devices) _[EN]_
-
-Paper abstract            |  EMBA in the paper
-:-------------------------:|:-------------------------:
-![image](https://github.com/e-m-b-a/emba/assets/497520/a633555e-90a9-4115-af72-cc4e6bf3be81) | ![image](https://github.com/e-m-b-a/emba/assets/497520/1638a900-9227-4dc8-bb3e-bee84d0de007)
 
 ***
 
