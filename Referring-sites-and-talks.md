@@ -1,5 +1,13 @@
 ## 2024
 
+* THIS WEEK IN SECURITY: SNOWFLAKE, THE CVD TENSION, AND KASPERSKY’S EXIT — AND BREAKING BSOD - [Hackaday weekly news](https://hackaday.com/2024/07/19/this-week-in-security-snowflake-the-cvd-tension-and-kasperskys-exit-and-breaking-bsod/)
+
+News overview            |  EMBA in the weekly news
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/2206dee0-e09e-4cb5-a3db-9e491aff7b80) | ![image](https://github.com/user-attachments/assets/fab696e5-437b-4dfe-8005-b84533ea4818)
+
+***
+
 * CyMed: A Framework for Testing Cybersecurity of Connected Medical Devices - [Paper](https://www.researchgate.net/publication/381860954_CyMed_A_Framework_for_Testing_Connected_Medical_Devices) _[EN]_
 
 Paper abstract            |  EMBA in the paper
