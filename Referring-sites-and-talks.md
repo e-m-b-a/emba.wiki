@@ -1,5 +1,14 @@
 ## 2024
 
+* Crowdstrike: The Aftermath - PSW [#836](https://www.youtube.com/hashtag/836)
+
+PSW in action            |  EMBA in the PSW
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/535d5ad9-0d94-4250-ae47-557a73cc5318) | ![image](https://github.com/user-attachments/assets/158f1ac8-f3f8-4296-b30a-887dd53ea11f)
+
+
+***
+
 * THIS WEEK IN SECURITY: SNOWFLAKE, THE CVD TENSION, AND KASPERSKY’S EXIT — AND BREAKING BSOD - [Hackaday weekly news](https://hackaday.com/2024/07/19/this-week-in-security-snowflake-the-cvd-tension-and-kasperskys-exit-and-breaking-bsod/)
 
 News overview            |  EMBA in the weekly news
