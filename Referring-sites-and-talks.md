@@ -1,5 +1,12 @@
 ## 2024
 
+* Firmware Guide for Pen Testers - [Blogpost](https://eclypsium.com/blog/firmware-guide-for-pen-testers/)
+
+![image](https://github.com/user-attachments/assets/25b83e1b-4c4a-49ed-841d-77ed4feb085f)
+
+
+***
+
 * Crowdstrike: The Aftermath - PSW [#836](https://www.youtube.com/hashtag/836)
 
 PSW in action            |  EMBA in the PSW
