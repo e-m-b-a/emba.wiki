@@ -1,9 +1,18 @@
 ## 2024
 
+* 0xFFF: Understanding Unknown Binaries - Firmware Recon - [Blogpost](https://www.linkedin.com/pulse/0xfff-understanding-unknown-binaries-firmware-recon-loopglace-vwasf/)
+
+Main article            |  Intro with EMBA shoutout
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/1db41ddc-dda9-4f42-9703-845521755eaa) | ![image](https://github.com/user-attachments/assets/e7c4db4c-c85b-4d13-888f-3107c6d5dac8)
+
+
+
+***
+
 * Firmware Guide for Pen Testers - [Blogpost](https://eclypsium.com/blog/firmware-guide-for-pen-testers/)
 
 ![image](https://github.com/user-attachments/assets/25b83e1b-4c4a-49ed-841d-77ed4feb085f)
-
 
 ***
 
