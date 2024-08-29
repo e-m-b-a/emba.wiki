@@ -162,13 +162,11 @@ Paper intro            |  EMBA results
 
 ***
 
-## 2023
-
 * Difficulties in Dynamic Analysis of Drone Firmware and Its Solutions - [Paper](https://www.researchgate.net/publication/382135421_Challenges_in_Drone_Firmware_Analyses_of_Drone_Firmware_and_Its_Solutions)
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/0696981d-1c4a-44f3-b4d6-52ad3cb4fbbb)
 
-***
+## 2023
 
 * EXPLORING EMBA: UNRAVELING FIRMWARE SECURITY WITH CONFIDENCE by Paul Asadoorian - [Link](https://eclypsium.com/blog/exploring-emba-unraveling-firmware-security-with-confidence/)
 
