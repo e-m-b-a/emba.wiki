@@ -1,12 +1,16 @@
 ## 2024
 
+* SET-TOP BOX RE: 6-PART SERIES - [Blogpost](https://www.cc-sw.com/set-top-box-re-6-part-series-4-of-6/)
+
+![image](https://github.com/user-attachments/assets/cc42e8c9-60bf-4cf2-bd0d-980c19cea334)
+
+***
+
 * 0xFFF: Understanding Unknown Binaries - Firmware Recon - [Blogpost](https://www.linkedin.com/pulse/0xfff-understanding-unknown-binaries-firmware-recon-loopglace-vwasf/)
 
 Main article            |  Intro with EMBA shoutout
 :-------------------------:|:-------------------------:
 ![image](https://github.com/user-attachments/assets/1db41ddc-dda9-4f42-9703-845521755eaa) | ![image](https://github.com/user-attachments/assets/e7c4db4c-c85b-4d13-888f-3107c6d5dac8)
-
-
 
 ***
 
