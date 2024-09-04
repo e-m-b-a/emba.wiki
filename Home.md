@@ -18,7 +18,7 @@ To find out more about the individual functions of *EMBA*, installation instruct
 There is a wide range of software that can analyze firmware, with a focus on Linux-based firmware, but none of them have lived up to our expectations. That's why we combined the best open-source tools from our community here into one simple application and built a framework for it so that *EMBA* can give you the best result in the end. The main focus of *EMBA* is to be easy to use, easy to customize and still be able to identify all possible weak points. In the beginning of this project, we decided, that *EMBA* should be able to run with as few parameters as possible. Using *EMBA* should improve your workflow and not take hours to learn how to use. During the development, we added many new features without compromising the simplicity. This is also why we use *bash* and have no plans to rewrite *EMBA* in another language. As a pentester, you use your terminal on a daily basis and normally you should find it very easy to adapt and extend *EMBA* to your needs.
 
 ## Publications, Talks and Live demos
-- Leveraging Automated Firmware Analysis with the Open-Source Firmware Analyzer EMBA - [Medium.com](https://medium.com/@iugkhgf/leveraging-automated-firmware-analysis-with-the-open-source-firmware-analyzer-emba-46d30d587a87) _[EN]_
+- Leveraging Automated Firmware Analysis with the Open-Source Firmware Analyzer EMBA (July 2024) - [Article on medium.com](https://medium.com/@iugkhgf/leveraging-automated-firmware-analysis-with-the-open-source-firmware-analyzer-emba-46d30d587a87) _[EN]_
 - EMBA - **Black Hat Arsenal** - Asia 2024 (April 2024 - Virtual) [Schedule](https://www.blackhat.com/asia-24/arsenal/schedule/index.html#emba--from-firmware-to-exploit-36768) _[EN]_
 - EMBA - **BSides Las Vegas** - USA 2023 (August 2023) [Schedule](https://bsideslv.org/talks#DWYRJ3)/[Recording](https://youtu.be/8sXyRv21jPY?si=J9H3HK_5KX75Fk4C) _[EN]_
 - EMBA - **Black Hat Arsenal** - USA 2023 (August 2023) [Schedule](https://www.blackhat.com/us-23/arsenal/schedule/index.html#emba--from-firmware-to-exploit-31537) _[EN]_
@@ -32,7 +32,7 @@ There is a wide range of software that can analyze firmware, with a focus on Lin
 - EMBA - **Security Forum** 2022 (May 2022) - [Schedule](https://www.securityforum.at/emba-open-source-firmware-security-testing/) _[DE]_
 - EMBA - **CCC - rC3 now/here** 2021 (December 2021 - Virtual) [Fahrplan](https://cfp.franconian.net/end-of-year-event-2021/talk/NPQKX8/)/[Slides](https://cfp.franconian.net/media/end-of-year-event-2021/submissions/NPQKX8/resources/EMBA-Firmware-analysis-rC3-2021_hE7KV74.pdf) _[DE/EN]_
 - EMBArk - AMOS project presentation (July 2021) - [Youtube](https://youtu.be/8FeSpuRXvYA) _[EN]_
-- EMBA - Article on medium.com (March 2021) - [Medium.com](https://p4cx.medium.com/emba-b370ce503602) _[EN]_
+- EMBA — An analyzer for embedded Linux firmware (March 2021) - [Article on medium.com](https://p4cx.medium.com/emba-b370ce503602) _[EN]_
 
 ### Black Hat sessions
 ![Black Hat Arsenal](https://raw.githubusercontent.com/toolswatch/badges/master/arsenal/asia/2022.svg?sanitize=true)
