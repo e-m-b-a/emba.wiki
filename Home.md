@@ -32,7 +32,7 @@ There is a wide range of software that can analyze firmware, with a focus on Lin
 - EMBA - **Security Forum** 2022 (May 2022) - [Schedule](https://www.securityforum.at/emba-open-source-firmware-security-testing/) _[DE]_
 - EMBA - **CCC - rC3 now/here** 2021 (December 2021 - Virtual) [Fahrplan](https://cfp.franconian.net/end-of-year-event-2021/talk/NPQKX8/)/[Slides](https://cfp.franconian.net/media/end-of-year-event-2021/submissions/NPQKX8/resources/EMBA-Firmware-analysis-rC3-2021_hE7KV74.pdf) _[DE/EN]_
 - EMBArk - AMOS project presentation (July 2021) - [Youtube](https://youtu.be/8FeSpuRXvYA) _[EN]_
-- EMBA — An analyzer for embedded Linux firmware (March 2021) - [Article on medium.com](https://p4cx.medium.com/emba-b370ce503602) _[EN]_
+- EMBA - An analyzer for embedded Linux firmware (March 2021) - [Article on medium.com](https://p4cx.medium.com/emba-b370ce503602) _[EN]_
 
 ### Black Hat sessions
 ![Black Hat Arsenal](https://raw.githubusercontent.com/toolswatch/badges/master/arsenal/asia/2022.svg?sanitize=true)
