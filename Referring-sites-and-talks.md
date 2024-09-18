@@ -1,5 +1,11 @@
 ## 2024
 
+* Basics of EMBA: A Firmware Analyze Tool for Cybersecurity - [Medium article](https://medium.com/@sansalnuray/basics-of-emba-a-firmware-analyze-tool-for-cybersecurity-e5361773281e)
+
+![image](https://github.com/user-attachments/assets/6aa5d7ef-057d-4ba6-b0a5-c52d65dc2b8e)
+
+***
+
 * SET-TOP BOX RE: 6-PART SERIES - [Blogpost](https://www.cc-sw.com/set-top-box-re-6-part-series-4-of-6/)
 
 ![image](https://github.com/user-attachments/assets/cc42e8c9-60bf-4cf2-bd0d-980c19cea334)
