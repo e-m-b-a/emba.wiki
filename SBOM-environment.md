@@ -17,3 +17,4 @@ upcoming support for the following package environments
 - [ ] Python wheel
 - [ ] Rust (cargo.lock)
 - [ ] Ruby (gem)
+- [ ] JavaScript (npm, yarn)
