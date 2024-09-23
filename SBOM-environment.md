@@ -1,4 +1,4 @@
-In progress
+One of the goals of EMBA was always to generate a real live overview of the threads. 
 
 upcoming support for the following package environments
 
