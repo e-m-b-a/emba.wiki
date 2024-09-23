@@ -1,4 +1,4 @@
-One of the goals of EMBA was always to generate a real live overview of the threads. 
+One of the goals of EMBA was always to generate an accurate real live overview of the threads from the firmware that is currently analyzed. Over the time EMBA is grown and today she is not only a firmware analyzer anymore. People are using EMBA to test every kind of file.
 
 upcoming support for the following package environments
 
