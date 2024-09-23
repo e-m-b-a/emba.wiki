@@ -6,6 +6,7 @@
   - **[Star history](Github-star-history)**
 - **[Feature overview](Feature-overview)**
   - **[OS-Support](OS-support)**
+  - **[SBOM support](SBOM-environment)**
   - **[User-mode emulator](User-mode-Emulator)**
   - **[System emulation](System-emulation)**
   - **[UEFI analysis](UEFI-analysis)**
