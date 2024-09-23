@@ -14,7 +14,9 @@ upcoming support for the following package environments
 - [x] FreeBSD pkg packages (via module S08)
 - [x] Java archives (jar, war - via module S08)
 - [ ] Alpine APK
+- [ ] Python poetry, wheel
 - [ ] Python wheel
 - [ ] Rust (cargo.lock)
 - [ ] Ruby (gem)
 - [ ] JavaScript (npm, yarn)
+- [ ] Nix (outputs in /nix/store)
