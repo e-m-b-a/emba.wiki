@@ -17,7 +17,7 @@ upcoming support for the following package environments
 - [ ] Python poetry, wheel
 - [ ] Python wheel
 - [ ] Rust (cargo.lock)
-- [ ] Ruby (gem)
+- [x] Ruby (gem)
 - [ ] PHP composer
 - [ ] JavaScript (npm, yarn)
 - [ ] Nix (outputs in /nix/store)
