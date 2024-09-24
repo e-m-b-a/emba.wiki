@@ -23,3 +23,4 @@ upcoming support for the following package environments
 - [ ] JavaScript (npm, yarn)
 - [ ] Nix (outputs in /nix/store)
 - [ ] Python pip .lock
+- [ ] Windows binaries
