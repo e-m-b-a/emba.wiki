@@ -14,7 +14,7 @@ upcoming support for the following package environments
 - [x] RPM packages (via module S08)
 - [x] FreeBSD pkg packages (via module S08)
 - [x] Java archives (jar, war - via module S08)
-- [ ] Alpine APK
+- [x] Alpine APK
 - [ ] Python poetry, wheel
 - [ ] Python wheel
 - [ ] Rust (cargo.lock)
