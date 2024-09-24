@@ -22,3 +22,4 @@ upcoming support for the following package environments
 - [ ] PHP composer
 - [ ] JavaScript (npm, yarn)
 - [ ] Nix (outputs in /nix/store)
+- [ ] Python pip .lock
