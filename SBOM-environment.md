@@ -3,7 +3,8 @@ One of the goals of EMBA was always to generate an accurate real live overview o
 upcoming support for the following package environments
 
 - [x] Binaries and libraries (as before via module s09 - excluded from quick sbom profile)
-- [x] Linux Kernel (via module S24)
+- [x] Linux Kernel (via module S24 - could take quite long)
+- [x] Linux Kernel (extracted from kernel modules - module s25)
 - [x] Kernel modules (via module s25)
 - [x] RPM package management system (via module S08)
 - [x] Debian package management system  (via module S08)
