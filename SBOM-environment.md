@@ -23,5 +23,6 @@ Currently, the following package sources are supported:
 - [ ] PHP composer
 - [ ] JavaScript (npm, yarn)
 - [ ] Nix (outputs in /nix/store)
+- [ ] Nix flake.lock
 - [ ] Python pip .lock
 - [x] Windows binaries
