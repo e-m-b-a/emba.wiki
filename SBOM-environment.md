@@ -1,6 +1,6 @@
 One of the goals of EMBA was always to generate an accurate real live overview of the threads from the firmware that is currently analyzed. Over the time EMBA is grown and today she is not only a firmware analyzer anymore. People are using EMBA to test every kind of analaysis. One of the current big challenges is to create a SBOM for your product environment.
 
-upcoming support for the following package environments
+Currently, the following package sources are supported:
 
 - [x] Binaries and libraries (as before via module s09 - excluded from quick sbom profile)
 - [x] Linux Kernel (via module S24 - could take quite long)
@@ -23,4 +23,4 @@ upcoming support for the following package environments
 - [ ] JavaScript (npm, yarn)
 - [ ] Nix (outputs in /nix/store)
 - [ ] Python pip .lock
-- [ ] Windows binaries
+- [x] Windows binaries
