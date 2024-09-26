@@ -12,6 +12,7 @@ Currently, the following package sources are supported:
 - [x] Python PIP package management system (via module S08)
 - [x] Python requirements files (via module S08)
 - [x] RPM packages (via module S08)
+- [x] DEB packages (via module S08)
 - [x] FreeBSD pkg packages (via module S08)
 - [x] Java archives (jar, war - via module S08)
 - [x] Alpine APK
