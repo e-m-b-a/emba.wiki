@@ -1,6 +1,6 @@
 One of the goals of EMBA was always to generate an accurate real live overview of the threads from the firmware that is currently analyzed. Over the time EMBA is grown and today she is not only a firmware analyzer anymore. People are using EMBA to test every piece of binary. Out there in the companies is one of the big challenges to create a SBOM for your product environment. EMBA is now prepared todo the job and support your team also in this area.
 
-Currently, the following package sources are supported:
+Currently, the following SBOM sources are supported:
 
 - [x] Binaries and libraries (as before via module s09 - excluded from quick sbom profile)
 - [x] Linux Kernel (via module S24 - could take quite long)
