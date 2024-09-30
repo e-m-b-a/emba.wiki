@@ -16,7 +16,7 @@ Currently, the following SBOM sources are supported:
 - [x] FreeBSD pkg packages (via module S08)
 - [x] Java archives (jar, war - via module S08)
 - [x] Alpine APK
-- [ ] Python poetry
+- [x] Python poetry
 - [ ] Python wheel
 - [x] Rust (cargo.lock)
 - [x] Ruby (gem)
