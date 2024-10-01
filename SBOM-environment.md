@@ -6,6 +6,7 @@ Currently, the following SBOM sources are supported:
 - [x] Linux Kernel (via module S24 - could take quite long)
 - [x] Linux Kernel (extracted from kernel modules - module s25)
 - [x] Kernel modules (via module s25)
+- [x] Linux distribution identification (via module s06)
 - [x] RPM package management system (via module S08)
 - [x] Debian package management system  (via module S08)
 - [x] OpenWRT Package management system (via module S08)
