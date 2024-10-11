@@ -7,7 +7,7 @@ Now, we have adjusted our approach to support a broad range of package managers,
 Beside our binary analysis mechanism as SBOM source _EMBA_ is now able to extract details from the following sources:
 
 
-- [x] Binaries and libraries (as before via module s09 - excluded from quick sbom profile)
+- [x] Binaries and libraries (as before via module s09 - excluded from sbom-minimal profile)
 - [x] Linux Kernel (via module S24 - could take quite long)
 - [x] Linux Kernel (extracted from kernel modules - module s25)
 - [x] Kernel modules (via module s25)
@@ -45,4 +45,4 @@ For testing a Linux based firmware image with the new SBOM capabilities and the 
 In general the following scan-profiles should be used:
 * To use only the minimal/non-binary SBOM generation mechanisms the *sbom-minimal.emba* scan-profile should be used
 * To use the full SBOM capabilities (including binary testing) the *sbom-default.emba* scan-profile should be used
-* To perform a firmware analysis with full SBOM capabilities the *default-scan.emba" scan-profile should be used
+* To perform a firmware analysis with full SBOM capabilities the *default-scan.emba* scan-profile should be used
