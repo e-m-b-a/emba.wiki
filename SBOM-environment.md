@@ -52,7 +52,7 @@ In general the following scan-profiles should be used:
 
 ## SBOM testing in action
 
-In the following some impressions of the SBOM testing capabilities are shown.
+In the following section some impressions of the SBOM testing capabilities are shown.
 
 ### Windows executable SBOM
 
