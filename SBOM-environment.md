@@ -30,7 +30,7 @@ Beside our binary analysis mechanism as SBOM source _EMBA_ is now able to extrac
 - [x] Windows binary exif data
 - [x] Windows binary extraction and analysis
 
-To start a quick SBOM generation of a Windows executable the following EMBA command can be used:
+To start a quick SBOM generation test of a Windows executable the following EMBA command can be used:
 
 ```
 # sudo ./emba -f ~/windows_exe_file.exe -l ~/emba_logs_sbom-exe -p ./scan-profiles/sbom-minimal.emba
