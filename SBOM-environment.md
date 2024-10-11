@@ -56,6 +56,10 @@ In the following some impressions of the SBOM testing capabilities are shown.
 
 ### Windows executable SBOM
 
+![image](https://github.com/user-attachments/assets/a3a97735-e56b-4fbe-941e-cca0838be517)
+![image](https://github.com/user-attachments/assets/90da1220-fa36-4859-9f14-887ea3b91d83)
+![image](https://github.com/user-attachments/assets/181aec0b-3a9f-4856-8319-d25312fc5c6e)
+
 ### Testing Linux firmware with different package sources
 
 ### DIR-300 firmware without package manager
