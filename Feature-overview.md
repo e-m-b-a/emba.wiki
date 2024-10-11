@@ -198,7 +198,7 @@ Collects license details and gives a list with binaries, identified version and 
 ![image](https://user-images.githubusercontent.com/497520/175529741-7c22d456-94a4-4f61-bd0e-a2ed0688c691.png)
 
 - **F20 Final CVE aggregator**   
-Aggregates all found version numbers together from S06, S09, S25 and S116 and searches with [*cve-search*](https://github.com/cve-search/cve-search) for known vulnerabilities. Finally it checks multiple sources for known exploits that could possible be used against the target system.   
+Aggregates all found version numbers together from S06, S08, S09, S25 and S116 and searches for known vulnerabilities. Finally it checks multiple sources for known exploits that could possible be used against the target system.   
 ![image](https://user-images.githubusercontent.com/497520/175530003-8b458e2f-03bd-47d7-9550-6c02dc7d0eb1.png)
 **[Learn more about the aggregator.](https://github.com/e-m-b-a/emba/wiki/Aggregator)**
 
