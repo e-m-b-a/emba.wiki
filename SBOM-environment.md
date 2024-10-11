@@ -41,3 +41,8 @@ For testing a Linux based firmware image with the new SBOM capabilities and the 
 ```
 # sudo ./emba -f ~/firmware.bin -l ~/emba_logs_sbom-firmware -p ./scan-profiles/sbom-default.emba
 ```
+
+In general the following scan-profiles should be used:
+* To use only the minimal/non-binary SBOM generation mechanisms the *sbom-minimal.emba* scan-profile should be used
+* To use the full SBOM capabilities (including binary testing) the *sbom-default.emba* scan-profile should be used
+* To perform a firmware analysis with full SBOM capabilities the *default-scan.emba" scan-profile should be used
