@@ -66,6 +66,6 @@ In the following some impressions of the SBOM testing capabilities are shown.
 ![image](https://github.com/user-attachments/assets/08b0481b-bea1-491d-b899-d80642e44078)
 ![image](https://github.com/user-attachments/assets/8d1cd6ed-3b03-4558-940e-1262c2396814)
 ![image](https://github.com/user-attachments/assets/e8685b03-2742-4a53-afad-ba5b40bf1786)
-
+![image](https://github.com/user-attachments/assets/0db2a787-4215-43ba-bee9-b6bf8e1934b0)
 
 ### DIR-300 firmware without package manager
