@@ -26,4 +26,5 @@ Currently, the following SBOM sources are supported:
 - [ ] Nix (outputs in /nix/store)
 - [ ] Nix flake.lock
 - [ ] Python pip .lock
-- [x] Windows binaries
+- [x] Windows binary exif data
+- [x] Windows binary extraction and analysis
