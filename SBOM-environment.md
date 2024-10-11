@@ -1,6 +1,11 @@
-One of the goals of EMBA was always to generate an accurate real live overview of the threads from the firmware that is currently analyzed. Over the time EMBA is grown and today she is not only a firmware analyzer anymore. People are using EMBA to test every piece of binary. Out there in the companies is one of the big challenges to create a SBOM for your product environment. EMBA is now prepared todo the job and support your team also in this area.
+The main goal of _EMBA_ was always to get an accurate real live overview of the threads for the firmware image that is currently analyzed. While a few years ago the target audience were only pentesters, in today’s EMBA world also software developers, product owners and other product security people are using her to achieve different goals.
 
-Currently, the following SBOM sources are supported:
+Over the time EMBA is grown and today she is not only a firmware analyzer anymore. Nowadays, EMBA is used to test every little piece of unknown binary. While the main interest stays on analyzing Linux based firmware, we can see that _EMBA_ is also used for UEFI, Windows binaries, Linux binaries, Scripts, Android APKs and a lot of other stuff. Beside the high fragmentation of the targets under test, we have seen a growing demand for SBOM generation. EMBA includes some kind of basic SBOM support for ages, but as most of our analyzed firmware images do not rely on package managers, we have not seen the demand for supporting them on a broad base till today.
+
+Now, we have adjusted our approach to support a broad range of package managers, packet types and further sources for getting an accurate SBOM out of every testing candidate. 
+
+Beside our binary analysis mechanism as SBOM source _EMBA_ is now able to extract details from the following sources:
+
 
 - [x] Binaries and libraries (as before via module s09 - excluded from quick sbom profile)
 - [x] Linux Kernel (via module S24 - could take quite long)
@@ -21,10 +26,6 @@ Currently, the following SBOM sources are supported:
 - [x] Python wheel
 - [x] Rust (cargo.lock)
 - [x] Ruby (gem)
-- [ ] PHP composer
 - [x] JavaScript - npm
-- [ ] Nix (outputs in /nix/store)
-- [ ] Nix flake.lock
-- [ ] Python pip .lock
 - [x] Windows binary exif data
 - [x] Windows binary extraction and analysis
