@@ -62,4 +62,10 @@ In the following some impressions of the SBOM testing capabilities are shown.
 
 ### Testing Linux firmware with different package sources
 
+![image](https://github.com/user-attachments/assets/f9349510-95f7-4f6b-b26a-2e512f86e2e7)
+![image](https://github.com/user-attachments/assets/08b0481b-bea1-491d-b899-d80642e44078)
+![image](https://github.com/user-attachments/assets/8d1cd6ed-3b03-4558-940e-1262c2396814)
+![image](https://github.com/user-attachments/assets/e8685b03-2742-4a53-afad-ba5b40bf1786)
+
+
 ### DIR-300 firmware without package manager
