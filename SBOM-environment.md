@@ -4,8 +4,9 @@ Over the time _EMBA_ is grown and today she is not only a firmware analyzer anym
 
 Now, we have adjusted our approach to support a broad range of package managers, packet types and further sources for getting an accurate SBOM out of every testing candidate. 
 
-Beside our binary analysis mechanism as SBOM source _EMBA_ is now able to extract details from the following sources:
+### Supported sources
 
+Beside our binary analysis mechanism as SBOM source _EMBA_ is now able to extract details from the following sources:
 
 - [x] Binaries and libraries (as before via module s09 - excluded from sbom-minimal profile)
 - [x] Linux Kernel (via module S24 - could take quite long)
@@ -30,6 +31,8 @@ Beside our binary analysis mechanism as SBOM source _EMBA_ is now able to extrac
 - [x] Windows binary exif data
 - [x] Windows binary extraction and analysis
 
+### Usage
+
 To start a quick SBOM generation test of a Windows executable the following EMBA command can be used:
 
 ```
@@ -46,3 +49,7 @@ In general the following scan-profiles should be used:
 * To use only the minimal/non-binary SBOM generation mechanisms the *sbom-minimal.emba* scan-profile should be used
 * To use the full SBOM capabilities (including binary testing) the *sbom-default.emba* scan-profile should be used
 * To perform a firmware analysis with full SBOM capabilities the *default-scan.emba* scan-profile should be used
+
+### SBOM testing in action
+
+In the following some impressions of the SBOM testing capabilities are shown.
