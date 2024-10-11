@@ -56,12 +56,14 @@ In the following section some impressions of the SBOM testing capabilities are s
 
 ### Windows executable SBOM
 
+**Profile used:** sbom-minimal.emba
 ![image](https://github.com/user-attachments/assets/a3a97735-e56b-4fbe-941e-cca0838be517)
 ![image](https://github.com/user-attachments/assets/90da1220-fa36-4859-9f14-887ea3b91d83)
 ![image](https://github.com/user-attachments/assets/181aec0b-3a9f-4856-8319-d25312fc5c6e)
 
 ### Testing Linux firmware with different package sources
 
+**Profile used:** sbom-minimal.emba
 ![image](https://github.com/user-attachments/assets/f9349510-95f7-4f6b-b26a-2e512f86e2e7)
 ![image](https://github.com/user-attachments/assets/08b0481b-bea1-491d-b899-d80642e44078)
 ![image](https://github.com/user-attachments/assets/8d1cd6ed-3b03-4558-940e-1262c2396814)
@@ -69,3 +71,5 @@ In the following section some impressions of the SBOM testing capabilities are s
 ![image](https://github.com/user-attachments/assets/0db2a787-4215-43ba-bee9-b6bf8e1934b0)
 
 ### DIR-300 firmware without package manager
+
+**Profile used:** default-scan.emba
