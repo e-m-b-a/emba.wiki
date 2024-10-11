@@ -29,3 +29,15 @@ Beside our binary analysis mechanism as SBOM source _EMBA_ is now able to extrac
 - [x] JavaScript - npm
 - [x] Windows binary exif data
 - [x] Windows binary extraction and analysis
+
+To start with a quick SBOM generation of a Windows exe file you can start EMBA the following way:
+
+```
+# sudo ./emba -f ~/windows_exe_file.exe -l ~/emba_logs_sbom-exe -p ./scan-profiles/sbom-minimal.emba
+```
+
+For testing a Linux based firmware image with the new SBOM capabilities and the binary analysis mechanism the following scan-profile can be used:
+
+```
+# sudo ./emba -f ~/firmware.bin -l ~/emba_logs_sbom-firmware -p ./scan-profiles/sbom-default.emba
+```
