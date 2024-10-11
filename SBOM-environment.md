@@ -18,11 +18,11 @@ Currently, the following SBOM sources are supported:
 - [x] Java archives (jar, war - via module S08)
 - [x] Alpine APK
 - [x] Python poetry
-- [ ] Python wheel
+- [x] Python wheel
 - [x] Rust (cargo.lock)
 - [x] Ruby (gem)
 - [ ] PHP composer
-- [ ] JavaScript (npm, yarn)
+- [x] JavaScript - npm
 - [ ] Nix (outputs in /nix/store)
 - [ ] Nix flake.lock
 - [ ] Python pip .lock
