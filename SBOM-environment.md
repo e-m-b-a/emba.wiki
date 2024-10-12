@@ -73,3 +73,8 @@ In the following section some impressions of the SBOM testing capabilities are s
 ### DIR-300 firmware without package manager
 
 **Profile used:** default-scan.emba
+
+![image](https://github.com/user-attachments/assets/b8ab2706-895e-4197-b0f0-ae675271fe24)
+![image](https://github.com/user-attachments/assets/e94af1f6-eaa4-4fd8-8155-86fcde43408a)
+![image](https://github.com/user-attachments/assets/6b9c31d4-7c8b-4297-be76-344908186a30)
+
