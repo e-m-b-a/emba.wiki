@@ -1,5 +1,11 @@
 ## 2024
 
+* One Day Pentest - [Post](https://security-bits.de/posts/2024-10-16-one_day_pentest/)
+
+![image](https://github.com/user-attachments/assets/0135287c-0abb-4bec-b1b0-f08da000d0dd)
+
+***
+
 * Basics of EMBA: A Firmware Analyze Tool for Cybersecurity - [Medium article](https://medium.com/@sansalnuray/basics-of-emba-a-firmware-analyze-tool-for-cybersecurity-e5361773281e)
 
 ![image](https://github.com/user-attachments/assets/6aa5d7ef-057d-4ba6-b0a5-c52d65dc2b8e)
