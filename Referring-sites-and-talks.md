@@ -1,5 +1,11 @@
 ## 2024
 
+* NanoKVM vulnerability report based on EMBA run - [Github issue](https://github.com/sipeed/NanoKVM/issues/115)
+
+![image](https://github.com/user-attachments/assets/322b2355-86c7-477b-814c-34889f318262)
+
+***
+
 * One Day Pentest - [Post](https://security-bits.de/posts/2024-10-16-one_day_pentest/)
 
 ![image](https://github.com/user-attachments/assets/0135287c-0abb-4bec-b1b0-f08da000d0dd)
