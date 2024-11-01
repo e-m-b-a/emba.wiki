@@ -1,5 +1,11 @@
 ## 2024
 
+* Industrial Embedded Systems Hardware Penetration Testing Course - [Udemy course](https://www.udemy.com/course/embeddedsystemshardwarepenetesting)
+
+![image](https://github.com/user-attachments/assets/f5ed4f9b-f302-48ed-b5a3-c04b62cb76dc)
+
+***
+
 * NanoKVM vulnerability report based on EMBA run - [Github issue](https://github.com/sipeed/NanoKVM/issues/115)
 
 ![image](https://github.com/user-attachments/assets/322b2355-86c7-477b-814c-34889f318262)
