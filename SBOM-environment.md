@@ -49,6 +49,7 @@ In general the following scan-profiles should be used:
 * To use only the minimal/non-binary SBOM generation mechanisms the *sbom-minimal.emba* scan-profile should be used
 * To use the full SBOM capabilities (including binary testing) the *sbom-default.emba* scan-profile should be used
 * To perform a firmware analysis with full SBOM capabilities the *default-scan.emba* scan-profile should be used
+* Sometimes (e.g. you are testing some zip/tgz/.. packed filesystem/sources) it makes sense to disable the deep extraction mechanism. This can be done via `DISABLE_DEEP=0` in your scanning profile or with the _EMBA_ parameter `-q`
 
 ## SBOM testing in action
 
