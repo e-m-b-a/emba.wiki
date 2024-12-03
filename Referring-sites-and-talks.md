@@ -151,7 +151,7 @@ Introduction            |  EMBA in the paper
 
 ***
 
-* [S4x24](https://s4xevents.com) talk ["Binary Code Analysis for IEC 62443-4-1 SVV-3"](https://whova.com/embedded/session/1y3xiJrQdOBQUQxoAMwB2IV1tEJhRzkCSEdu3CKgCwI%3D/3453737/) by [Hugo Genesse](https://whova.com/embedded/speaker/1y3xiJrQdOBQUQxoAMwB2IV1tEJhRzkCSEdu3CKgCwI%3D/34382314/)
+* [S4x24](https://s4xevents.com) talk ["Binary Code Analysis for IEC 62443-4-1 SVV-3"](https://whova.com/embedded/session/1y3xiJrQdOBQUQxoAMwB2IV1tEJhRzkCSEdu3CKgCwI%3D/3453737/) by [Hugo Genesse](https://whova.com/embedded/speaker/1y3xiJrQdOBQUQxoAMwB2IV1tEJhRzkCSEdu3CKgCwI%3D/34382314/) / [Recording](https://youtu.be/1prqHbTKORU?si=IMn--aQG5dOTOKc8)
 
 Agenda            |  EMBA on stage
 :-------------------------:|:-------------------------:
