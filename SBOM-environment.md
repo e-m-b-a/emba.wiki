@@ -36,18 +36,18 @@ Beside our binary analysis mechanism as SBOM source _EMBA_ is now able to extrac
 To start a quick SBOM generation test of a Windows executable the following EMBA command can be used:
 
 ```
-# sudo ./emba -f ~/windows_exe_file.exe -l ~/emba_logs_sbom-exe -p ./scan-profiles/sbom-minimal.emba
+# sudo ./emba -f ~/windows_exe_file.exe -l ~/emba_logs_sbom-exe -p ./scan-profiles/quick-sbom.emba
 ```
 
 For testing a Linux based firmware image with the new SBOM capabilities and the binary analysis mechanism the following scan-profile can be used:
 
 ```
-# sudo ./emba -f ~/firmware.bin -l ~/emba_logs_sbom-firmware -p ./scan-profiles/sbom-default.emba
+# sudo ./emba -f ~/firmware.bin -l ~/emba_logs_sbom-firmware -p ./scan-profiles/default-sbom.emba
 ```
 
 In general the following scan-profiles should be used:
-* To use only the minimal/non-binary SBOM generation mechanisms the *sbom-minimal.emba* scan-profile should be used
-* To use the full SBOM capabilities (including binary testing) the *sbom-default.emba* scan-profile should be used
+* To use only the minimal/non-binary SBOM generation mechanisms the *quick-sbom.emba* scan-profile should be used
+* To use the full SBOM capabilities (including binary testing) the *default-sbom.emba* scan-profile should be used
 * To perform a firmware analysis with full SBOM capabilities the *default-scan.emba* scan-profile should be used
 * Sometimes (e.g. you are testing some zip/tgz/.. packed filesystem/sources) it makes sense to disable the deep extraction mechanism. This can be done via `DISABLE_DEEP=0` in your scanning profile or with the _EMBA_ parameter `-q`
 
