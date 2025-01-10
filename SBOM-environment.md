@@ -16,6 +16,7 @@ Beside our binary analysis mechanism as SBOM source _EMBA_ is now able to extrac
 - [x] RPM package management system (via module S08)
 - [x] Debian package management system  (via module S08)
 - [x] OpenWRT Package management system (via module S08)
+- [x] OpenWRT ipk Package support (via module S08)
 - [x] Python PIP package management system (via module S08)
 - [x] Python requirements files (via module S08)
 - [x] RPM packages (via module S08)
