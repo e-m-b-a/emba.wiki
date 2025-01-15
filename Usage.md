@@ -27,7 +27,7 @@ Before running *EMBA* make sure that you have [installed](https://github.com/e-m
 - `sudo` is necessary for some modules to run properly, e.g. `S115_usermode_emulator.sh`
 - Currently only tested on [*Kali Linux*](https://kali.org/downloads) (2024.04). We try to always update *EMBA* to the newest *Kali Linux* version and won't check if it stays compatible with older versions.
 - *EMBA* needs quite a lot of free disk space for logging
-- *EMBA* currently supports the following architectures: MIPS, ARM, PPC, x86 and x64
+- *EMBA* currently supports at least the following architectures for analysis: MIPS, ARM, PPC, x86 and x64
 - As *EMBA* supports a lot of parameters we have introduced scan profiles. You can start *EMBA* for example with the following command line:
   ```bash
   sudo ./emba -l ~/emba_log -f ~/firmware -p ./scan-profiles/default-scan.emba
