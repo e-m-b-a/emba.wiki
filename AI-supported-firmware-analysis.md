@@ -22,7 +22,7 @@ The main idea of the current GPT integration into EMBA is to use AI mechanisms t
 
 The new Q02 quest-module provides a simple way of querying the OpenAI-API with custom questions and code snippeds. The following notes give you a short overview on how to start **AI-assisted firmware analysis with EMBA**
 
-## Configuration Step1 - Free
+## Configuration Step1 - Requires Payment Plan for OpenAI-API
 
 Use the `config/gpt_config.env.template` file to generate the following `config/gpt_config.env` file:
    * `OPENAI_API_KEY="sk-XXXXXXXXXXXXXXXXXXXX"`
@@ -32,14 +32,14 @@ Use the `config/gpt_config.env.template` file to generate the following `config/
 
 To generate an API key you need an OpenAI account and generate an [API-key](https://platform.openai.com/account/api-keys)
 
-## Configuration Step2 (optional)- Requires Payment Plan for OpenAI-API (*currently in alpha phase*)
+## Configuration Step2 (optional) - Requires Payment Plan for OpenAI-API (*currently in alpha phase*)
 
 1. `export GPT_OPTION=2` will enable the Module to make unrestricted API-calls
 2. changing the template under `config/gpt_template.json`, for example doing: 
   
   `"model": "gpt-4"` 
 
-should enable gpt-4 functionality (only available on payment plan)
+should enable gpt-4 functionality
 
 ## Configuration Step3 - enabling the Q02-module
 
@@ -81,7 +81,9 @@ Go to [https://platform.openai.com/account/api-keys](https://platform.openai.com
 ***
 
 ### Q: Do I need to pay for the OpenAI account?
-No, the default settings of EMBA are working quite good with the free account.
+~No, the default settings of EMBA are working quite good with the free account.~
+
+**Update 2025:** After our latest tests we realized that this feature is only working with throwing some money at OpenAI [here](https://platform.openai.com/settings/organization/billing/overview)
 
 ***
 
@@ -91,7 +93,7 @@ Yes, there is a second, purpose built docker container that needs Internet acces
 ***
 
 ### Q: I'm always running into the "Rate limit handling". What can I do?
-This issue is well known with the free OpenAI account. EMBA is trying to handle these issues as good as possible. The only real fix is a payed account.
+~This issue is well known with the free OpenAI account. EMBA is trying to handle these issues as good as possible.~ The only ~real~ fix is a payed account.
 
 ***
 
