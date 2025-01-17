@@ -98,7 +98,7 @@ Yes, there is a second, purpose built docker container that needs Internet acces
 ***
 
 ### Q: Is the complete firmware uploaded to OpenAI's ChatGPT?
-No, only in case you enabled an AI-assisted scan of your firmware parts of your firmware (see also this [question](https://github.com/e-m-b-a/emba/wiki/AI-supported-firmware-analysis#q-what-modules-have-currently-ai-assisted-support)) are uploaded and analysed via OpenAI's GPT solution.
+No, only in case you enabled an AI-assisted scan of your firmware **parts** of your firmware (see also this [question](https://github.com/e-m-b-a/emba/wiki/AI-supported-firmware-analysis#q-what-modules-have-currently-ai-assisted-support)) are uploaded and analysed via OpenAI's GPT solution.
 
 ***
 
