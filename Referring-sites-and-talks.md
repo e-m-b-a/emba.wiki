@@ -4,6 +4,12 @@
 
 ![image](https://github.com/user-attachments/assets/71088792-b31b-46c9-a449-9d80fb97e950)
 
+***
+
+* Top 15 Essential Open Source Cyber Security Tools for 2025 - [Blog post](https://www.techwrix.com/top-15-essential-open-source-cyber-security-tools-for-2025/)
+
+![image](https://github.com/user-attachments/assets/db73a1cb-7f22-4e72-bc4d-459da4119c57)
+
 
 ## 2024
 
