@@ -1,3 +1,10 @@
+## 2025
+
+* What Are Network Assets? - [Zealience blog](https://zealience.com/resource-hub/what-are-network-assets)
+
+![image](https://github.com/user-attachments/assets/71088792-b31b-46c9-a449-9d80fb97e950)
+
+
 ## 2024
 
 * Industrial Embedded Systems Hardware Penetration Testing Course - [Udemy course](https://www.udemy.com/course/embeddedsystemshardwarepenetesting)
