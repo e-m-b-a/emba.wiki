@@ -30,3 +30,13 @@ sudo chown <USER>:<GROUP> emba_installation_dir/external/nvd-json-data-feeds -R
 cd emba_installation_dir/external/nvd-json-data-feeds
 git pull
 ```
+
+* Updating the NVD CVE JSON feed for cve-bin-tool
+
+You need a local cve-bin-tool installation. Usually this shoule be possible via pip:
+
+```
+pip3 install cve-bin-tool
+cve-bin-tool --update
+cve-bin-tool --export ./config/cve-bin-tool.db
+```
