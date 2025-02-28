@@ -33,6 +33,8 @@ git pull
 
 * Updating the NVD CVE JSON feed for cve-bin-tool
 
+**Note:** There is currently no check in the dependency checker integrated. You need to keep track by yourself.
+
 You need a local cve-bin-tool installation. Usually this shoule be possible via pip:
 
 ```
