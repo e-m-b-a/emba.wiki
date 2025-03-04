@@ -31,6 +31,8 @@ Beside our binary analysis mechanism as SBOM source _EMBA_ is now able to extrac
 - [x] JavaScript - npm
 - [x] Windows binary exif data
 - [x] Windows binary extraction and analysis
+- [x] C/C++ package manager - conanfile
+- [x] PHP composer
 - [x] Perl CPAN
 
 ## Usage
