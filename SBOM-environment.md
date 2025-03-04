@@ -10,8 +10,7 @@ Beside our binary analysis mechanism as SBOM source _EMBA_ is now able to extrac
 
 - [x] Binaries and libraries (S09 - excluded from sbom-minimal profile)
 - [x] Linux Kernel (S24)
-- [x] Linux Kernel (s25)
-- [x] Kernel modules (s25)
+- [x] Linux Kernel+modules (s25)
 - [x] Linux distribution identification (s06)
 - [x] RPM package management system (S08)
 - [x] RPM packages (S08)
