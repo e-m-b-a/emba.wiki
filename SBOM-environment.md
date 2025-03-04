@@ -8,32 +8,32 @@ Now, we have adjusted our approach to support a broad range of package managers,
 
 Beside our binary analysis mechanism as SBOM source _EMBA_ is now able to extract details from the following sources:
 
-- [x] Binaries and libraries (as before via module s09 - excluded from sbom-minimal profile)
-- [x] Linux Kernel (via module S24 - could take quite long)
-- [x] Linux Kernel (extracted from kernel modules - module s25)
-- [x] Kernel modules (via module s25)
-- [x] Linux distribution identification (via module s06)
-- [x] RPM package management system (via module S08)
-- [x] RPM packages (via module S08)
-- [x] Debian package management system  (via module S08)
-- [x] Debian deb Package support (via module S08)
-- [x] OpenWRT Package management system (via module S08)
-- [x] OpenWRT ipk Package support (via module S08)
-- [x] Python PIP package management system (via module S08)
-- [x] Python requirements files (via module S08)
-- [x] Python poetry
-- [x] Python wheel
-- [x] FreeBSD pkg packages (via module S08)
-- [x] Java archives (jar, war - via module S08)
-- [x] Alpine APK package support
-- [x] Rust (cargo.lock)
-- [x] Ruby (gem)
-- [x] JavaScript - npm
-- [x] Windows binary exif data
-- [x] Windows binary extraction and analysis
-- [x] C/C++ package manager - conanfile
-- [x] PHP composer
-- [x] Perl CPAN
+- [x] Binaries and libraries (S09 - excluded from sbom-minimal profile)
+- [x] Linux Kernel (S24)
+- [x] Linux Kernel (s25)
+- [x] Kernel modules (s25)
+- [x] Linux distribution identification (s06)
+- [x] RPM package management system (S08)
+- [x] RPM packages (S08)
+- [x] Debian package management system (S08)
+- [x] Debian deb Package support (S08)
+- [x] OpenWRT Package management system (S08)
+- [x] OpenWRT ipk Package support (S08)
+- [x] Python PIP package management system (S08)
+- [x] Python requirements files (S08)
+- [x] Python poetry (S08)
+- [x] Python wheel (S08)
+- [x] FreeBSD pkg packages (S08)
+- [x] Java archives (jar, war - S08)
+- [x] Alpine APK package support (S08)
+- [x] Rust cargo.lock (S08)
+- [x] Ruby gem (S08)
+- [x] JavaScript - npm (S08)
+- [x] Windows binary exif data (S08)
+- [x] Windows binary extraction and analysis (S08)
+- [x] C/C++ package manager - conanfile (S08)
+- [x] PHP composer (S08)
+- [x] Perl CPAN (S08)
 
 ## Usage
 
