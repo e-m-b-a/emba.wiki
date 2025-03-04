@@ -14,19 +14,18 @@ Beside our binary analysis mechanism as SBOM source _EMBA_ is now able to extrac
 - [x] Kernel modules (via module s25)
 - [x] Linux distribution identification (via module s06)
 - [x] RPM package management system (via module S08)
+- [x] RPM packages (via module S08)
 - [x] Debian package management system  (via module S08)
 - [x] Debian deb Package support (via module S08)
 - [x] OpenWRT Package management system (via module S08)
 - [x] OpenWRT ipk Package support (via module S08)
 - [x] Python PIP package management system (via module S08)
 - [x] Python requirements files (via module S08)
-- [x] RPM packages (via module S08)
-- [x] DEB packages (via module S08)
+- [x] Python poetry
+- [x] Python wheel
 - [x] FreeBSD pkg packages (via module S08)
 - [x] Java archives (jar, war - via module S08)
 - [x] Alpine APK package support
-- [x] Python poetry
-- [x] Python wheel
 - [x] Rust (cargo.lock)
 - [x] Ruby (gem)
 - [x] JavaScript - npm
