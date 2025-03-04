@@ -21,6 +21,7 @@ Beside our binary analysis mechanism as SBOM source _EMBA_ is now able to extrac
 - [x] OpenWRT ipk Package support (S08)
 - [x] Python PIP package management system (S08)
 - [x] Python requirements files (S08)
+- [x] Python Pipfile.lock (S08)
 - [x] Python poetry (S08)
 - [x] Python wheel (S08)
 - [x] FreeBSD pkg packages (S08)
