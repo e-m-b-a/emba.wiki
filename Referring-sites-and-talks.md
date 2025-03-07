@@ -1,5 +1,12 @@
 ## 2025
 
+* What Are Security Assets? - [Zealience blog](https://zealience.com/resource-hub/what-are-security-assets)
+
+![image](https://github.com/user-attachments/assets/101517f7-c4fc-4114-996d-29b8a4ca7927)
+
+
+***
+
 * What Are Network Assets? - [Zealience blog](https://zealience.com/resource-hub/what-are-network-assets)
 
 ![image](https://github.com/user-attachments/assets/71088792-b31b-46c9-a449-9d80fb97e950)
