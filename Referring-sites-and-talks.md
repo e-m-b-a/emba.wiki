@@ -1,5 +1,11 @@
 ## 2025
 
+* Healthcare Monitors at Risk Beyond a Backdoor - [paloalto blog](https://live.paloaltonetworks.com/t5/community-blogs/healthcare-monitors-at-risk-beyond-a-backdoor/ba-p/1223375)
+
+![image](https://github.com/user-attachments/assets/a1e18423-8d66-4b28-91f8-f47bff7bfd88)
+
+***
+
 * What Are Security Assets? - [Zealience blog](https://zealience.com/resource-hub/what-are-security-assets)
 
 ![image](https://github.com/user-attachments/assets/101517f7-c4fc-4114-996d-29b8a4ca7927)
