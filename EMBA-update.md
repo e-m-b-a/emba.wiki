@@ -40,5 +40,5 @@ You need a local cve-bin-tool installation. Usually this shoule be possible via 
 ```
 pip3 install cve-bin-tool
 cve-bin-tool --update now
-cve-bin-tool --export ./config/cve-bin-tool.db
+cve-bin-tool --export ./config/cve-database.db
 ```
