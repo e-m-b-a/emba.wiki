@@ -1,5 +1,15 @@
 ## 2025
 
+
+* Dealing with Security and Privacy Challenges in Android through App Code Analysis - [Paper](https://iris.unige.it/retrieve/a2b4e701-94ad-4636-ac10-52aa2b193f7e/phdunige_4192013.pdf)
+
+Intro page            |  EMBA usage
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/3418702a-fac5-48d3-a28c-58f4f8d5382e) | ![image](https://github.com/user-attachments/assets/e5d5d205-42c5-4b4a-a9b3-c354fa51da20)
+
+
+***
+
 * Healthcare Monitors at Risk Beyond a Backdoor - [paloalto blog](https://live.paloaltonetworks.com/t5/community-blogs/healthcare-monitors-at-risk-beyond-a-backdoor/ba-p/1223375)
 
 ![image](https://github.com/user-attachments/assets/a1e18423-8d66-4b28-91f8-f47bff7bfd88)
