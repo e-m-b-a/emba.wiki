@@ -33,8 +33,6 @@ git pull
 
 * Updating the NVD CVE JSON feed for cve-bin-tool
 
-**Note:** There is currently no check in the dependency checker integrated. You need to keep track by yourself.
-
 You need a local cve-bin-tool installation. Usually this shoule be possible via pip:
 
 ```
@@ -42,3 +40,5 @@ pip3 install cve-bin-tool
 cve-bin-tool --update now
 cve-bin-tool --export ./config/cve-database.db
 ```
+
+**Note:** The dependency checker is only testing for an available cve-database.db file. There is no further check in the dependency checker integrated. You need to keep track by yourself.
