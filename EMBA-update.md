@@ -37,7 +37,7 @@ You need a local cve-bin-tool installation. Usually this shoule be possible via 
 
 ```
 pip3 install cve-bin-tool
-cve-bin-tool --update now
+cve-bin-tool --update now -n json-mirror
 cve-bin-tool --export ./config/cve-database.db
 ```
 
