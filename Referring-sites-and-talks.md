@@ -1,5 +1,9 @@
 ## 2025
 
+* Challenges and pitfalls while emulating six current Icelandic household routers - [Thesis (Bachelor's)](https://skemman.is/handle/1946/50456?locale=en)
+
+![image](https://github.com/user-attachments/assets/6038dff2-34f9-4265-a809-912de134a071)
+
 
 * Dealing with Security and Privacy Challenges in Android through App Code Analysis - [Paper](https://iris.unige.it/retrieve/a2b4e701-94ad-4636-ac10-52aa2b193f7e/phdunige_4192013.pdf)
 
