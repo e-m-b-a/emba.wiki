@@ -2,6 +2,9 @@
 
 * EMBA Firmware Hacking Tutorial (2025) | Real-World Vulnerability Research for Hackers & Researchers - [YouTube](https://youtu.be/1CvaoYscznI?si=Rb0lZN7QSU9mPxG6)
 
+<img width="1401" height="678" alt="image" src="https://github.com/user-attachments/assets/1e4739a9-4a83-4e05-800d-e94ac375846f" />
+
+
 ***
 
 * Challenges and pitfalls while emulating six current Icelandic household routers - [Thesis (Bachelor's)](https://skemman.is/handle/1946/50456?locale=en)
