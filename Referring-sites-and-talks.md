@@ -1,5 +1,12 @@
 ## 2025
 
+
+* We Found Real Security Flaws in This Camera Firmware! - [YouTube](https://youtu.be/wmDa4WxLnLs?si=rcyv5XCKFZqxen3x)
+
+<img width="1419" height="797" alt="image" src="https://github.com/user-attachments/assets/eb721e45-7b44-474a-a2e9-efc14d07b62a" />
+
+***
+
 * EMBA Firmware Hacking Tutorial (2025) | Real-World Vulnerability Research for Hackers & Researchers - [YouTube](https://youtu.be/1CvaoYscznI?si=Rb0lZN7QSU9mPxG6)
 
 <img width="1401" height="678" alt="image" src="https://github.com/user-attachments/assets/1e4739a9-4a83-4e05-800d-e94ac375846f" />
