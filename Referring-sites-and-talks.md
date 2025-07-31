@@ -1,5 +1,13 @@
 ## 2025
 
+* 17th International Conference on Cyber Conflict: The Next Step - Vulnerability Patch Verification for Military Software Systems Through AI-Driven Code-Level Rule Generation - (https://ccdcoe.org/uploads/2025/05/CyCon_2025_The-Proceedings-of-the-17th-International-Conference-on-Cyber-Conflict.pdf)
+
+CCDCOE            |  EMBA reference
+:-------------------------:|:-------------------------:
+<img width="1035" height="598" alt="image" src="https://github.com/user-attachments/assets/c2791fb9-2fb6-461a-a0ef-294ef4e40276" /> | <img width="573" height="412" alt="image" src="https://github.com/user-attachments/assets/b8315cfd-95bf-4e75-9600-3bc78ef50787" />
+
+
+***
 
 * We Found Real Security Flaws in This Camera Firmware! - [YouTube](https://youtu.be/wmDa4WxLnLs?si=rcyv5XCKFZqxen3x)
 
