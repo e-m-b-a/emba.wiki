@@ -28,6 +28,7 @@
   - **[EMBA update](EMBA-update)**
 - **[Usage](Usage)**
   - **[Classic](Usage#classic)**
+  - **[Launcher](EMBA-launcher)**
   - **[Developer](Usage#developer)**
   - **[Docker](Usage#docker)**
   - **[Arguments](Usage#arguments)**
