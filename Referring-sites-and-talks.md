@@ -10,7 +10,9 @@ CCDCOE            |  EMBA reference
 
 * We Found Real Security Flaws in This Camera Firmware! - [YouTube](https://youtu.be/wmDa4WxLnLs?si=rcyv5XCKFZqxen3x)
 
-![image](https://github.com/user-attachments/assets/eb721e45-7b44-474a-a2e9-efc14d07b62a)
+YouTube            | YouTube            
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/034937f9-2d8f-4579-844a-9b5e1e63ed50) | ![image](https://github.com/user-attachments/assets/eb721e45-7b44-474a-a2e9-efc14d07b62a)
 
 ***
 
