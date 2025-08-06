@@ -78,7 +78,7 @@ Intro page            |  EMBA usage
 
 ## 2024
 
-* Do you Trust your Device? Open Challenges in IoT Security Analysis - (Paper)[https://iris.unica.it/handle/11584/406343]
+* Do you Trust your Device? Open Challenges in IoT Security Analysis - [Paper](https://iris.unica.it/handle/11584/406343)
 
 Intro page            |  EMBA reference
 :-------------------------:|:-------------------------:
