@@ -1,6 +1,8 @@
 The _EMBA_ launcher should simplify the usage of _EMBA: during binary analysis.
 The easiest way ist to install EMBA from github (see [Wiki-Installation](https://github.com/e-m-b-a/emba/wiki/Installation)). After installing you should be able to launch the [zenity](https://wiki.ubuntuusers.de/Zenity/) based Wizard via starting the launcher script:
 
+![image](https://github.com/user-attachments/assets/ec77ddb3-87e3-4401-8d0e-e64ef641707a)
+
 <img width="1320" height="695" alt="image" src="https://github.com/user-attachments/assets/ec77ddb3-87e3-4401-8d0e-e64ef641707a" />
 
 The launcher will request the main details like the binary, base log directory, vendor and binary version from the user:
