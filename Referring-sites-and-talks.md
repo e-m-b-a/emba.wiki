@@ -282,6 +282,16 @@ Paper intro            |  EMBA results
 
 ## 2023
 
+
+* [SECURITY ANALYSIS OF SELECTED SOHO NETWORK ATTACHED STORAGE](https://theses.cz/id/h7rdcy/xzauje00_Archive.pdf)
+
+Paper init            |  EMBA intro
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/9a5803c3-99ea-4ad8-95e7-8ab3db1e0cbf) | ![image](https://github.com/user-attachments/assets/6ee70759-a49f-41cd-9a7b-5c0b69afbec4)
+
+
+***
+
 * EXPLORING EMBA: UNRAVELING FIRMWARE SECURITY WITH CONFIDENCE by Paul Asadoorian - [Link](https://eclypsium.com/blog/exploring-emba-unraveling-firmware-security-with-confidence/)
 
 ![image](https://github.com/e-m-b-a/emba/assets/497520/b24b8544-33c6-4756-af68-3861897241ff)
