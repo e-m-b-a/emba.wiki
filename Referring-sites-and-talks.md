@@ -1,6 +1,6 @@
 ## 2025
 
-* 17th International Conference on Cyber Conflict: The Next Step - Vulnerability Patch Verification for Military Software Systems Through AI-Driven Code-Level Rule Generation - (https://ccdcoe.org/uploads/2025/05/CyCon_2025_The-Proceedings-of-the-17th-International-Conference-on-Cyber-Conflict.pdf)
+* 17th International Conference on Cyber Conflict: The Next Step - Vulnerability Patch Verification for Military Software Systems Through AI-Driven Code-Level Rule Generation - [Paper](https://ccdcoe.org/uploads/2025/05/CyCon_2025_The-Proceedings-of-the-17th-International-Conference-on-Cyber-Conflict.pdf)
 
 CCDCOE            |  EMBA reference
 :-------------------------:|:-------------------------:
