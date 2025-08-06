@@ -294,6 +294,14 @@ Paper intro            |  EMBA results
 ## 2023
 
 
+* [SECURITY ANALYSIS OF SELECTED SOHO ROUTER](https://theses.cz/id/7tzvsx/xricht29_Archive.pdf)
+
+Paper init            |  Firmware analysis
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/250b7ce7-5156-4ffb-87ad-5f23ce9af538) | ![image](https://github.com/user-attachments/assets/0f83b934-af90-44e4-a979-50384bded82d)
+
+***
+
 * [SECURITY ANALYSIS OF SELECTED SOHO NETWORK ATTACHED STORAGE](https://theses.cz/id/h7rdcy/xzauje00_Archive.pdf)
 
 Paper init            |  EMBA intro
