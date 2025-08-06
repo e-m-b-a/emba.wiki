@@ -16,13 +16,13 @@ CCDCOE            |  EMBA reference
 
 * EMBA Firmware Hacking Tutorial (2025) | Real-World Vulnerability Research for Hackers & Researchers - [YouTube](https://youtu.be/1CvaoYscznI?si=Rb0lZN7QSU9mPxG6)
 
-![image]("https://github.com/user-attachments/assets/1e4739a9-4a83-4e05-800d-e94ac375846f)
+![image](https://github.com/user-attachments/assets/1e4739a9-4a83-4e05-800d-e94ac375846f)
 
 ***
 
 * Can I Hack My Own Router With This Tiny Tool? - [YouTube](https://www.youtube.com/watch?v=-YlEaXoWhWY&pp=ygURImVtYmEiICJmaXJtd2FyZSLSBwkJ2AkBhyohjO8%3D)
 
-![image]("https://github.com/user-attachments/assets/e14c1664-10b3-47c8-9428-d0af0671a80a)
+![image](https://github.com/user-attachments/assets/e14c1664-10b3-47c8-9428-d0af0671a80a)
 
 
 ***
