@@ -78,6 +78,15 @@ Intro page            |  EMBA usage
 
 ## 2024
 
+* Do you Trust your Device? Open Challenges in IoT Security Analysis - (Paper)[https://iris.unica.it/handle/11584/406343]
+
+Intro page            |  EMBA reference
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/47660cb3-6d46-491d-9914-c0c7c6781d9f) | ![image](https://github.com/user-attachments/assets/143abd1f-523d-4411-86bd-c105134e5a96)
+
+
+***
+
 * Industrial Embedded Systems Hardware Penetration Testing Course - [Udemy course](https://www.udemy.com/course/embeddedsystemshardwarepenetesting)
 
 ![image](https://github.com/user-attachments/assets/f5ed4f9b-f302-48ed-b5a3-c04b62cb76dc)
