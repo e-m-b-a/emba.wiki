@@ -1,5 +1,15 @@
 ## 2025
 
+* Journey with EMBA: A Hardware Hacker's Perspective - [LinkedIn](https://www.linkedin.com/pulse/journey-emba-hardware-hackers-perspective-mr-iot--ug0gc/)
+
+_"Firmware analysis is both an art and a science. EMBA respects both sides; it has the technical depth for seasoned researchers and the automation to save time when quick answers are needed."_
+
+_"For me, EMBA has transformed the most tedious part of my job into the most exciting. If you live in the world of firmware hacking, it’s not just worth trying it’s worth mastering."_
+
+![image](https://github.com/user-attachments/assets/e3f16145-3ad4-4fcd-ba16-334b7a3be2f1)
+
+***
+
 * 17th International Conference on Cyber Conflict: The Next Step - Vulnerability Patch Verification for Military Software Systems Through AI-Driven Code-Level Rule Generation - [Paper](https://ccdcoe.org/uploads/2025/05/CyCon_2025_The-Proceedings-of-the-17th-International-Conference-on-Cyber-Conflict.pdf)
 
 CCDCOE            |  EMBA reference
