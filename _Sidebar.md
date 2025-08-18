@@ -40,5 +40,6 @@
   - **[Code quality](Development#code-quality)**
   - **[Rebuilding system-emulator environment](Rebuilding-system-emulator-environment)**
 - **[Sponsoring EMBA](https://github.com/sponsors/e-m-b-a)**
+- **[EMBA Merchandise](https://emba-firmware-analyzer.myspreadshop.de/)**
 - **[FAQ](FAQ)**
 - **[EMBArk enterprise environment](https://github.com/e-m-b-a/embark)**
