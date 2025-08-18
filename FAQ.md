@@ -105,3 +105,4 @@ A: Thank you for your interest in supporting *EMBA*. There are so many possibili
 * If you are no coder at all you could check the documentation. There is always room for improvement.
 * Additionally, we have an issue regarding the textblocks used in the reporter (see [here](https://github.com/e-m-b-a/emba/issues/216))
 * Finally, you can support *EMBA* as *Sponsor* [here](https://github.com/sponsors/e-m-b-a) or you can buy us some beer [here](https://www.buymeacoffee.com/securefirmware)
+* Finally, finally we have a merch store [here](https://emba-firmware-analyzer.myspreadshop.de/)
