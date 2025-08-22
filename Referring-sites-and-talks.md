@@ -1,5 +1,10 @@
 ## 2025
 
+
+* An In-Depth Study of Smart Building Systems: Firmware Analysis and Device Emulation - [Paper](https://webthesis.biblio.polito.it/secure/36421/1/tesi.pdf)
+
+***
+
 * Journey with EMBA: A Hardware Hacker's Perspective - [LinkedIn](https://www.linkedin.com/pulse/journey-emba-hardware-hackers-perspective-mr-iot--ug0gc/)
 
 _"Firmware analysis is both an art and a science. EMBA respects both sides; it has the technical depth for seasoned researchers and the automation to save time when quick answers are needed."_
