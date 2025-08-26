@@ -1,4 +1,4 @@
-The following EMBA book is based on auto generated documentation from [code2tutorial](https://code2tutorial.com/). The linked documents are reviewed and adjusted. Nevertheless, code2tutorial did the main job. Great work!
+The following EMBA book is based on auto generated documentation from [code2tutorial](https://code2tutorial.com/). The linked documents are reviewed and adjusted. Code2tutorial did the main job. Great work!
 
 ![image](https://github.com/user-attachments/assets/478a85a6-f27e-4d0a-8d67-c0118a595a5c)
 
