@@ -152,6 +152,14 @@ sequenceDiagram
 
     *   **Unblob Extractor (`P55_unblob_extractor.sh`)**: This is a powerful, generic extraction module that acts as EMBA's primary "go-to" tool. If other specialized extractors don't apply or fail, `unblob` is often used as a robust fallback. It can identify and extract various embedded formats.
 
+        Beside `unblob` EMBA also uses `binwalk` as the second generic firmware extraction framework:
+
+        | Unpacker Tool | What it Does Best                                      | Analogy                                        |
+        | :------------ | :----------------------------------------------------- | :--------------------------------------------- |
+        | **Binwalk**   | Identifies and extracts embedded files and filesystems within a firmware. Great for finding hidden structures and recursing. |         A multi-tool with many specialized openers.     |
+        | **Unblob**    | A powerful, modern binary blob extractor designed to handle many complex and custom formats automatically. | An advanced robot that intelligently disassembles complex devices. |
+
+
         ```bash
         # From modules/P55_unblob_extractor.sh (simplified)
         unblobber() {
@@ -182,6 +190,7 @@ Here's a table summarizing some of the common firmware types EMBA can extract an
 | Firmware Type             | Key Detection Clue                   | Primary Extractor Module   | Core Tool/Method |
 | :------------------------ | :----------------------------------- | :------------------------- | :--------------- |
 | Generic Binary Firmware   | Any binary blob                      | `P55_unblob_extractor.sh`  | `unblob`         |
+| Generic Binary Firmware   | Any binary blob                      | `P50_binwalk_extractor.sh`  | `binwalk v3`         |
 | Linux `extX` Filesystem   | `file` output contains "extX"        | `P14_ext_mounter.sh`       | `mount`          |
 | VMware VMDK Image         | `file` output contains "VMware"      | `P10_vmdk_extractor.sh`    | `guestmount`, `7z`|
 | UEFI/BIOS Firmware        | Strings like "UEFI", "BIOS"          | `P35_UEFI_extractor.sh`    | `UEFITool`, `uefi-firmware-parser`|
