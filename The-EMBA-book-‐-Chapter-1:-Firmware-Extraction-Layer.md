@@ -200,6 +200,36 @@ sequenceDiagram
 
     *   **Deep Extractor (`P60_deep_extractor.sh`)**: This module is the "last resort" and tries *multiple rounds* of extraction on *every* file found so far. It ensures that even deeply nested or unusually packed components are uncovered.
 
+        EMBA doesn't stop at one layer. It performs **deep extraction** (`P60_deep_extractor.sh`) by repeatedly scanning and extracting files found within the firmware. If a new archive or compressed file is found *inside* an already extracted layer, EMBA will try to unpack that as well. This is how it handles the "Matryoshka doll" effect.
+
+        Additionally, firmware often contains common package formats like Debian packages (`.deb`), Android packages (`.apk`), or OpenWrt packages (`.ipk`). The `P65_package_extractor.sh` module specifically identifies and extracts these, adding their contents to the overall extracted filesystem.
+
+        For instance, here's a simplified look at how `P65_package_extractor.sh` might handle a Debian package:
+
+        ```bash
+        # Simplified from modules/P65_package_extractor.sh
+        deb_extractor() {
+          local lDEB_ARCHIVES_ARR=() # List of .deb files found
+
+          print_output "[*] Identifying Debian archives..."
+          # Finds all .deb files in the extracted firmware
+          mapfile -t lDEB_ARCHIVES_ARR < <(find "${FIRMWARE_PATH_CP}" -name "*.deb")
+
+          if [[ "${#lDEB_ARCHIVES_ARR[@]}" -gt 0 ]]; then
+            print_output "[*] Found ${#lDEB_ARCHIVES_ARR[@]} Debian archives - extracting them..."
+            for lDEB in "${lDEB_ARCHIVES_ARR[@]}"; do
+              local lR_PATH="${FIRMWARE_PATH_CP}" # Extract to the main firmware directory
+              print_output "[*] Extracting $(basename "${lDEB}") to ${lR_PATH}"
+              # Uses dpkg-deb to extract the package contents
+              dpkg-deb --extract "${lDEB}" "${lR_PATH}" || true
+            done
+          fi
+        }
+        ```
+
+        This snippet shows how EMBA specifically targets common package types to ensure every possible layer is uncovered.
+
+
 3.  **Post-Extraction Organization and Analysis**: After the initial extraction, EMBA isn't done. It then:
     *   **Fixes permissions and symlinks**: Firmware images often lose file permissions or have broken symbolic links after extraction. Helper scripts like `helpers/fix_bins_lnk_emulation.sh` fix these issues, making the extracted files more usable for later analysis.
     *   **Identifies root directories**: EMBA tries to figure out where the "main" part of the Linux filesystem is within the extracted data using `helpers/helpers_emba_prepare.sh`. This is crucial for navigating the extracted firmware efficiently.
