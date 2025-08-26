@@ -174,6 +174,30 @@ sequenceDiagram
         ```
         The `unblob` tool attempts to find and extract many different types of nested files within a firmware image. The `-k` flag tells it to keep going even if it encounters errors, ensuring a thorough extraction.
 
+    *   **Binwalk Extractor (`P50_binwalk_extractor.sh`)**:
+
+        The `binwalker_matryoshka` function (from `helpers/helpers_emba_extractors.sh`) wraps the `binwalk` command:
+
+        ```bash
+        # Simplified from helpers/helpers_emba_extractors.sh
+        binwalker_matryoshka() {
+          local lFIRMWARE_PATH="${1:-}"       # Path to the firmware file
+          local lOUTPUT_DIR_BINWALK="${2:-}" # Directory for extracted files
+
+          print_output "[*] Extracting firmware with binwalk..."
+
+          # This is the core binwalk command:
+          "${BINWALK_BIN[@]}" -v -e -c -M -d "${lOUTPUT_DIR_BINWALK}" "${lFIRMWARE_PATH}"
+          # -e: Extracts all files
+          # -c: Carves known file types (e.g., JPEGs)
+          # -M: Enables "Matryoshka" mode for recursive extraction
+          # -d: Specifies the output directory
+          # ... more options and error handling ...
+        }
+        ```
+
+        This command tells `binwalk` to go deep (`-M` for Matryoshka mode) and extract everything it finds (`-e`).
+
     *   **Deep Extractor (`P60_deep_extractor.sh`)**: This module is the "last resort" and tries *multiple rounds* of extraction on *every* file found so far. It ensures that even deeply nested or unusually packed components are uncovered.
 
 3.  **Post-Extraction Organization and Analysis**: After the initial extraction, EMBA isn't done. It then:
