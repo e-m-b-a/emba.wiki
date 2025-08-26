@@ -1,6 +1,6 @@
 The following docs are based on the auto generator from [code2tutorial](https://code2tutorial.com/).
 
-<img width="1026" height="362" alt="image" src="https://github.com/user-attachments/assets/478a85a6-f27e-4d0a-8d67-c0118a595a5c" />
+![image](https://github.com/user-attachments/assets/478a85a6-f27e-4d0a-8d67-c0118a595a5c)
 
 EMBA (Embedded Linux Analyzer) is a **comprehensive toolkit for automated firmware security analysis**. It acts as a *central orchestrator*, intelligently guiding the process from start to finish. First, it **extracts** all files from the firmware, then employs both *static analysis* (examining code without execution) and *dynamic emulation* (running parts of the firmware in a safe virtual environment) to uncover vulnerabilities. All findings are meticulously gathered and compiled into a detailed *Software Bill of Materials (SBOM) and vulnerability report*, while the system itself is continuously updated and maintained to ensure its reliability and effectiveness.
 
