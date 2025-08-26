@@ -5,7 +5,7 @@
   - **[Your Feedback](User-feedback)**
   - **[Star history](Github-star-history)**
 - **[The EMBA book](Overview)**
-  - **[Chapter-1:-Firmware-Extraction-Layer](The-EMBA-book-%E2%80%90-Chapter-1:-Firmware-Extraction-Layer)**
+  - **[Chapter-1:-Firmware-Extraction-Layer](The-EMBA-book-Chapter-1:-Firmware-Extraction-Layer)**
 - **[Feature overview](Feature-overview)**
   - **[OS-Support](OS-support)**
   - **[SBOM support](SBOM-environment)**
