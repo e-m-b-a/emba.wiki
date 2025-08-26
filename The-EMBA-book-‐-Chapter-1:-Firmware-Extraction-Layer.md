@@ -25,7 +25,7 @@ You, as the user, don't need to be a digital locksmith to use EMBA. You simply p
 To start an analysis with EMBA, you would typically run a command like this:
 
 ```bash
-./emba -f my_router_firmware.bin
+./emba -f my_router_firmware.bin -l ~/your_log_directory
 ```
 
 When you run this command, EMBA automatically activates its Firmware Extraction Layer. It will begin by inspecting `my_router_firmware.bin`, identifying its type, and then using the most suitable tools to extract its contents. You'll see output on your screen describing what EMBA finds, such as:
