@@ -6,6 +6,7 @@
   - **[Star history](Github-star-history)**
 - **[The EMBA book](The-EMBA-book-%E2%80%90-Overview)**
   - **[Chapter-1:-Firmware-Extraction-Layer](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-1:-Firmware-Extraction-Layer)**
+  - **[Chapter-2:-Analysis Core](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-2:-Analysis-Core)**
 - **[Feature overview](Feature-overview)**
   - **[OS-Support](OS-support)**
   - **[SBOM support](SBOM-environment)**
