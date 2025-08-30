@@ -1,4 +1,4 @@
-## User-Mode Emulation: Running Programs in Isolation
+# Chapter 3: User-Mode Emulation: Running Programs in Isolation
 
 User-mode emulation, enabled with the `-E` flag, is different. Instead of booting a whole operating system, it focuses on running **individual executable programs** from the firmware using `qemu-user-static`. This is faster and uses fewer resources, making it ideal for quickly checking many binaries.
 
