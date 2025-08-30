@@ -240,13 +240,14 @@ sequenceDiagram
 
         This snippet shows how EMBA specifically targets common package types to ensure every possible layer is uncovered.
 
-
 3.  **Post-Extraction Organization and Analysis**: After the initial extraction, EMBA isn't done. It then:
     *   **Fixes permissions and symlinks**: Firmware images often lose file permissions or have broken symbolic links after extraction. Helper scripts like `helpers/fix_bins_lnk_emulation.sh` fix these issues, making the extracted files more usable for later analysis.
     *   **Identifies root directories**: EMBA tries to figure out where the "main" part of the Linux filesystem is within the extracted data using `helpers/helpers_emba_prepare.sh`. This is crucial for navigating the extracted firmware efficiently.
     *   **Analyzes architectures**: It scans the extracted executable files to determine their CPU architecture (e.g., ARM, MIPS, x86) and endianness (how data is stored in memory). This information is vital for later steps like emulation.
 
 The Firmware Extraction Layer is designed to be comprehensive, ensuring that EMBA gets the most complete view possible of the device's internal software.
+
+This entire process is automated. You feed EMBA a firmware file, and it automatically applies its "unpacker" team to get it ready for analysis.
 
 ### Common Firmware Types and Extractors
 
