@@ -205,6 +205,31 @@ check_binary_functions() {
 ```
 This snippet shows how `objdump -d` is used to get the assembly code of a binary, and then `grep` searches for call instructions to specific vulnerable functions. EMBA will log how many times each function is used, helping analysts prioritize their review.
 
+#### 6. Deeper C/C++ Code Analysis (`S16_ghidra_decompile_checks.sh`):
+    Sometimes, just looking for function calls isn't enough. For deeper analysis, EMBA can decompile binaries back into human-readable source code using **Ghidra**. This "source code" is an approximation of the original code, but it's good enough for more sophisticated checks. EMBA then uses **Semgrep**, a powerful code analysis tool, to scan this decompiled code for complex vulnerability patterns.
+
+    ```bash
+    # Simplified from modules/S16_ghidra_decompile_checks.sh (ghidra_analyzer function)
+    ghidra_analyzer() {
+      local lBINARY="${1:-}" # Path to the binary file
+
+      print_output "[*] Extracting decompiled code with Ghidra"
+      # Run Ghidra to decompile the binary and extract source code
+      timeout --preserve-status --signal SIGINT "${lGHIDRA_TIMEOUT}" \
+        "${GHIDRA_PATH}"/support/analyzeHeadless "${LOG_PATH_MODULE}" \
+        "ghidra_${lNAME}" -import "${lBINARY}" -scriptPath "${EXT_DIR}"/ghidra_scripts -postScript Haruspex || true
+
+      if [[ -d /tmp/haruspex_"${lNAME}" ]]; then
+        print_output "[*] Semgrep analysis on decompiled code from binary ${ORANGE}${lNAME}${NC}"
+        # Run Semgrep on the decompiled source code with specific rules
+        semgrep --json --config "${EXT_DIR}"/semgrep-rules-0xdea /tmp/haruspex_"${lNAME}"/* >> "${lSEMGREPLOG}" || true
+        # ... (process Semgrep results and log findings)
+      fi
+    }
+    ```
+
+    This process is more resource-intensive but can uncover vulnerabilities that simpler string searches might miss.
+
 #### 6. Analyzing Configuration Files (`S36_lighttpd.sh`)
 
 EMBA also examines configuration files for common services like web servers (`lighttpd.conf`). It looks for insecure settings that might expose the device.
