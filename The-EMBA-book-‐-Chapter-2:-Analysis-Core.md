@@ -299,6 +299,6 @@ EMBA has many static analysis modules, each with a specific focus. Here's a tabl
 
 ### Conclusion
 
-The Static Analysis Core is a powerhouse of non-intrusive investigation. By systematically examining every piece of extracted firmware data, it identifies a wide array of potential security weaknesses, from outdated software to hardcoded secrets and insecure configurations. This crucial step provides a comprehensive security overview without ever putting the actual device at risk.
+The Static Analysis Suite is EMBA's comprehensive "X-ray vision" and the powerhouse of non-intrusive investigation of firmware. By meticulously examining extracted files without ever executing them, it efficiently identifies outdated software, checks for binary security protections, pinpoints weak coding practices in various languages, and uncovers hidden secrets. This crucial phase provides a foundational understanding of the firmware's security posture before any dynamic testing even begins.
 
 Now that we understand how EMBA thoroughly examines firmware *without* running it, our next step is to explore how it analyzes behavior *by* running the firmware in a safe, controlled environment. This is where the powerful techniques of [Dynamic Analysis & Emulation](03_dynamic_analysis___emulation_.md) come into play.
