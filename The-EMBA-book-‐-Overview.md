@@ -8,3 +8,4 @@ EMBA (Embedded Linux Analyzer) is a **comprehensive toolkit for automated firmwa
 * [The EMBA book ‐ Chapter 1: Firmware Extraction Layer](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-1:-Firmware-Extraction-Layer)
 * [The EMBA book ‐ Chapter 2: The Analysis Core](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-2:-Analysis-Core)
 * [The EMBA book ‐ Chapter 3: Dynamic analysis (User-Mode analysis)](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-3:-User-Mode-Emulation)
+* [The EMBA book ‐ Chapter 4: SBOM and vulnerability aggregation](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-4:-SBOM-and-vulnerability-aggregation)
