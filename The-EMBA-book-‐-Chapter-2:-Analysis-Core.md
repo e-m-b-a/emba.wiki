@@ -208,9 +208,9 @@ This snippet shows how `objdump -d` is used to get the assembly code of a binary
 #### 6. Deeper C/C++ Code Analysis (`S16_ghidra_decompile_checks.sh`):
 Sometimes, just looking for function calls isn't enough. For deeper analysis, EMBA can decompile binaries back into human-readable source code using **Ghidra**. This "source code" is an approximation of the original code, but it's good enough for more sophisticated checks. EMBA then uses **Semgrep**, a powerful code analysis tool, to scan this decompiled code for complex vulnerability patterns.
 
-    ```bash
-    # Simplified from modules/S16_ghidra_decompile_checks.sh (ghidra_analyzer function)
-    ghidra_analyzer() {
+```bash
+# Simplified from modules/S16_ghidra_decompile_checks.sh (ghidra_analyzer function)
+ghidra_analyzer() {
       local lBINARY="${1:-}" # Path to the binary file
 
       print_output "[*] Extracting decompiled code with Ghidra"
@@ -225,10 +225,10 @@ Sometimes, just looking for function calls isn't enough. For deeper analysis, EM
         semgrep --json --config "${EXT_DIR}"/semgrep-rules-0xdea /tmp/haruspex_"${lNAME}"/* >> "${lSEMGREPLOG}" || true
         # ... (process Semgrep results and log findings)
       fi
-    }
-    ```
+}
+```
 
-    This process is more resource-intensive but can uncover vulnerabilities that simpler string searches might miss.
+This process is more resource-intensive but can uncover vulnerabilities that simpler string searches might miss.
 
 #### 7. Analyzing Configuration Files (`S36_lighttpd.sh`)
 
