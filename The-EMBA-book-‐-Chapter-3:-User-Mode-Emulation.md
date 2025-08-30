@@ -81,7 +81,7 @@ The `modules/S115_usermode_emulator.sh` module is responsible for orchestrating 
     ```
     This loop automatically tries to "heal" the emulated filesystem by providing missing files that programs need to run successfully.
 
-*   **`emulate_binary()`**: This is the core function that executes each identified binary with QEMU, trying different command-line parameters (like `-v`, `--help`) to get version information or other useful output.
+*   **`emulate_binary()`**: This is the core function that executes each identified binary with QEMU, trying different command-line parameters (like `-v`, `--help`) and log the complete output of the running binary to finally get needed version details.
 
     ```bash
     # Snippet from S115_usermode_emulator.sh (simplified)
