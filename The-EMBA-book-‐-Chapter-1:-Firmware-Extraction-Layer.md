@@ -22,6 +22,17 @@ The "things inside" the firmware image are often:
 
 You, as the user, don't need to be a digital locksmith to use EMBA. You simply point EMBA to your firmware file, and it intelligently handles the extraction process.
 
+#### EMBA's Unpacking Strategy: Detect, Then Extract
+
+EMBA doesn't just try one tool. It has a strategy that involves:
+
+1.  **Initial Identification (Pre-checking)**: First, it tries to identify the type of firmware file. Is it a standard archive? A disk image? Something proprietary?
+2.  **Specialized Extraction**: If it identifies a known type, it uses a specific, best-suited tool to unpack it.
+3.  **General-Purpose Extraction**: If one of the specialized modules don't work or only partially succeed, EMBA uses powerful general-purpose unpackers like `unblob` or `binwalk` to try and extract whatever they can.
+4.  **Deep Extraction (Recursive Unpacking)**: Some firmware packages are like "Matryoshka dolls" – a package inside a package, inside another package! If a Linux root filesystem isn't immediately found, EMBA will recursively try to extract files found within the first layer, then files from the second layer, and so on, until it finds a root filesystem or runs out of options.
+
+Let's see how this works in practice.
+
 To start an analysis with EMBA, you would typically run a command like this:
 
 ```bash
