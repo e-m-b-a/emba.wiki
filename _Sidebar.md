@@ -8,7 +8,7 @@
   - **[Chapter-1:-Firmware-Extraction-Layer](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-1:-Firmware-Extraction-Layer)**
   - **[Chapter-2:-Static Analysis Core](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-2:-Analysis-Core)**
   - **[Chapter-3:-Dynamic Analysis (user-mode emulation)](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-3:-User-Mode-Emulation)**
-  - **[Chapter-4:-SBOM and vulnerability aggregation](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-4:-SBOM-and-vulnerability-aggregation)**
+  - **[Chapter-5:-SBOM and vulnerability aggregation](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-5:-SBOM-and-vulnerability-aggregation)**
 - **[Feature overview](Feature-overview)**
   - **[OS-Support](OS-support)**
   - **[SBOM support](SBOM-environment)**
