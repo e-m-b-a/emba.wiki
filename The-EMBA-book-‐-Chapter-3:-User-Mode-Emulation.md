@@ -6,7 +6,7 @@ User-mode emulation, enabled with the `-E` flag, is different. Instead of bootin
 
 1.  **Environment Setup:** EMBA creates a temporary, isolated environment (a `chroot` or `jchroot` jail) containing the target binary and its necessary libraries.
 2.  **Emulator Injection:** The appropriate `qemu-*-static` binary (e.g., `qemu-arm-static` for ARM binaries) is copied into this isolated environment.
-3.  **Execution:** Each firmware binary is then executed within this environment, often with various parameters (like `--version`, `-h`, etc.) to see its output.
+3.  **Execution:** Each firmware binary is then executed within this environment, with various parameters (like `--version`, `-h`, etc.) to see its output.
 4.  **Error Analysis (`strace`):** If a binary fails to run, EMBA can re-run it with `strace` (a tool that logs system calls). This helps identify if the binary is looking for missing files or configurations, which EMBA can then try to "fix" by copying those files into the emulation environment. This is critical for making more binaries executable.
 5.  **Output Capture:** All output from the emulated binaries is captured and saved for later analysis (like extracting version numbers).
 
