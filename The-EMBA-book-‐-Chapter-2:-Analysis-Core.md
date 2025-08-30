@@ -16,7 +16,7 @@ EMBA's Static Analysis Core is a collection of many specialized "detectives," ea
 
 ### What Does EMBA's Static Analysis Core Look For?
 
-Once the [Firmware Extraction Layer](01_firmware_extraction_layer_.md) has done its job, the Static Analysis Core begins its detailed inspection. Here are some of the key types of "clues" it hunts for:
+Once the [Firmware Extraction Layer](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-1:-Firmware-Extraction-Layer) has done its job, the Static Analysis Core begins its detailed inspection. Here are some of the key types of "clues" it hunts for:
 
 1.  **Outdated Software Versions**: Devices often use open-source software like web servers (e.g., Lighttpd), BusyBox (a common toolkit for embedded Linux), or the Linux kernel itself. EMBA identifies these components and their versions. Why is this important? Because older versions might have **known vulnerabilities** that attackers could exploit.
 2.  **Hardcoded Secrets**: Sometimes, developers accidentally embed sensitive information directly into the firmware's code or configuration files. This could be passwords, API keys, cryptographic keys, or other confidential data. EMBA searches for patterns that indicate such "hardcoded secrets."
