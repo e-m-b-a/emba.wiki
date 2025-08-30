@@ -211,20 +211,20 @@ Sometimes, just looking for function calls isn't enough. For deeper analysis, EM
 ```bash
 # Simplified from modules/S16_ghidra_decompile_checks.sh (ghidra_analyzer function)
 ghidra_analyzer() {
-      local lBINARY="${1:-}" # Path to the binary file
+  local lBINARY="${1:-}" # Path to the binary file
 
-      print_output "[*] Extracting decompiled code with Ghidra"
-      # Run Ghidra to decompile the binary and extract source code
-      timeout --preserve-status --signal SIGINT "${lGHIDRA_TIMEOUT}" \
-        "${GHIDRA_PATH}"/support/analyzeHeadless "${LOG_PATH_MODULE}" \
-        "ghidra_${lNAME}" -import "${lBINARY}" -scriptPath "${EXT_DIR}"/ghidra_scripts -postScript Haruspex || true
+  print_output "[*] Extracting decompiled code with Ghidra"
+  # Run Ghidra to decompile the binary and extract source code
+  timeout --preserve-status --signal SIGINT "${lGHIDRA_TIMEOUT}" \
+    "${GHIDRA_PATH}"/support/analyzeHeadless "${LOG_PATH_MODULE}" \
+    "ghidra_${lNAME}" -import "${lBINARY}" -scriptPath "${EXT_DIR}"/ghidra_scripts -postScript Haruspex || true
 
-      if [[ -d /tmp/haruspex_"${lNAME}" ]]; then
-        print_output "[*] Semgrep analysis on decompiled code from binary ${ORANGE}${lNAME}${NC}"
-        # Run Semgrep on the decompiled source code with specific rules
-        semgrep --json --config "${EXT_DIR}"/semgrep-rules-0xdea /tmp/haruspex_"${lNAME}"/* >> "${lSEMGREPLOG}" || true
-        # ... (process Semgrep results and log findings)
-      fi
+  if [[ -d /tmp/haruspex_"${lNAME}" ]]; then
+    print_output "[*] Semgrep analysis on decompiled code from binary ${ORANGE}${lNAME}${NC}"
+    # Run Semgrep on the decompiled source code with specific rules
+    semgrep --json --config "${EXT_DIR}"/semgrep-rules-0xdea /tmp/haruspex_"${lNAME}"/* >> "${lSEMGREPLOG}" || true
+    # ... (process Semgrep results and log findings)
+  fi
 }
 ```
 
