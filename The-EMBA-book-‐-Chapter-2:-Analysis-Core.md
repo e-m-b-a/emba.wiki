@@ -157,7 +157,7 @@ check_weak_permissions() {
 ```
 The `find` command with the `-perm` option is very powerful for this. `-o+w` means "writable by others," and `-4000` means "setuid bit set." These findings are critical as they indicate potential pathways for an attacker to gain control or escalate privileges on the device.
 
-#### 4. Binary Hardening Checks (Module `S12_binary_protection.sh`)
+#### 4. Binary Hardening Checks (`S12_binary_protection.sh`)
 
 This module uses a tool called `checksec` to determine if a compiled binary has certain security protections enabled. These protections help prevent common attacks like buffer overflows or code injection.
 
