@@ -157,7 +157,37 @@ check_weak_permissions() {
 ```
 The `find` command with the `-perm` option is very powerful for this. `-o+w` means "writable by others," and `-4000` means "setuid bit set." These findings are critical as they indicate potential pathways for an attacker to gain control or escalate privileges on the device.
 
-#### 4. Detecting Weak Code Patterns (`S13_weak_func_check.sh`)
+#### 4. Binary Hardening Checks (Module `S12_binary_protection.sh`)
+
+This module uses a tool called `checksec` to determine if a compiled binary has certain security protections enabled. These protections help prevent common attacks like buffer overflows or code injection.
+
+| Protection | Description                                        | Good / Bad |
+| :--------- | :------------------------------------------------- | :--------- |
+| **RELRO**  | Helps protect against overwriting sensitive data.    | Full / No  |
+| **Canary** | Detects stack buffer overflows.                    | Found / No |
+| **NX**     | Prevents execution of code from data segments.     | Enabled / Disabled |
+| **PIE**    | Makes program memory layout random, harder to attack. | Enabled / No |
+
+Here's how `checksec` is used:
+
+```bash
+# Simplified from modules/S12_binary_protection.sh (binary_protection_threader function)
+binary_protection_threader() {
+  local lBINARY="${1:-}" # Path to the binary file
+
+  # Run checksec tool on the binary and get CSV output
+  local lCSV_BIN_OUT=$("${EXT_DIR}"/checksec --format=csv --file="${lBINARY}")
+
+  # Log the results
+  echo "${lCSV_BIN_OUT//,/\;}" >> "${lCSV_LOG}"
+  # ... (rest of the function for displaying colored output)
+}
+```
+
+EMBA calls `checksec` for each executable file and logs whether security features like RELRO, Canary, NX, and PIE are enabled. "Full RELRO" and "PIE enabled" are generally good signs!
+
+
+#### 5. Detecting Weak Code Patterns (`S13_weak_func_check.sh`)
 
 This module dives into the compiled executable files (like `.elf` binaries) to see if they use certain "dangerous" C/C++ functions, such as `strcpy`, `system`, or `sprintf`, which are often associated with buffer overflows or command injection vulnerabilities if not handled correctly.
 
@@ -175,7 +205,7 @@ check_binary_functions() {
 ```
 This snippet shows how `objdump -d` is used to get the assembly code of a binary, and then `grep` searches for call instructions to specific vulnerable functions. EMBA will log how many times each function is used, helping analysts prioritize their review.
 
-#### 5. Analyzing Configuration Files (`S36_lighttpd.sh`)
+#### 6. Analyzing Configuration Files (`S36_lighttpd.sh`)
 
 EMBA also examines configuration files for common services like web servers (`lighttpd.conf`). It looks for insecure settings that might expose the device.
 
