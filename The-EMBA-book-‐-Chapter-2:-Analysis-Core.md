@@ -30,7 +30,7 @@ Once the [Firmware Extraction Layer](01_firmware_extraction_layer_.md) has done 
 As a user, you don't need to manually tell EMBA which static analysis checks to run. Once you provide a firmware file, the process is largely automatic after extraction:
 
 ```bash
-./emba -f my_router_firmware.bin
+./emba -f my_router_firmware.bin -l ~/your_log_directory
 ```
 
 After the extraction phase, EMBA seamlessly transitions into static analysis. You'll see various modules running, each contributing to the overall security picture. The output will gradually reveal findings, like:
