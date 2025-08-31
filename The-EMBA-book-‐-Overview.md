@@ -10,4 +10,4 @@ EMBA (Embedded Linux Analyzer) is a **comprehensive toolkit for automated firmwa
 * [The EMBA book ‐ Chapter 3: Dynamic analysis (User-Mode analysis)](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-3:-User-Mode-Emulation)
 * [The EMBA book ‐ Chapter 4: Booting up the system via System emulation](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-4:-System-Emulation)
 * [The EMBA book ‐ Chapter 5: SBOM and vulnerability aggregation](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-5:-SBOM-and-vulnerability-aggregation)
-* [The EMBA book ‐ Chapter 6: Reporting & User Experience](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-6:-Reporting-User-Experience)
+* [The EMBA book ‐ Chapter 6: Reporting & User Experience](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-6:-Reporting-and-User-Experience)
