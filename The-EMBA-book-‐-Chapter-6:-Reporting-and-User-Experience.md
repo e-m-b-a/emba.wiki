@@ -1,6 +1,6 @@
 # Chapter 6: Reporting & User Experience
 
-Welcome back, firmware detectives! In [Chapter 6: SBOM & Vulnerability Aggregation](06_sbom___vulnerability_aggregation_.md), you learned how EMBA meticulously builds a "nutrition label" (SBOM) for your firmware and identifies known "recall notices" (vulnerabilities). By now, EMBA has dug deep into your firmware: it has extracted all the files, meticulously checked their code and configurations, and even observed some parts behaving in a controlled environment. You've gathered a tremendous amount of raw data!
+Welcome back, firmware detectives! By now, EMBA has dug deep into your firmware: it has extracted all the files, meticulously checked their code and configurations, and even observed some parts behaving in a controlled environment. You've gathered a tremendous amount of raw data!
 
 But what do you do with this mountain of information? How do you answer critical questions like: "What are the most important security findings?" or "Where exactly are these issues located?" You wouldn't just dump a pile of raw notes on a stakeholder.
 
