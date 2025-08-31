@@ -273,5 +273,5 @@ Here's a table summarizing some of the common firmware types EMBA can extract an
 
 The Firmware Extraction Layer is the foundational step in EMBA's analysis. By automatically and intelligently dissecting complex firmware images, EMBA transforms a raw, often unusable binary blob into a well-organized collection of files and directories. This allows the subsequent analysis phases to work on meaningful data, uncovering vulnerabilities and providing detailed insights.
 
-Now that EMBA has successfully extracted and organized the firmware's components, the next step is to examine their contents in detail without running them. This is where the [Analysis Core](The-EMBA-book-‐-Chapter-2:-Analysis-Core) comes into play.
+Now that EMBA has successfully extracted and organized the firmware's components, the next step is to examine their contents in detail without running them. This is where the [Analysis Core](The-EMBA-book-‐-Chapter-2:-Analysis-Core.md) comes into play.
 
