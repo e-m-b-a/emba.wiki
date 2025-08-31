@@ -5,12 +5,12 @@
   - **[Your Feedback](User-feedback)**
   - **[Star history](Github-star-history)**
 - **[The EMBA book](The-EMBA-book-%E2%80%90-Overview)**
-  - **[Chapter-1: Firmware Extraction Layer](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-1:-Firmware-Extraction-Layer)**
-  - **[Chapter-2: Static Analysis Core](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-2:-Analysis-Core)**
-  - **[Chapter-3: Dynamic Analysis via user-mode emulation](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-3:-User-Mode-Emulation)**
-  - **[Chapter-4: System Emulation](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-4:-System-Emulation)**
-  - **[Chapter-5: SBOM and vulnerability aggregation](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-5:-SBOM-and-vulnerability-aggregation)**
-  - **[Chapter-6: Reporting and User Experience](https://github.com/e-m-b-a/emba/wiki/The-EMBA-book-%E2%80%90-Chapter-6:-Reporting-and-User-Experience)**
+  - **[Chapter-1: Firmware Extraction Layer](The-EMBA-book-%E2%80%90-Chapter-1:-Firmware-Extraction-Layer)**
+  - **[Chapter-2: Static Analysis Core](The-EMBA-book-%E2%80%90-Chapter-2:-Analysis-Core)**
+  - **[Chapter-3: Dynamic Analysis via user-mode emulation](The-EMBA-book-%E2%80%90-Chapter-3:-User-Mode-Emulation)**
+  - **[Chapter-4: System Emulation](The-EMBA-book-%E2%80%90-Chapter-4:-System-Emulation)**
+  - **[Chapter-5: SBOM and vulnerability aggregation](The-EMBA-book-%E2%80%90-Chapter-5:-SBOM-and-vulnerability-aggregation)**
+  - **[Chapter-6: Reporting and User Experience](The-EMBA-book-%E2%80%90-Chapter-6:-Reporting-and-User-Experience)**
 - **[Feature overview](Feature-overview)**
   - **[OS-Support](OS-support)**
   - **[SBOM support](SBOM-environment)**
