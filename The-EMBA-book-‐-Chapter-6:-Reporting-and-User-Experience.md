@@ -39,13 +39,7 @@ For important events, such as the completion of a long analysis, EMBA can send y
 
 ## How to Use It: Mostly Automatic!
 
-The best part about EMBA's reporting and user experience features is that **they work automatically** with very little input from you!
-
-When you run EMBA using your familiar command:
-
-```bash
-./emba -f your_firmware.bin
-```
+The best part about EMBA's reporting and user experience features is that **they work automatically** on most firmware analysis scans!
 
 EMBA will automatically:
 *   **Generate the HTML report:** Once the analysis is complete, a comprehensive HTML report will be created. You can find it in your log directory, typically at `logs/<firmware_name>/html_report/index.html`. Just open this file in your web browser!
