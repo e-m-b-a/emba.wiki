@@ -1,4 +1,4 @@
-# Chapter 3: Dynamic Analysis & Emulation
+# Chapter 4: System Emulation & Dynamic Analysis
 
 In our previous chapters, we first saw how EMBA acts like a digital detective, **extracting** all the hidden parts from a firmware image ([Firmware Extraction Layer](01_firmware_extraction_layer_.md)). Then, we learned how it meticulously **scrutinizes** these extracted files without running them, a process called [Static Analysis Core](02_static_analysis_core_.md). Static analysis is powerful for finding issues in the code itself, like hardcoded passwords or outdated software versions.
 
