@@ -150,30 +150,6 @@ This `add_link_tags` function uses similar `sed` commands to identify URLs and C
 
 Finally, the `generate_report_file` function (also in `helpers_emba_html_generator.sh`) orchestrates the overall process, combining a base HTML template with the processed log content and ensuring all links and styles are correctly applied.
 
-### Report Generation Workflow
-
-Here’s a simplified sequence of how the HTML report is generated:
-
-```mermaid
-sequenceDiagram
-    participant EMBAMain
-    participant AnalysisLogs
-    participant F50Aggregator
-    participant HTMLGenerator
-    participant User
-
-    EMBAMain->>F50Aggregator: "Analysis complete! Generate final report."
-    F50Aggregator->>AnalysisLogs: Reads all raw logs (text, CSV, JSON)
-    AnalysisLogs-->>F50Aggregator: Sends gathered data
-    F50Aggregator->>F50Aggregator: Organizes and consolidates data
-    F50Aggregator->>HTMLGenerator: "Here's the consolidated data; make a report!"
-    HTMLGenerator->>HTMLGenerator: Converts text to HTML (colors, links)
-    HTMLGenerator->>AnalysisLogs: Writes `index.html` and other report files
-    AnalysisLogs-->>User: "Report ready at /logs/firmware/html_report/index.html"
-    User->>User: Opens `index.html` in browser
-    User->>HTMLGenerator: Interacts with report (clicks links, views images)
-```
-
 ## Under the Hood: Real-time User Experience
 
 EMBA's user experience goes beyond just the final report. It keeps you engaged during the entire analysis process.
