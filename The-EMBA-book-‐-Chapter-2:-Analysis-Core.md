@@ -1,6 +1,6 @@
 # Chapter 2: Analysis Core
 
-In our first chapter, we learned how EMBA acts like a digital archaeologist, meticulously **extracting** all the hidden layers and components from a firmware image using its [Firmware Extraction Layer](01_firmware_extraction_layer_.md). Now, you have a pile of extracted files: program code, configuration settings, and various data files. But what do you do with them? How do you find out if they contain any hidden dangers?
+In our first chapter, we learned how EMBA acts like a digital archaeologist, meticulously **extracting** all the hidden layers and components from a firmware image using its [Firmware Extraction Layer](The-EMBA-book-‐-Chapter-1%3A-Firmware-Extraction-Layer). Now, you have a pile of extracted files: program code, configuration settings, and various data files. But what do you do with them? How do you find out if they contain any hidden dangers?
 
 This is where EMBA's **Static Analysis Core** comes into play. Imagine you've extracted all the pieces of a mysterious puzzle. You don't want to just blindly assemble it; you first want to carefully examine each piece for clues, markings, or potential flaws without putting it together. The Static Analysis Core does exactly that for your firmware.
 
