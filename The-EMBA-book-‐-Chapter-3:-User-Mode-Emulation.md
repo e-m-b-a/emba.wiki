@@ -97,3 +97,5 @@ The `modules/S115_usermode_emulator.sh` module is responsible for orchestrating 
     This function tries to elicit information from the binary by running it with various common command-line arguments.
 
 The outputs from `S115` (captured logs for each binary) are further processed by **`S116_qemu_version_detection.sh`** to extract version strings, which are finally fed into EMBA's SBOM and vulnerability aggregation engine.
+
+To get a better overview of the emulation capabilities of EMBA proceed with [Chapter 4: Booting up the system via System emulation](The-EMBA-book-‐-Chapter-4%3A-System-Emulation).
