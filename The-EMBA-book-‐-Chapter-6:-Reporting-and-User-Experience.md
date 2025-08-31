@@ -227,5 +227,3 @@ This command sends a notification to your desktop environment, appearing as a sm
 ## Conclusion
 
 EMBA's **Reporting & User Experience** features are the final touch, transforming complex security analysis into clear, actionable intelligence and providing real-time feedback during the process. By automatically generating comprehensive HTML reports and providing a dynamic terminal status bar with desktop notifications, EMBA ensures that whether you're actively monitoring the scan or reviewing the final results, you have all the information you need in a user-friendly format. This abstraction makes your journey as a firmware detective as informative and efficient as possible.
-
-Now that you understand how EMBA performs its analysis and presents its findings, you're ready to explore how the project itself is maintained and how you can contribute. In the next chapter, [Project Maintenance Workflows](08_project_maintenance_workflows_.md), you will learn about the processes that keep EMBA up-to-date, robust, and extensible.
