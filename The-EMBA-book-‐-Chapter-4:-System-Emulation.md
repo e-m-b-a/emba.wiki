@@ -253,3 +253,5 @@ EMBA leverages several modules for its dynamic analysis, each contributing to a 
 ### Conclusion
 
 The Dynamic Analysis & Emulation layer is a critical component of EMBA's comprehensive security assessment. By harnessing the power of QEMU and a suite of specialized tools, EMBA can "bring the firmware to life" in a safe, controlled environment. This allows it to discover vulnerabilities and gather vital information that only manifest during runtime, providing a deeper and more accurate security posture than static analysis alone.
+
+[Chapter 5: SBOM and vulnerability aggregation](The-EMBA-book-‐-Chapter-5%3A-SBOM-and-vulnerability-aggregation) proceeds with building up a SBOM of the collected data.
