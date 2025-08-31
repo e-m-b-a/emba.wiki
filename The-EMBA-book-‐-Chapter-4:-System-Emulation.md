@@ -1,6 +1,6 @@
 # Chapter 4: System Emulation & Dynamic Analysis
 
-In our previous chapters, we first saw how EMBA acts like a digital detective, **extracting** all the hidden parts from a firmware image ([Firmware Extraction Layer](01_firmware_extraction_layer_.md)). Then, we learned how it meticulously **scrutinizes** these extracted files without running them, a process called [Analysis Core](The-EMBA-book-‐-Chapter-2%3A-Analysis-Core). Static analysis is powerful for finding issues in the code itself, like hardcoded passwords or outdated software versions.
+In our previous chapters, we first saw how EMBA acts like a digital detective, **extracting** all the hidden parts from a firmware image ([Firmware Extraction Layer](The-EMBA-book-‐-Chapter-1%3A-Firmware-Extraction-Layer)). Then, we learned how it meticulously **scrutinizes** these extracted files without running them, a process called [Analysis Core](The-EMBA-book-‐-Chapter-2%3A-Analysis-Core). Static analysis is powerful for finding issues in the code itself, like hardcoded passwords or outdated software versions.
 
 But what if a vulnerability only shows up when the device is actually running? Imagine you're looking at a car's blueprint. Static analysis can tell you if a part is missing or if a design flaw exists. But to know if the engine actually starts, if the brakes work, or if it handles well on the road, you need to *drive* it.
 
