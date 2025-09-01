@@ -121,6 +121,8 @@ bin_string_checker() {
 ```
 `generate_strings` creates a file containing all readable text from a program. `bin_string_checker` then uses `grep` to search this text for the specific version patterns defined in the configuration. If a version is found, it's logged and used for further vulnerability checks.
 
+![image](https://github.com/user-attachments/assets/43e16650-8438-480f-83e8-ed175dc56ea0)
+
 #### 2. Finding Hardcoded Secrets (`S107_deep_password_search.sh`)
 
 This module specifically looks for patterns that resemble password hashes or other sensitive credentials in the extracted files. It uses a list of regular expressions to detect these patterns.
