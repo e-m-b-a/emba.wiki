@@ -1,7 +1,18 @@
 ## 2025
 
+* Embedded and IoT Devices Firmware Security - [Article](https://jte.edu.vn/index.php/jte/article/view/1836)
+
+Intro page  |  EMBA reference
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/adae937a-0acf-40b0-86e1-8ea8ab92e932) |  ![image](https://github.com/user-attachments/assets/f5efb9bc-f229-4f79-bee4-f5cfb5661a00)
+
+***
 
 * An In-Depth Study of Smart Building Systems: Firmware Analysis and Device Emulation - [Paper](https://webthesis.biblio.polito.it/secure/36421/1/tesi.pdf)
+
+Intro page  |  EMBA reference
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/33121de6-9864-43f3-9697-b6b6e401d186) | ![image](https://github.com/user-attachments/assets/137d0ecc-4da3-42c6-b2b4-6f7ce5a3613d)
 
 ***
 
