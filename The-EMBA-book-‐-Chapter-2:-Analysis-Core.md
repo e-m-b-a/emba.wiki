@@ -207,6 +207,8 @@ check_binary_functions() {
 ```
 This snippet shows how `objdump -d` is used to get the assembly code of a binary, and then `grep` searches for call instructions to specific vulnerable functions. EMBA will log how many times each function is used, helping analysts prioritize their review.
 
+![image](https://github.com/user-attachments/assets/1a67dfd6-4185-437e-a86e-a20f92993a7a)
+
 #### 6. Deeper C/C++ Code Analysis (`S16_ghidra_decompile_checks.sh`):
 Sometimes, just looking for function calls isn't enough. For deeper analysis, EMBA can decompile binaries back into human-readable source code using **Ghidra**. This "source code" is an approximation of the original code, but it's good enough for more sophisticated checks. EMBA then uses **Semgrep**, a powerful code analysis tool, to scan this decompiled code for complex vulnerability patterns.
 
@@ -229,6 +231,8 @@ ghidra_analyzer() {
   fi
 }
 ```
+
+![image](https://github.com/user-attachments/assets/1b4dd0e2-71a3-4ab4-97ed-70021832904b)
 
 This process is more resource-intensive but can uncover vulnerabilities that simpler string searches might miss.
 
