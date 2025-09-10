@@ -2,7 +2,9 @@
 
 * SANS Supply Chain Cybersecurity Forum 2025 - Unseen and Unsecured: Firmware Attacks Expanding the Enterprise Attack Surface - [YouTube](https://youtu.be/qGaw6Rmd_Pw?si=9J-Npl4Ka2sCYfEh)
 
-![image](https://github.com/user-attachments/assets/ce22979b-5c73-453f-9ef5-b104abd80fba)
+Intro  |  EMBA reference
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/3454d798-1631-42ab-8db8-aeef1c44341a) | ![image](https://github.com/user-attachments/assets/ce22979b-5c73-453f-9ef5-b104abd80fba)
 
 ***
 
