@@ -1,5 +1,11 @@
 ## 2025
 
+* SANS Supply Chain Cybersecurity Forum 2025 - [YouTube](https://youtu.be/qGaw6Rmd_Pw?si=9J-Npl4Ka2sCYfEh)
+
+![image](https://github.com/user-attachments/assets/ce22979b-5c73-453f-9ef5-b104abd80fba)
+
+***
+
 * Embedded and IoT Devices Firmware Security - [Article](https://jte.edu.vn/index.php/jte/article/view/1836)
 
 Intro page  |  EMBA reference
