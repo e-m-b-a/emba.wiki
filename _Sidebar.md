@@ -5,7 +5,7 @@
   - **[Your Feedback](User-feedback)**
   - **[Star history](Github-star-history)**
 - **[The EMBA book](The-EMBA-book-%E2%80%90-Overview)**
-  - **[Chapter 0: EMBA modules](The-EMBA-book-‐-Chapter-0%3A-EMBA-Modules)
+  - **[Chapter 0: EMBA modules](The-EMBA-book-‐-Chapter-0%3A-EMBA-Modules)**
   - **[Chapter-1: Firmware Extraction Layer](The-EMBA-book-‐-Chapter-1%3A-Firmware-Extraction-Layer)**
   - **[Chapter-2: Static Analysis Core](The-EMBA-book-‐-Chapter-2%3A-Analysis-Core)**
   - **[Chapter-3: Dynamic Analysis via user-mode emulation](The-EMBA-book-‐-Chapter-3%3A-User-Mode-Emulation)**
