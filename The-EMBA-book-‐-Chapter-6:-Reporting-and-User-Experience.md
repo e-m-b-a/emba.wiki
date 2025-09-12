@@ -22,6 +22,8 @@ Think of EMBA's main report as your carefully compiled and professionally presen
 *   **Binary Protections:** A summary of security features found (or missing) in executables.
 *   **System Details:** Detected operating system, architecture, and other general information about the firmware.
 
+![alt](images/report_usage.jpg)
+
 This report is interactive, allowing you to click on links to jump to specific sections, view detailed logs, or even download related files.
 
 ### 2. Live Terminal Status Bar: Your Real-time Dashboard
