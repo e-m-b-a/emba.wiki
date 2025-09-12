@@ -33,6 +33,8 @@ During a long analysis, you don't want to just stare at a blank screen. EMBA pro
 *   **Current Activity:** Which module EMBA is currently running.
 *   **Errors:** A quick count of any errors encountered.
 
+![image](https://github.com/user-attachments/assets/6c460a79-80e1-4381-bd97-d62b2c3f12d7)
+
 ### 3. Desktop Notifications: Alerts from the Field
 
 For important events, such as the completion of a long analysis, EMBA can send you desktop notifications (if your system supports them). This is like getting a quick alert from your team in the field – you don't need to constantly check the terminal; EMBA will ping you when something significant happens.
