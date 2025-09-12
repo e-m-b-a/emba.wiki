@@ -1,6 +1,6 @@
 # Chapter 2: EMBA Modules (Analysis Units)
 
-Welcome back, firmware adventurers! In [Chapter -1: Installation & Environment Management](coming_soon.md), you successfully set up your EMBA workbench, making sure all the necessary tools were installed and ready. Now, it's time to meet the actual "tools" that do the heavy lifting: EMBA Modules, also known as Analysis Units.
+Welcome back, firmware adventurers! In _Chapter -1: Installation & Environment Management (coming soon)_, you successfully set up your EMBA workbench, making sure all the necessary tools were installed and ready. Now, it's time to meet the actual "tools" that do the heavy lifting: EMBA Modules, also known as Analysis Units.
 
 ## Your Specialized Toolkit: What are EMBA Modules?
 
