@@ -5,6 +5,7 @@ The following EMBA book is based on auto generated documentation from [code2tuto
 EMBA (Embedded Analyzer) is a **comprehensive toolkit for automated firmware security analysis**. It acts as a *central orchestrator*, intelligently guiding the process from start to finish. First, it **extracts** all files from the firmware, then employs both *static analysis* (examining code without execution) and *dynamic emulation* (running parts of the firmware in a safe virtual environment) to uncover vulnerabilities. All findings are meticulously gathered and compiled into a detailed *Software Bill of Materials (SBOM) and vulnerability report*, while the system itself is continuously updated and maintained to ensure its reliability and effectiveness.
 
 ## Chapters
+* [The EMBA book ‐ Chapter 0: EMBA modules](The-EMBA-book-‐-Chapter-0%3A-EMBA-Modules)
 * [The EMBA book ‐ Chapter 1: Firmware Extraction Layer](The-EMBA-book-‐-Chapter-1%3A-Firmware-Extraction-Layer)
 * [The EMBA book ‐ Chapter 2: The Analysis Core](The-EMBA-book-‐-Chapter-2%3A-Analysis-Core)
 * [The EMBA book ‐ Chapter 3: Dynamic analysis (User-Mode analysis)](The-EMBA-book-‐-Chapter-3%3A-User-Mode-Emulation)
