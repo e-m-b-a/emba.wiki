@@ -151,7 +151,7 @@ P55_unblob_extractor() {
   module_end_log "${FUNCNAME[0]}" "${#lFILES_UNBLOB_ARR[@]}"
 }
 ```
-**Explanation:** After initialization, this module uses the external `unblob` tool (which EMBA installed for you in [Chapter 1: Installation & Environment Management](01_installation___environment_management_.md)) to decompress and extract the firmware's contents. It then reports how many files were found.
+**Explanation:** After initialization, this module uses the external `unblob` tool to decompress and extract the firmware's contents. It then reports how many files were found.
 
 #### 2. Live Emulation: Web Checks (`L25_web_checks.sh`)
 
