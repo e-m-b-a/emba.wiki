@@ -1,5 +1,13 @@
 ## 2025
 
+* Introduction to EMBA Talk by Yosuke Hirano at the Japan Technical Jamboree - [YouTube](https://youtu.be/kTiNR84ZhPI?si=aKAXJu5AeRS8Z3d6)
+
+Intro  |  EMBA reference
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/a9b3f114-0a6f-4de0-8a1b-d3f844f22d0b) | ![image](https://github.com/user-attachments/assets/3d7ec31b-628c-45fa-9ee2-0bab4deefacd)
+
+***
+
 * SANS Supply Chain Cybersecurity Forum 2025 - Unseen and Unsecured: Firmware Attacks Expanding the Enterprise Attack Surface - [YouTube](https://youtu.be/qGaw6Rmd_Pw?si=9J-Npl4Ka2sCYfEh)
 
 Intro  |  EMBA reference
