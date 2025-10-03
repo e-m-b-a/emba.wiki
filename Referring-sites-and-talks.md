@@ -1,5 +1,14 @@
 ## 2025
 
+* Automated IoT Firmware Vulnerability Detection Using Large Language Models - [Paper](https://www.preprints.org/manuscript/202510.0166/v1)
+
+Intro  |  EMBA reference
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/5cfcb28d-9a1d-4972-8e07-8cdecb7c790c) | ![image](https://github.com/user-attachments/assets/33331871-1054-4a81-9c19-75710e1c5537)
+
+
+***
+
 * Introduction to EMBA Talk by Yosuke Hirano at the Japan Technical Jamboree - [YouTube](https://youtu.be/kTiNR84ZhPI?si=aKAXJu5AeRS8Z3d6)
 
 Intro  |  EMBA reference
