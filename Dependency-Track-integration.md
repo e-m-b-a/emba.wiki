@@ -3,6 +3,8 @@ EMBA is able to automatically upload the generated SBOM to your Dependeny Track 
 To be able to use the Dependency Track API a API key and special permissions are needed. The following screenshot shows how to create a new Team with an API key and the needed permissions:
 ![image](https://github.com/user-attachments/assets/9c285ea6-0051-4265-bbd0-b0ee00ef378f)
 
+You can find further details about the API within the Dependency Track documentation [here](https://docs.dependencytrack.org/usage/cicd/).
+
 Afterwards it should be possible to upload an SBOM via the API:
 
 ```
@@ -13,3 +15,20 @@ curl -X "POST" "http://<DEPENDENCY_TRACK_HOST_IP>/api/v1/bom" \
     -F "projectName=testproject" \
     -F "bom=@/Path/to/your/CycloneDX-SBOM.json" 
 ```
+
+The next step is to build a configuration file for EMBA. As there is a template file available, the easiest way is to copy this file and edit it afterwards:
+
+```
+cp config/dependencytrack.env.template config/dependencytrack.env 
+```
+
+In the new env file you need to adjust the following parameters:
+
+```
+DEPENDENCY_TRACK_HOST_IP="<insert your IP address>:8081"
+DEPENDENCY_TRACK_API_KEY="<insert your API key>"
+```
+
+Afterwards EMBA should be able to upload the generated SBOM to you Dependency Track instance.
+
+Have phun
