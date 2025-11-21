@@ -1,11 +1,11 @@
-_EMBA_ is able to automatically upload the generated SBOM to your [Dependency Track](https://dependencytrack.org/) instance.
+_EMBA_ is able to automatically upload the generated SBOM to your [dependency track](https://dependencytrack.org/) instance.
 
 ![image](https://github.com/user-attachments/assets/169ad591-2240-4054-861e-94dcfbbb5de2)
 
-To be able to use the Dependency Track API a API key and special permissions are needed. The following screenshot shows how to create a new Team with an API key and the needed permissions:
+To be able to use the dependency track API a API key and special permissions are needed. The following screenshot shows how to create a new Team with an API key and the needed permissions:
 ![image](https://github.com/user-attachments/assets/9c285ea6-0051-4265-bbd0-b0ee00ef378f)
 
-You can find further details about the API within the Dependency Track documentation [here](https://docs.dependencytrack.org/usage/cicd/).
+You can find further details about the API within the dependency track documentation [here](https://docs.dependencytrack.org/usage/cicd/).
 
 Afterwards it should be possible to upload an SBOM via the API:
 
@@ -31,6 +31,6 @@ DEPENDENCY_TRACK_HOST_IP="<insert your IP address>:8081"
 DEPENDENCY_TRACK_API_KEY="<insert your API key>"
 ```
 
-Afterwards _EMBA_ should be able to upload the generated SBOM to you Dependency Track instance.
+Afterwards _EMBA_ should be able to upload the generated SBOM to you dependency track instance.
 
 Have phun
