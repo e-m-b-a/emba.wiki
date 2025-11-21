@@ -1,4 +1,6 @@
-_EMBA_ is able to automatically upload the generated SBOM to your Dependeny Track instance.
+_EMBA_ is able to automatically upload the generated SBOM to your [Dependeny Track](https://dependencytrack.org/) instance.
+
+![image](https://github.com/user-attachments/assets/169ad591-2240-4054-861e-94dcfbbb5de2)
 
 To be able to use the Dependency Track API a API key and special permissions are needed. The following screenshot shows how to create a new Team with an API key and the needed permissions:
 ![image](https://github.com/user-attachments/assets/9c285ea6-0051-4265-bbd0-b0ee00ef378f)
