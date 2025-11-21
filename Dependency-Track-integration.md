@@ -16,7 +16,7 @@ curl -X "POST" "http://<DEPENDENCY_TRACK_HOST_IP>/api/v1/bom" \
     -F "bom=@/Path/to/your/CycloneDX-SBOM.json" 
 ```
 
-The next step is to build a configuration file for EMBA. As there is a template file available, the easiest way is to copy this file and edit it afterwards:
+The next step is to build a configuration file for _EMBA_. As there is a template file available, the easiest way is to copy this file and edit it afterwards:
 
 ```
 cp config/dependencytrack.env.template config/dependencytrack.env 
