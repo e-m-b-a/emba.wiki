@@ -1,4 +1,4 @@
-_EMBA_ is able to automatically upload the generated SBOM to your [Dependeny Track](https://dependencytrack.org/) instance.
+_EMBA_ is able to automatically upload the generated SBOM to your [Dependency Track](https://dependencytrack.org/) instance.
 
 ![image](https://github.com/user-attachments/assets/169ad591-2240-4054-861e-94dcfbbb5de2)
 
