@@ -23,7 +23,7 @@
   - **[Vulnerability detection](Vulnerability-detection)**
   - **[Linux Kernel vulnerability verification](Linux-Kernel-vulnerability-verification)**
   - **[Toolchain identification](Toolchain-identification)**
-  - **[Dependency Track integration](Dependency-Track-integration)
+  - **[Dependency Track integration](Dependency-Track-integration)**
   - **[Aggregator](Aggregator)**
   - **[Web report](Web-report)**
 - **[Installation](Installation)**
