@@ -33,4 +33,11 @@ DEPENDENCY_TRACK_API_KEY="<insert your API key>"
 
 Afterwards _EMBA_ should be able to upload the generated SBOM to you dependency track instance.
 
+To monitor the upload process it is needed to check the log file for the Q20 module or check the logs of the quest docker container:
+
+![image](https://github.com/user-attachments/assets/2dac03f2-ca5b-43d2-99db-5f56bf8d5181)
+
+![image](https://github.com/user-attachments/assets/161d9a5c-af17-4f82-8cea-ccdaab9cbda4)
+
+
 Have phun
