@@ -1,4 +1,4 @@
-EMBA is able to automatically upload the generated SBOM to your Dependeny Track instance.
+_EMBA_ is able to automatically upload the generated SBOM to your Dependeny Track instance.
 
 To be able to use the Dependency Track API a API key and special permissions are needed. The following screenshot shows how to create a new Team with an API key and the needed permissions:
 ![image](https://github.com/user-attachments/assets/9c285ea6-0051-4265-bbd0-b0ee00ef378f)
@@ -29,6 +29,6 @@ DEPENDENCY_TRACK_HOST_IP="<insert your IP address>:8081"
 DEPENDENCY_TRACK_API_KEY="<insert your API key>"
 ```
 
-Afterwards EMBA should be able to upload the generated SBOM to you Dependency Track instance.
+Afterwards _EMBA_ should be able to upload the generated SBOM to you Dependency Track instance.
 
 Have phun
