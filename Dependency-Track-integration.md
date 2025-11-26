@@ -6,6 +6,11 @@ To be able to use the dependency track API a API key and special permissions are
 
 ![image](https://github.com/user-attachments/assets/208f8f5f-5a9e-4eb8-9ca7-eda8eddb36ba)
 
+EMBA needs the following dependency track permissions:
+* BOM_UPLOAD 
+* PROJECT_CREATION_UPLOAD 
+* VIEW_PORTFOLIO 
+
 You can find further details about the API within the dependency track documentation [here](https://docs.dependencytrack.org/usage/cicd/).
 
 Afterwards it should be possible to upload an SBOM via the API:
