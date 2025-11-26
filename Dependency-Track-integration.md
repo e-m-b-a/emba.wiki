@@ -3,7 +3,8 @@ _EMBA_ is able to automatically upload the generated SBOM to your [dependency tr
 ![image](https://github.com/user-attachments/assets/169ad591-2240-4054-861e-94dcfbbb5de2)
 
 To be able to use the dependency track API a API key and special permissions are needed. The following screenshot shows how to create a new Team with an API key and the needed permissions:
-![image](https://github.com/user-attachments/assets/9c285ea6-0051-4265-bbd0-b0ee00ef378f)
+
+![image](https://github.com/user-attachments/assets/208f8f5f-5a9e-4eb8-9ca7-eda8eddb36ba)
 
 You can find further details about the API within the dependency track documentation [here](https://docs.dependencytrack.org/usage/cicd/).
 
