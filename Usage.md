@@ -40,7 +40,7 @@ There is a simple *docker-compose* setup added, which allows you to run *EMBA* i
 
 Run interactive docker container:   
 ```bash
-EMBA="." FIRMWARE=/absolute/path/to/firmware LOG=/home/n/firmware_log/ docker-compose run emba
+EMBA="." FIRMWARE=/absolute/path/to/firmware LOG=/home/n/firmware_log/ sudo -E docker compose run emba
 ```
 This will drop you a shell in the folder where *EMBA* has been added. The firmware is located at `/firmware` and the log directory at `/log`.   
 ```bash
