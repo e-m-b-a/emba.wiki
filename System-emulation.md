@@ -19,7 +19,7 @@ After a complete rework we published the new and improved system emulation modul
 * The system emulator is heavily based on [firmadyne](https://github.com/firmadyne/firmadyne) and [FirmAE](https://github.com/pr0v3rbs/FirmAE/)
 * As both projects are not actively maintained any more, we decided to completely reimplement them as _EMBA_ modules
 * Automated testing of emulation and basic checks as additional testing modules are realized as _L*_-modules
-* Currently only MIPS and ARM architecture supported
+* ~Currently only MIPS and ARM architecture supported~
 * Multiple improvements of emulation capabilities are already in place
 * There is a lot of room for future improvements (e.g., new kernels, more testing modules, ...)
 
