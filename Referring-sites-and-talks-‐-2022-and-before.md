@@ -1,5 +1,3 @@
-## 2022 and before
-
 * DEF CON 30 Talk by Jay Lagorio - Tear Down this Zywall: Breaking Open Zyxel Encrypted Firmware [Schedule](https://forum.defcon.org/node/241823#post241823)/[Slides](https://media.defcon.org/DEF%20CON%2030/DEF%20CON%2030%20presentations/Jay%20Lagorio%20-%20Tear%20Down%20this%20Zywall%20Breaking%20Open%20Zyxel%20Encrypted%20Firmware.pdf)/[Recording](https://www.youtube.com/watch?v=EOVWCHP1t_s) _[EN]_
 
 DEF CON             |  EMBA: The future
