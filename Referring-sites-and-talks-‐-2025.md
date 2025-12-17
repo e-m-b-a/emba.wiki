@@ -1,5 +1,3 @@
-## 2025
-
 * Firmware security analysis best practices for embedded systems - [Blog](https://bugprove.com/firmware-security-analysis/)
 
 ![image](https://github.com/user-attachments/assets/eb460e8b-7fe6-4125-84ba-66a6eb92e8bc)
