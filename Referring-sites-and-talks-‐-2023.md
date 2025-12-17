@@ -1,5 +1,3 @@
-## 2023
-
 * [SECURITY ANALYSIS OF SELECTED SOHO ROUTER](https://theses.cz/id/7tzvsx/xricht29_Archive.pdf)
 
 Paper init            |  Firmware analysis
