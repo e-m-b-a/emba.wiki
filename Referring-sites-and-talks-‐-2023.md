@@ -1,0 +1,129 @@
+## 2023
+
+* [SECURITY ANALYSIS OF SELECTED SOHO ROUTER](https://theses.cz/id/7tzvsx/xricht29_Archive.pdf)
+
+Paper init            |  Firmware analysis
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/250b7ce7-5156-4ffb-87ad-5f23ce9af538) | ![image](https://github.com/user-attachments/assets/0f83b934-af90-44e4-a979-50384bded82d)
+
+***
+
+* [SECURITY ANALYSIS OF SELECTED SOHO NETWORK ATTACHED STORAGE](https://theses.cz/id/h7rdcy/xzauje00_Archive.pdf)
+
+Paper init            |  EMBA intro
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/9a5803c3-99ea-4ad8-95e7-8ab3db1e0cbf) | ![image](https://github.com/user-attachments/assets/6ee70759-a49f-41cd-9a7b-5c0b69afbec4)
+
+
+***
+
+* EXPLORING EMBA: UNRAVELING FIRMWARE SECURITY WITH CONFIDENCE by Paul Asadoorian - [Link](https://eclypsium.com/blog/exploring-emba-unraveling-firmware-security-with-confidence/)
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/b24b8544-33c6-4756-af68-3861897241ff)
+
+***
+
+* HELP NET SECURITY - EMBA: Open-source security analyzer for embedded devices - [Link](https://www.helpnetsecurity.com/2023/12/19/emba-open-source-security-analyzer-embedded-devices/)
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/f4d50b47-9cbc-4904-aa2c-ca1c420b2de5)
+
+***
+
+* Paul's Security Weekly - LogoFAIL, Default Passwords and Android Hacking – [PSW #810](https://www.scmagazine.com/podcast-show/pauls-security-weekly)
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/87915ef4-2172-407f-9096-fd815985c309)
+
+***
+
+* Unveiling Vulnerabilities: A Deep Dive into WiFi Camera Security - [Link](https://ds-security.com/post/wifi-camera-security-analysis/) _[EN]_
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/56281c4e-1a3d-4c96-9097-ccacd9638b3e)
+
+***
+
+* You can learn some more IoT stuff with EMBA at [Hard box training](https://hardbox.training) _[EN]_
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/3b14823c-ced8-42f3-ab0b-764845e2f6aa)
+
+***
+
+* 41 Open-source and Free Vulnerability Scanners For Pentesting and Web App Security - [Link](https://medevel.com/41-v-scanners/) _[EN]_
+
+***
+
+* [BrucCON 0x0F](https://www.brucon.org/2023/) Talk by Nate Warfield - Ghost in the machine - [Schedule](https://brucon0x0f.sched.com/event/1NhvW?iframe=no)/[Slides](https://github.com/n0x08/ConferenceTalks/blob/master/Ghosts%20in%20the%20Machine%20-%20BruCON%200x0F.pdf)/[Recording](https://youtu.be/qCgfr7pOkWc?si=bLjxBi3TLc9tEDDi) _[EN]_
+
+Picture from live BruCON (thx to [@twallutis](https://twitter.com/twallutis))            |  EMBA on the stream
+:-------------------------:|:-------------------------:
+![image](https://github.com/e-m-b-a/emba/assets/497520/75438e36-5614-4e01-b661-ec0e442b885f) | ![image](https://github.com/e-m-b-a/emba/assets/497520/ab604d83-28c8-43fb-adc5-f34481926036)
+
+***
+
+* Software Bill of Materials (SBOM) in Practice - [Link](https://www.basicinputoutput.com/2023/08/software-bill-of-materials-sbom-in.html) _[EN]_
+
+***
+
+* Free IoT Security Seminar by KU Leuven - [Web site](https://iotseminar.github.io/DamnVulnerableDevice/) _[EN]_
+
+Training overview             |  EMBA in Walkthrough documentation
+:-------------------------:|:-------------------------:
+![image](https://github.com/e-m-b-a/emba/assets/497520/acdd5631-90e3-4c20-bd8d-e3a377068246) | ![image](https://github.com/e-m-b-a/emba/assets/497520/873fd1fc-d33b-4427-befb-9a15dbbe6e5a)
+
+***
+
+* PRACTICAL IOT HACKING Training - [Black Hat USA 2023](https://www.blackhat.com/us-23/training/schedule/#practical-iot-hacking-30641) _[EN]_
+
+Training overview             |  EMBA live in class
+:-------------------------:|:-------------------------:
+![image](https://github.com/e-m-b-a/emba/assets/497520/221645e3-be38-49c8-8992-841a101bd268) | ![image](https://github.com/e-m-b-a/emba/assets/497520/6e4bd118-ba35-43f2-a6ea-e64965418c4c)
+
+***
+
+* Leveraging EMBA for Static Firmware Vulnerability Analysis in Physical Security Products - [Blog post](https://proptech.ai/static-firmware-analysis-of-physical-security-products/) _[EN]_
+
+Our Open-Source Initiative with EMBA             |  Example report
+:-------------------------:|:-------------------------:
+![image](https://github.com/e-m-b-a/emba/assets/497520/c3c2c32c-4edc-4b77-84e7-f34ccdc3d824) | ![image](https://github.com/e-m-b-a/emba/assets/497520/dc124e06-444e-4c2a-b961-9e57ff98bc1c)
+
+***
+
+* Report on Qubo IoT Device Vulnerability ([CVE-2023-22906](https://nvd.nist.gov/vuln/detail/CVE-2023-22906)) - [Paper](https://github.com/nonamecoder/CVE-2023-22906/blob/main/CVE_2023_22906.pdf) _[EN]_
+
+CVE-2023-22906: Introduction             |  CVE-2023-22906: EMBA
+:-------------------------:|:-------------------------:
+![image](https://github.com/e-m-b-a/emba/assets/497520/969a1c50-23f4-400a-b96d-6c12bd3310f5) | ![image](https://github.com/e-m-b-a/emba/assets/497520/617527f7-c3c9-4e0f-b616-a0029450180f)
+
+***
+
+* ISSA Talk by Nate Warfield - Building on Shaky Ground: Unveiling the Vulnerabilities of Firmware - [Schedule](https://sv-issa.org/meetings/building-shaky-ground-unveiling-vulnerabilities-firmware)/[Slides](https://github.com/n0x08/ConferenceTalks/blob/master/Building%20on%20Shaky%20Ground_ISSA_SV.pdf) _[EN]_
+
+EMBA: Overview             |  EMBA: Vulnerability Research
+:-------------------------:|:-------------------------:
+![](https://github.com/e-m-b-a/emba/assets/497520/8f761ac3-5ab0-41b5-b099-d342d8f9c0de)  |  ![](https://github.com/e-m-b-a/emba/assets/497520/9f2500d5-fb76-4694-906a-7cc392456b9b)
+
+***
+
+* VENDOR RE-USE OPENS THE APERTURE ON MANY VULNERABILITIES - [Blog post from Nate Warfield](https://eclypsium.com/blog/vendor-re-use-opens-the-aperture-on-many-vulnerabilities/) _[EN]_
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/4afac2b7-470c-48c6-a625-1dc79429d5bc)
+
+
+***
+
+* Small term paper on the topic of the Internet of Vulnerable Things by Tobias Müller - Hochschule Offenburg [Paper](https://github.com/otsmr/internet-of-vulnerable-things/blob/main/Internet_of_Vulnerable_Things.pdf)/[Github page](https://github.com/otsmr/internet-of-vulnerable-things) _[EN]_
+
+![image](https://github.com/e-m-b-a/emba/assets/497520/2ee21e6c-e0fc-4207-8831-966de2ecd4cb)
+
+***
+
+* BlueHat talk by Nate Warfield - 0-Day firmWarez [Schedule](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RWWInt)/[Slides](https://github.com/n0x08/ConferenceTalks/blob/master/0-Day_FirmWarez_BlueHat2023.pdf)/[Recording](https://youtube.com/watch?v=yjfeTpTUu28&si=EnSIkaIECMiOmarE) _[EN]_
+
+![image](https://user-images.githubusercontent.com/497520/218138230-e2c8618d-3aa9-4106-85f4-4f5ef9ea9bc0.png)
+
+***
+
+* Shmoocon 2023 firetalk by Amit Serper - A 15-minute Crash Course to Building your Own IoT Hacking Lab at Home [Schedule](https://shmoocon.org/firetalks#ft3)/[Slides](https://drive.google.com/file/d/1iwqHZ4PpuDGuvnmLrOkVtudW4USPCsMO/view) _[EN]_
+
+Intro             |  From a binary blob to a Linux filesystem
+:-------------------------:|:-------------------------:
+![](https://github.com/e-m-b-a/emba/assets/497520/2e5d9084-251e-4fa5-8df8-b5f3029cdd69)  |  ![](https://github.com/e-m-b-a/emba/assets/497520/277bbe3a-9b66-4f9f-a9ac-39153dfbcc27)
