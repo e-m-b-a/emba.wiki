@@ -5,3 +5,14 @@
 DEF CON             |  EMBA: The future
 :-------------------------:|:-------------------------:
 ![](https://user-images.githubusercontent.com/497520/218138998-aef0b023-2f74-4411-ae75-855c3c7b6b2f.png)  |  ![](https://github.com/e-m-b-a/emba/assets/497520/5a366169-499a-409a-8c77-afb9495cb76f)
+
+***
+
+* [How to Search for Vulnerabilities in Embedded Software (June 2021)](https://www.apriorit.com/dev-blog/731-embedded-vunerability-search) _[EN]_
+* [HackTricks book](https://book.hacktricks.xyz/hardware-physical-access/firmware-analysis) _[EN]_
+* [OWASP Firmware Security Testing Methodology](https://scriptingxss.gitbook.io/firmware-security-testing-methodology/) _[EN]_
+* [embedsysweekly.com newsletter issue 84](https://embedsysweekly.com/embedded-systems-issue84/) _[EN]_
+* [libhunt.com repository summary](https://www.libhunt.com/r/emba) _[EN]_
+* [Summary video AMOS development project for EMBArk](https://www.youtube.com/watch?v=8FeSpuRXvYA) _[EN]_
+* [Awesome Embedded and IoT Security list](https://project-awesome.org/fkie-cad/awesome-embedded-and-iot-security) _[EN]_
+* [IoTSecurity101](https://github.com/V33RU/IoTSecurity101#Pentesting-Firmwares-and-emulating-and-analyzing) _[EN]_
