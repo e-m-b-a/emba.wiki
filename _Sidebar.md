@@ -2,6 +2,7 @@
   - **[Motivation](home#motivation)**
   - **[Publications](home#publications-talks-and-live-demos)**
   - **[Referring sites and talks](Referring-sites-and-talks)**
+    - **[2024](Referring-sites-and-talks-‐-2024)**
     - **[2023](Referring-sites-and-talks-‐-2023)**
     - **[2022 and before](Referring-sites-and-talks-‐-2022-and-before)**
   - **[Your Feedback](User-feedback)**
