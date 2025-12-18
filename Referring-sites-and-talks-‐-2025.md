@@ -1,3 +1,10 @@
+
+* EMBA 2.0: Firmware analyzer achieves 95 percent emulation success - [Heise online article](https://www.heise.de/en/news/EMBA-2-0-Firmware-analyzer-achieves-95-percent-emulation-success-11119751.html)
+
+![image](https://github.com/user-attachments/assets/c5917b5d-6e70-4796-bff1-bf3a020a4ee0)
+
+***
+
 * Firmware security analysis best practices for embedded systems - [Blog](https://bugprove.com/firmware-security-analysis/)
 
 ![image](https://github.com/user-attachments/assets/eb460e8b-7fe6-4125-84ba-66a6eb92e8bc)
