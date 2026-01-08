@@ -5,6 +5,12 @@
 
 ***
 
+The State of the SBOM Tool Ecosystems: A Comparative Analysis of SPDX and CycloneDX - [Paper](https://arxiv.org/html/2512.21781v1)
+
+![image](https://github.com/user-attachments/assets/82ed3757-eeee-4758-8eb8-f72e1497687f)
+
+***
+
 * Security in Embedded Devices: RTOS and Linux on ARM - [LinkedIn article](https://www.linkedin.com/pulse/security-embedded-devices-rtos-linux-arm-gheorghe-prelipcean-upnlf/)
 
 ![image](https://github.com/user-attachments/assets/535d0d0b-6307-4d08-bb9e-f2cbc582fee4)
