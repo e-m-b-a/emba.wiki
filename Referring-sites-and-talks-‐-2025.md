@@ -5,6 +5,13 @@
 
 ***
 
+* Security in Embedded Devices: RTOS and Linux on ARM - [LinkedIn article](https://www.linkedin.com/pulse/security-embedded-devices-rtos-linux-arm-gheorghe-prelipcean-upnlf/)
+
+![image](https://github.com/user-attachments/assets/535d0d0b-6307-4d08-bb9e-f2cbc582fee4)
+
+
+***
+
 * Firmware security analysis best practices for embedded systems - [Blog](https://bugprove.com/firmware-security-analysis/)
 
 ![image](https://github.com/user-attachments/assets/eb460e8b-7fe6-4125-84ba-66a6eb92e8bc)
