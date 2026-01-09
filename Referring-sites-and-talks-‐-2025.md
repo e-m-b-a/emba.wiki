@@ -5,7 +5,7 @@
 
 ***
 
-The State of the SBOM Tool Ecosystems: A Comparative Analysis of SPDX and CycloneDX - [Paper](https://arxiv.org/html/2512.21781v1)
+* The State of the SBOM Tool Ecosystems: A Comparative Analysis of SPDX and CycloneDX - [Paper](https://arxiv.org/html/2512.21781v1)
 
 ![image](https://github.com/user-attachments/assets/82ed3757-eeee-4758-8eb8-f72e1497687f)
 
