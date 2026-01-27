@@ -5,6 +5,14 @@
 
 ***
 
+* Cyber Physical Security and Interoperability Challenges in IoT Based Smart Building Systems A Narrative Critical Review - [Paper](https://ijisrt.com/assets/upload/files/[IJISRT25DEC1366.pdf](https://ijisrt.com/assets/upload/files/IJISRT25DEC1366.pdf))
+
+Intro  |  EMBA reference
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/1461ac9d-4feb-4631-a370-e8c2c9f4b906) | ![image](https://github.com/user-attachments/assets/6dd94238-f768-4665-bf23-866c6a5040b4)
+
+***
+
 * The State of the SBOM Tool Ecosystems: A Comparative Analysis of SPDX and CycloneDX - [Paper](https://arxiv.org/html/2512.21781v1)
 
 ![image](https://github.com/user-attachments/assets/82ed3757-eeee-4758-8eb8-f72e1497687f)
