@@ -1,8 +1,14 @@
 
+* Cyber Defense Toolkit 2026 - [LinkedIn Post](https://www.linkedin.com/feed/update/urn:li:activity:7415833078851567616/)
+
+![image](https://github.com/user-attachments/assets/6c1a3197-209e-4571-b36f-a3f6bccee8ab)
+
+
+*** 
+
 * Firmware scanning time, cost, and where teams run EMBA - [Article](https://www.helpnetsecurity.com/2026/01/14/emba-iot-firmware-security/)
 
 ![image](https://github.com/user-attachments/assets/166da6f0-1db3-433f-9b8a-e5c17d2ad096)
-
 
 ***
 
