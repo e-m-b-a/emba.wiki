@@ -9,7 +9,7 @@
     - **[2022 and before](Referring-sites-and-talks-‐-2022-and-before)**
   - **[Your Feedback](User-feedback)**
   - **[Star history](Github-star-history)**
-  - **[Code history](Code-history)**
+  - **[Lines of Code history](Lines-of-Code-history)**
 - **[The EMBA book](The-EMBA-book-%E2%80%90-Overview)**
   - **[Chapter 0: Introduction into EMBA modules](The-EMBA-book-‐-Chapter-0%3A-EMBA-Modules)**
   - **[Chapter-1: Firmware Extraction Layer](The-EMBA-book-‐-Chapter-1%3A-Firmware-Extraction-Layer)**
