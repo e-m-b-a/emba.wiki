@@ -1,4 +1,10 @@
 
+* The Silent Crisis of Advanced Metering Infrastructure: Architecting Resilience through Deep AI and Sovereign Intelligence - [Paper](https://veriprajna.com/technical-whitepapers/silent-crisis-advanced-metering-infrastructure-resilience-deep-ai)
+
+<img width="913" height="616" alt="image" src="https://github.com/user-attachments/assets/cda6bd29-dd52-4c61-8449-3998aff1a741" />
+
+***
+
 * Cyber Defense Toolkit 2026 - [LinkedIn Post](https://www.linkedin.com/feed/update/urn:li:activity:7415833078851567616/)
 
 ![image](https://github.com/user-attachments/assets/6c1a3197-209e-4571-b36f-a3f6bccee8ab)
