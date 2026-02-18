@@ -1,3 +1,11 @@
+* Evaluating Methods of Software Bill of Materials Generation to Enhance Nuclear Power Plant Cybersecurity - [Paper](https://www.osti.gov/servlets/purl/2587599)
+
+Intro page            |  Conclusion
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/7865428b-2411-4984-b781-64b653f9fd6e) | ![image](https://github.com/user-attachments/assets/35ae055d-2b7e-4786-987f-a6232326e854)
+
+***
+
 * Do you Trust your Device? Open Challenges in IoT Security Analysis - [Paper](https://iris.unica.it/handle/11584/406343)
 
 Intro page            |  EMBA reference
