@@ -1,3 +1,8 @@
+* How Large Language Models Automate Ghidra Firmware Analysis - [Article](https://saptanglabs.com/how-large-language-models-automate-ghidra-firmware-analysis/)
+
+<img width="938" height="818" alt="image" src="https://github.com/user-attachments/assets/af263601-1517-468c-926f-ccbaa5c49a83" />
+
+***
 
 * The Silent Crisis of Advanced Metering Infrastructure: Architecting Resilience through Deep AI and Sovereign Intelligence - [Paper](https://veriprajna.com/technical-whitepapers/silent-crisis-advanced-metering-infrastructure-resilience-deep-ai)
 
