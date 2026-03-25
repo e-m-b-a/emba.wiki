@@ -1,3 +1,9 @@
+* How to Generate a Firmware SBOM: Open Source Tools and Workflows - [Article](https://craevidence.com/blog/how-to-generate-firmware-sbom?lang=en)
+
+<img width="900" height="520" alt="image" src="https://github.com/user-attachments/assets/725c3c94-34d6-45c5-b697-9cb64209b554" />
+
+***
+
 * How Large Language Models Automate Ghidra Firmware Analysis - [Article](https://saptanglabs.com/how-large-language-models-automate-ghidra-firmware-analysis/)
 
 <img width="938" height="818" alt="image" src="https://github.com/user-attachments/assets/af263601-1517-468c-926f-ccbaa5c49a83" />
