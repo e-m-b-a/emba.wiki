@@ -1,4 +1,4 @@
-With version 2.0.1 EMBA got an interactive depedency map with module S130.
+With version 2.0.1 EMBA got an interactive depedency map as module S130.
 
 ![image](https://github.com/user-attachments/assets/88ea57c9-76d0-4d52-8cfc-7fd8255b3efb)
 
