@@ -28,7 +28,7 @@
   - **[Firmware diffing](Firmware-diffing)**
   - **[Vulnerability detection](Vulnerability-detection)**
   - **[Linux Kernel vulnerability verification](Linux-Kernel-vulnerability-verification)**
-  - **[Dependency-map](Dependency-map)**
+  - **[Interactive-dependency-map](Interactive-dependency-map)**
   - **[Toolchain identification](Toolchain-identification)**
   - **[Dependency Track integration](Dependency-Track-integration)**
   - **[Aggregator](Aggregator)**
