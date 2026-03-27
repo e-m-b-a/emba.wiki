@@ -9,7 +9,7 @@ This module is automatically enabled in the default scanning profile. To control
 This module has multiple mechanisms for the identification of dependencies integrated:
 * ldd
 * objdump
-* str with /
+* str with "/" characters
 * fuzzy strings
 * user-mode emulation
 * system mode emulation
