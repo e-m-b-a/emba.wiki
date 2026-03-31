@@ -1,4 +1,4 @@
-With version 2.0.1 EMBA got an interactive dependency map.
+The S130_binary_map_builder.sh module in the EMBA firmware analyzer generates an interactive dependency map to visualize relationships between binary files. It analyzes dependencies using ldd, objdump, and string searches, integrating emulation data to visualize system architecture and critical paths in the final report.
 
 ![image](https://github.com/user-attachments/assets/88ea57c9-76d0-4d52-8cfc-7fd8255b3efb)
 
