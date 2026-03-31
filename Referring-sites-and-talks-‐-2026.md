@@ -1,3 +1,10 @@
+* Automated Firmware Extraction and Vulnerability Analysis in Embedded IoT Devices: A Replicable Cybersecurity Infrastructure Framework - [Paper](https://chesterrep.openrepository.com/server/api/core/bitstreams/9703c887-61f3-492b-a3f6-4e0dd43f03c2/content)
+
+<img width="272" height="371" alt="image" src="https://github.com/user-attachments/assets/343927d4-06c9-4762-9f9c-94f47c3cc75e" />
+
+
+***
+
 * How to Generate a Firmware SBOM: Open Source Tools and Workflows - [Article](https://craevidence.com/blog/how-to-generate-firmware-sbom?lang=en)
 
 <img width="900" height="520" alt="image" src="https://github.com/user-attachments/assets/725c3c94-34d6-45c5-b697-9cb64209b554" />
