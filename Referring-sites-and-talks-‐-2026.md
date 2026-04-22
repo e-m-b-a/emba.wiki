@@ -1,3 +1,9 @@
+* The EU Cyber Resilience Act makes the SBOM a legal obligation — not a best practice. - [LinkedIn](https://www.linkedin.com/posts/jeans-koo_cyberresilienceact-cra-sbom-share-7451885580562456576--72D?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAg0a3IB7b6KP4T_EZSJAOQHvnO2t2JhvKg)
+
+<img width="284" height="449" alt="image" src="https://github.com/user-attachments/assets/def97209-e3f5-4c78-873c-c7268e6f3df5" />
+
+***
+
 * Automated Firmware Extraction and Vulnerability Analysis in Embedded IoT Devices: A Replicable Cybersecurity Infrastructure Framework - [Paper](https://chesterrep.openrepository.com/server/api/core/bitstreams/9703c887-61f3-492b-a3f6-4e0dd43f03c2/content)
 
 <img width="272" height="371" alt="image" src="https://github.com/user-attachments/assets/343927d4-06c9-4762-9f9c-94f47c3cc75e" />
