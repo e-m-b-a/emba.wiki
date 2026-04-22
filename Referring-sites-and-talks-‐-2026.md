@@ -1,13 +1,14 @@
 * BRIDGE:BREAK: Exploiting Serial-to-IP Converters in Critical Infrastructure - [Paper](https://www.forescout.com/resources/bridgebreak-report/)
 
-![image](https://github.com/user-attachments/assets/52dcdc20-2750-4037-9e5e-1d4cdb17f4c2)
-![image](https://github.com/user-attachments/assets/96141516-ddab-4a63-aa6f-4af66606b574)
+Intro  |  EMBA reference
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/52dcdc20-2750-4037-9e5e-1d4cdb17f4c2) | ![image](https://github.com/user-attachments/assets/96141516-ddab-4a63-aa6f-4af66606b574)
 
 ***
 
 * The EU Cyber Resilience Act makes the SBOM a legal obligation — not a best practice. - [LinkedIn](https://www.linkedin.com/posts/jeans-koo_cyberresilienceact-cra-sbom-share-7451885580562456576--72D?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAg0a3IB7b6KP4T_EZSJAOQHvnO2t2JhvKg)
 
-<img width="284" height="449" alt="image" src="https://github.com/user-attachments/assets/def97209-e3f5-4c78-873c-c7268e6f3df5" />
+![image](https://github.com/user-attachments/assets/def97209-e3f5-4c78-873c-c7268e6f3df5)
 
 ***
 
