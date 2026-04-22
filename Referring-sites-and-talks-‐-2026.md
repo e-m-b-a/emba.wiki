@@ -14,7 +14,7 @@ Intro  |  EMBA reference
 
 * Automated Firmware Extraction and Vulnerability Analysis in Embedded IoT Devices: A Replicable Cybersecurity Infrastructure Framework - [Paper](https://chesterrep.openrepository.com/server/api/core/bitstreams/9703c887-61f3-492b-a3f6-4e0dd43f03c2/content)
 
-<img width="272" height="371" alt="image" src="https://github.com/user-attachments/assets/343927d4-06c9-4762-9f9c-94f47c3cc75e" />
+![image](https://github.com/user-attachments/assets/343927d4-06c9-4762-9f9c-94f47c3cc75e)
 
 ***
 
