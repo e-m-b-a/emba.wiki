@@ -1,3 +1,11 @@
+* Security risk assessment of android automotive OS software supply chain using firmware reverse engineering - [Paper](https://www.sciencedirect.com/science/article/pii/S0167404826000994#da1)
+
+Intro  |  EMBA reference
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/8ab1a351-6a34-42ca-9ba5-7282abb2ba44) | ![image](https://github.com/user-attachments/assets/195062c2-771a-487c-b2a5-762cc53b8648)
+
+***
+
 * BRIDGE:BREAK: Exploiting Serial-to-IP Converters in Critical Infrastructure - [Paper](https://www.forescout.com/resources/bridgebreak-report/)
 
 Intro  |  EMBA reference
