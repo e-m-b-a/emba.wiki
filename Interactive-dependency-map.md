@@ -42,3 +42,83 @@ Additionally, it is also possible to run it without an EMBA scan on an extracted
 _Note: Keep in mind that as a standalone tool you need to install all dependencies manually on your host._
 
 This module is essential for understanding the "attack surface" of a device by identifying central libraries that, if vulnerable, could compromise multiple system components.
+
+
+CertainlyCertainly! Below is the output of the `S130_binary_map_builder` script in Markdown format:
+
+## S130_binary_map_builder Module dependencies
+
+Below is a detailed AI generated breakdown of the external tools and utilities used by this module:
+
+### External Tools and Utilities
+
+1. **`strings`**:
+   - **Description**: Extracts strings from binary files.
+   - **Usage**: `strings -n 4 "${lFILE_TO_CHECK}"`
+   - **Purpose**: Identifies string dependencies within the binary files.
+
+2. **`file`**:
+   - **Description**: Determines the file type and architecture.
+   - **Usage**: `file -b "${lELF_FILE}"`
+   - **Purpose**: Determines if a file is statically linked, NX (No-Execute) protected, PIE (Position Independent Executable), and other binary security attributes.
+
+3. **`readelf`**:
+   - **Description**: Displays information from ELF files.
+   - **Usage**:
+     - `readelf -lW "${lELF_FILE}"`
+     - `readelf -h "${lELF_FILE}"`
+     - `readelf -s "${lELF_FILE}"`
+   - **Purpose**: Extracts information about the file's sections, headers, and symbols, which is used to determine binary capabilities and security features.
+
+4. **`objdump`**:
+   - **Description**: Dumps various parts of object files.
+   - **Usage**:
+     - `objdump -d "${lFILE_TO_CHECK}"`
+     - `objdump -p "${lFILE_TO_CHECK}"`
+   - **Purpose**: Extracts disassembled code and program headers to identify syscall dependencies and capabilities.
+
+5. **`ldd`**:
+   - **Description**: Lists shared libraries required by a program.
+   - **Usage**: `ldd "${lFILE_TO_CHECK}"`
+   - **Purpose**: Identifies dynamic dependencies of the binary files.
+
+6. **`timeout`**:
+   - **Description**: Runs a command with a time limit.
+   - **Usage**: `timeout 360 ./run.sh`
+   - **Purpose**: Ensures that the system emulation process does not run indefinitely.
+
+7. **`grep`**:
+   - **Description**: Searches text using patterns.
+   - **Usage**:
+     - `grep -a 'open\|stat\|bind\|chmod\|link\|write' "${lQEMU_STRACER_FILE}"`
+     - `grep -a "ICMP ok\|TCP ok" "${LOG_DIR}"/emulator_online_results.log`
+   - **Purpose**: Extracts relevant log entries for dependency analysis.
+
+8. **`awk`**:
+   - **Description**: Processes text using pattern scanning and processing.
+   - **Usage**:
+     - `awk '{print $2,$3}' | sort -u`
+     - `awk '{print $3}' | sort -u`
+   - **Purpose**: Extracts specific fields from log entries and sorts them.
+
+9. **`sed`**:
+   - **Description**: Streams editor for filtering and transforming text.
+   - **Usage**:
+     - `sed -i '/img class.*EMBA-dependency-map.svg.*/i <a href=./s130_binary_map_builder/res/EMBA-dependency-map.html>' "${HTML_PATH}/s130_binary_map_builder.html"`
+     - `sed -i 's|<svg [^>]*>|<svg id="map-svg" style="width:100%;height:100%;">|' "${SVG_FILE}"
+   - **Purpose**: Modifies HTML and SVG files to include links and adjust the SVG header for the pan-zoom library.
+
+10. **`timeout`**:
+    - **Description**: Runs a command with a time limit.
+    - **Usage**: `timeout --preserve-status --signal SIGINT "${SVG_BUILD_TIMEOUT}" neato -Goverlap=false -Gsep=+20 -Tsvg "${DOT_FILE}" -o "${SVG_FILE}"`
+    - **Purpose**: Ensures that the SVG generation process does not run indefinitely.
+
+11. **`neato`**:
+    - **Description**: A layout program from the Graphviz graph visualization software suite.
+    - **Usage**: `neato -Goverlap=false -Gsep=+20 -Tsvg "${DOT_FILE}" -o "${SVG_FILE}"`
+    - **Purpose**: Generates a SVG image of the binary dependency graph.
+
+12. **`dot`**:
+    - **Description**: Another layout program from the Graphviz graph visualization software suite.
+    - **Usage**: `dot -Goverlap=false -Gsep=+20 -Tsvg "${DOT_FILE}" -o "${SVG_FILE//\.svg/_dot.svg}"`
+    - **Purpose**: Generates an alternative SVG image of the binary dependency graph in case `neato` fails.
