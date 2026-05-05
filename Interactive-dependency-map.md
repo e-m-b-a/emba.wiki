@@ -43,6 +43,8 @@ _Note: Keep in mind that as a standalone tool you need to install all dependenci
 
 This module is essential for understanding the "attack surface" of a device by identifying central libraries that, if vulnerable, could compromise multiple system components.
 
+## Introduction YouTube clip
+
 [![Watch EMBA interactive firmware map](https://github.com/user-attachments/assets/a59e1113-7c61-4788-aee3-5fd70a794380)](https://youtu.be/cxbKShSYIj8?si=8ukdCZ776W8HM3BL "Watch EMBA interactive firmware map")
 
 ## S130_binary_map_builder Module dependencies
