@@ -1,4 +1,4 @@
-The S130_binary_map_builder.sh module is a core static analysis component of the EMBA firmware security analyzer. Its primary purpose is to generate an Interactive Dependency Map, providing a visual representation of how different binary components within a firmware image interact with one another.
+The _S130_binary_map_builder.sh_ module is a core static analysis component of the EMBA firmware security analyzer. Its primary purpose is to generate an Interactive Dependency Map, providing a visual representation of how different binary components within a firmware image interact with one another.
 
 ![image](https://github.com/user-attachments/assets/88ea57c9-76d0-4d52-8cfc-7fd8255b3efb)
 
@@ -39,6 +39,6 @@ Additionally, it is also possible to run it without an EMBA scan on an extracted
 ```
 └─$ ./helpers/firmware_map_builder.sh -f <firmware directory> -l <log directory>
 ```
-Note: Keep in mind that as a standalone tool you need to install all dependencies manually on your host.
+_Note: Keep in mind that as a standalone tool you need to install all dependencies manually on your host._
 
 This module is essential for understanding the "attack surface" of a device by identifying central libraries that, if vulnerable, could compromise multiple system components.
