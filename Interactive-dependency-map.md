@@ -101,11 +101,11 @@ Below is a detailed AI generated breakdown of the external tools and utilities u
      - `awk '{print $3}' | sort -u`
    - **Purpose**: Extracts specific fields from log entries and sorts them.
 
-9. **`sed`**:
+9. **sed**:
    - **Description**: Streams editor for filtering and transforming text.
    - **Usage**:
      - `sed -i '/img class.*EMBA-dependency-map.svg.*/i <a href=./s130_binary_map_builder/res/EMBA-dependency-map.html>' "${HTML_PATH}/s130_binary_map_builder.html"`
-     - `sed -i 's|<svg [^>]*>|<svg id="map-svg" style="width:100%;height:100%;">|' "${SVG_FILE}"
+     - `sed -i 's|<svg [^>]*>|<svg id="map-svg" style="width:100%;height:100%;">|' "${SVG_FILE}"`
    - **Purpose**: Modifies HTML and SVG files to include links and adjust the SVG header for the pan-zoom library.
 
 10. **`timeout`**:
