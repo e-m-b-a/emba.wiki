@@ -39,5 +39,6 @@ Additionally, it is also possible to run it without an EMBA scan on an extracted
 ```
 └─$ ./helpers/firmware_map_builder.sh -f <firmware directory> -l <log directory>
 ```
+Note: Keep in mind that as a standalone tool you need to install all dependencies manually on your host.
 
 This module is essential for understanding the "attack surface" of a device by identifying central libraries that, if vulnerable, could compromise multiple system components.
