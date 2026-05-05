@@ -16,7 +16,13 @@ This module acts as a "cartographer" for the firmware's internal structure, mapp
 The module is integrated into the default scanning workflow for modern versions of EMBA:
 
 * Automatic Activation: It is enabled by default in the default-scan profile starting with version 2.0.1.
-* Manual Control: You can explicitly enable or disable it in a custom scan profile using the parameter: EMBA_MAP_GENERATOR=1 (to enable) or 0 (to disable).
+* Manual Control: Beside enabling or disabling this feature in your own custom scan profile using the parameter: EMBA_MAP_GENERATOR=1 (to enable) or 0 (to disable) it is also possible to tweak further options like the maximum runtime and the maximum files EMBA should process for the map.
+```
+# enable EMBA binary map dependency generator
+EMBA_MAP_GENERATOR=1
+MAX_MAP_FILES=1000
+SVG_BUILD_TIMEOUT="12h"
+```
 * Reporting: The resulting interactive map is found within the generated web report (usually at ../log_dir/html_report/index.html) after the scan completes.
 
 ![image](https://github.com/user-attachments/assets/73ec2914-361c-4fb3-a765-2d84f90fd2aa)
