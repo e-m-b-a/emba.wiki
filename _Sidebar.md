@@ -38,6 +38,7 @@
   - **[Classic](Installation#classic-installation)**
   - **[Developer](Installation#developer-installation)**
   - **[Ubuntu installation notes](Ubuntu-installation-notes)**
+  - **[EMBA on ARM64 based MacOS](EMBA-on-ARM64-based-MacOS)
   - **[Experimental WSL installation](Experimental-WSL-support)**
   - **[Dependencies](Installation#dependencies)**
   - **[System tools](Installation#system-tools)**
