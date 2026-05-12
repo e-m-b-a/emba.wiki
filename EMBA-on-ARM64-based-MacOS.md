@@ -6,7 +6,7 @@ The following description is from the original [post](https://github.com/e-m-b-a
 
 I'm using Ubuntu 24.04 ARM64 with Rosetta (default Parallels click and install). [Rosetta](https://support.apple.com/en-us/102527) is the translation layer of Apple to run amd64 on ARM64.
 
-The _EMBA _installer only failed because docker pull by default tries to pull the host architecture and there is no ARM64 image for EMBA, but with _docker pull embeddedanalyzer/emba:2.0.1a --platform linux/amd64_ before running the installer it works.
+The _EMBA _installer only failed because docker pull by default tries to pull the host architecture and there is no ARM64 image for EMBA, but with _docker pull embeddedanalyzer/emba:2.0.1a --platform linux/amd64_ before running the installer it works. Please insert the latest version of the docker base image from [here](https://github.com/e-m-b-a/emba/blob/6b612300c41377fe11c868e0cd86ff976ab29ba7/docker-compose.yml#L4).
 
 Anything outside the docker container that prevents usage of ARM64 for _EMBA_? So far (progress 57/74, 10 hours in) it looks like it runs just fine... So I think you can change the documentation:
 
