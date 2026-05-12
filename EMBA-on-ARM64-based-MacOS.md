@@ -1,4 +1,4 @@
-The first time someone from our community was interested in getting _EMBA_ fully up and running on ARM, dates back to the beginning of 2023 (see [here](https://github.com/e-m-b-a/emba/issues/472)). While it would be great to see EMBA running on ARM we never had the need to get it up and running on ARM. So, this issue was rated as _wontfix _and _unsupported_ and no further effort was spent on it.
+The first time someone from our community was interested in getting _EMBA_ fully up and running on ARM, dates back to the beginning of 2023 (see [here](https://github.com/e-m-b-a/emba/issues/472)). While it would be great to see _EMBA_ running on ARM we never had the need to get it up and running on ARM. So, this issue was rated as _wontfix _and _unsupported_ and no further effort was spent on it.
 
 A few days ago our well know _EMBA_ user, contributor and [open-source maintainer](https://github.com/floyd-fuh/crass) [@floyd-fuh](https://github.com/floyd-fuh) brought this topic back to the table. The great thing is that he found a quite simple way to run EMBA on a Mac.
 
