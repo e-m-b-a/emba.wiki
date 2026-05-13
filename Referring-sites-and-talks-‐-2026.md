@@ -1,3 +1,11 @@
+* A Multi-Interface Firmware Acquisition and Validation Methodology for Low-Cost Consumer Drones: A Case Study on Three Holy Stone Platforms - [Paper](https://arxiv.org/html/2605.11040v1)
+
+Intro  |  Static Analysis Validation
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/edf86f06-5204-4307-86a6-3090730575c9) | ![image](https://github.com/user-attachments/assets/17f23f09-be0d-49b5-8715-0c7f2a8919c6)
+
+***
+
 * Security risk assessment of android automotive OS software supply chain using firmware reverse engineering - [Paper](https://www.sciencedirect.com/science/article/pii/S0167404826000994#da1)
 
 Intro  |  EMBA reference
