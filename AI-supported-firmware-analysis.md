@@ -1,6 +1,6 @@
 # EMBA - The AI powered firmware security analyzer
 
-**_WARNING: The following information is outdated and the AI integration in EMBA is currently under heavy rework - see [here}(https://github.com/e-m-b-a/emba/pull/1988)_**
+**_WARNING: The following information is outdated and the AI integration in EMBA is currently under heavy rework - see [here](https://github.com/e-m-b-a/emba/pull/1988)_**
 
 _Why not use AI for firmware analysis?_ This is the idea we had since the public release of OpenAI's GPT-3 and GPT-4 earlier this year.
 
