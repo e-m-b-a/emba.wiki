@@ -24,7 +24,8 @@
   - **[User-mode emulator](User-mode-Emulator)**
   - **[System emulation](System-emulation)**
   - **[UEFI analysis](UEFI-analysis)**
-  - **[EMBA AI integration](AI-supported-firmware-analysis)**
+  - **[LocalAI supported firmware-analysis](LocalAI-supported-firmware-analysis)**
+    - **[EMBA AI integration - outdated](AI-supported-firmware-analysis)**
   - **[Firmware diffing](Firmware-diffing)**
   - **[Vulnerability detection](Vulnerability-detection)**
   - **[Linux Kernel vulnerability verification](Linux-Kernel-vulnerability-verification)**
