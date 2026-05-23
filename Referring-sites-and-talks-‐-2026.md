@@ -46,9 +46,11 @@ Intro  |  EMBA reference
 
 ***
 
-* The Silent Crisis of Advanced Metering Infrastructure: Architecting Resilience through Deep AI and Sovereign Intelligence - [Paper](https://veriprajna.com/technical-whitepapers/silent-crisis-advanced-metering-infrastructure-resilience-deep-ai)
+* The Silent Crisis of Advanced Metering Infrastructure: Architecting Resilience through Deep AI and Sovereign Intelligence - [Paper](https://veriprajna.com/technical-whitepapers/silent-crisis-advanced-metering-infrastructure-resilience-deep-ai) / [Medium article](https://medium.com/@ashutosh_veriprajna/73-000-smart-meters-went-dark-overnight-and-it-revealed-everything-wrong-with-how-we-build-694e155c5641)
 
-<img width="913" height="616" alt="image" src="https://github.com/user-attachments/assets/cda6bd29-dd52-4c61-8449-3998aff1a741" />
+Pipeline|  Overview
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/30e86ac6-fb8c-4d68-bcf0-b8fb4cc73672) | ![image](https://github.com/user-attachments/assets/cda6bd29-dd52-4c61-8449-3998aff1a741)
 
 ***
 
