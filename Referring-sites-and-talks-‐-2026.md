@@ -1,3 +1,13 @@
+
+* IoT Hacking: Analyzing Firmware Security with EMBA - [Article](https://hackers-arise.com/iot-hacking-analyzing-firmware-security-with-emba/)
+
+Intro  |  Summary
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/59e9e3ef-870f-49cf-a6ee-880f5dbac6e1) | ![image](https://github.com/user-attachments/assets/b1bce953-4a03-481c-b170-fcb881613cbc)
+
+
+***
+
 * A Multi-Interface Firmware Acquisition and Validation Methodology for Low-Cost Consumer Drones: A Case Study on Three Holy Stone Platforms - [Paper](https://arxiv.org/html/2605.11040v1)
 
 Intro  |  Static Analysis Validation
