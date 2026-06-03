@@ -92,7 +92,7 @@ sudo apt-get install -y \
       libnvidia-container1=${NVIDIA_CONTAINER_TOOLKIT_VERSION}
 ```
 
-With the above steps you should now be able to configure docker and get a first impression of your graphic card in your Linux (see https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/sample-workload.html#running-a-sample-workload-with-docker):
+With the above steps you should now be able to configure docker and get a first impression of your graphic card in your Linux - see [here](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/sample-workload.html#running-a-sample-workload-with-docker):
 
 ```
 m1k3@asdf:/mnt/c/Users/z0038ssy$ sudo nvidia-ctk runtime configure --runtime=docker
