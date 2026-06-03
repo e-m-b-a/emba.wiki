@@ -1,4 +1,4 @@
-EMBA is supporting AI services since 2023. Benedikt introduced the Q02 module in PR602 - [EMBA ChatGPT integration by BenediktMKuehne · Pull Request #602 · e-m-b-a/emba](https://github.com/e-m-b-a/emba/pull/602). While this was a big step in 2023 and we enabled AI enhanced firmware analysis quite early for everyone, we were not completely satisfied with the complete situation. Back in time there was some GPT rate-limitation in place, and the free account was not allowed to fully use the OpenAI API. While we had multiple countermeasures in place, the situation was getting worse as the free account was further stripped down and could not use the API in any useful way after a while. This resulted in a mostly unused and unmaintained EMBA module. Especially as we usually deal with systems in critical environments, we are not authorized to use cloud and online services for any kind of vulnerability analysis.
+EMBA is supporting AI services since 2023. [Benedikt](https://github.com/BenediktMKuehne) introduced the Q02 module in [PR602](https://github.com/e-m-b-a/emba/pull/602). While this was a big step in 2023 and we enabled AI enhanced firmware analysis quite early for everyone, we were not completely satisfied with the complete situation. Back in time there was some GPT rate-limitation in place, and the free account was not allowed to fully use the OpenAI API. While we had multiple countermeasures in place, the situation was getting worse as the free account was further stripped down and could not use the API in any useful way after a while. This resulted in a mostly unused and unmaintained EMBA module. Especially as we usually deal with systems in critical environments, we are not authorized to use cloud and online services for any kind of vulnerability analysis.
 
 ### Fast forward to PR1988 …
 
@@ -130,7 +130,7 @@ As the model needs too much memory for our system, we need to tweak it a bit. Th
 <img src="https://github.com/user-attachments/assets/c02a2d1d-59b9-4ae6-b42e-a90f9e465201" width="600" />
 
  
-####Adjust the yaml config the following way:
+#### Adjust the yaml config the following way:
 ```
 parameters:
     model: llama-cpp/models/Qwen2.5-Coder-7B-Instruct-GGUF/qwen2.5-coder-7b-instruct-q4_k_m-00001-of-00002.gguf
