@@ -41,7 +41,7 @@ Ubuntu-20.04                    Ubuntu 20.04 LTS
 <img src="https://github.com/user-attachments/assets/fe86087f-ab2f-4b6a-bc53-e4a45323c47c" width="600"/>
 
 
-The next step installs the Ubuntu Linux which will be used for the localAI environment:
+The next step installs the Ubuntu Linux which will be used for the LocalAI environment:
 ```
 PS C:\Users\asdf> wsl --install Ubuntu-24.04
 Downloading: Ubuntu 24.04 LTS
@@ -79,7 +79,9 @@ m1k3@asdf:/mnt/c/Users/asdf$ curl https://get.docker.com/ | sh
 m1k3@asdf:/mnt/c/Users/asdf$ sudo service docker status
 m1k3@asdf:/mnt/c/Users/asdf$ sudo service docker start
 ```
-Then, proceed to install all the Nvidia environment – the original documentation can be found [here](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html#with-apt-ubuntu-debian):
+
+Next, proceed to install all the Nvidia environment – the original documentation can be found [here](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html#with-apt-ubuntu-debian):
+
 ```
 sudo apt-get update && sudo apt-get install -y --no-install-recommends    ca-certificates curl gnupg2
 curl -fsSL https://nvidia.github.io/libnvidia-container/gpgkey | sudo gpg --dearmor -o /usr/share/keyrings/nvidia-container-toolkit-keyring.gpg   && curl -s -L https://nvidia.github.io/libnvidia-container/stable/deb/nvidia-container-toolkit.list |     sed 's#deb [https://#deb](https://github.com/e-m-b-a/emba/wiki/LocalAI-supported-firmware-analysis/_edit#deb) [signed-by=/usr/share/keyrings/nvidia-container-toolkit-keyring.gpg] [https://#g'](https://github.com/e-m-b-a/emba/wiki/LocalAI-supported-firmware-analysis/_edit#g') |     sudo tee /etc/apt/sources.list.d/nvidia-container-toolkit.list
@@ -92,7 +94,7 @@ sudo apt-get install -y \
       libnvidia-container1=${NVIDIA_CONTAINER_TOOLKIT_VERSION}
 ```
 
-With the above steps you should now be able to configure docker and get a first impression of your graphic card in your Linux - see [here](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/sample-workload.html#running-a-sample-workload-with-docker):
+With the above steps you should now be able to configure docker and get a first impression of your graphic card in your new Linux - see [here](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/sample-workload.html#running-a-sample-workload-with-docker):
 
 ```
 m1k3@asdf:/mnt/c/Users/z0038ssy$ sudo nvidia-ctk runtime configure --runtime=docker
