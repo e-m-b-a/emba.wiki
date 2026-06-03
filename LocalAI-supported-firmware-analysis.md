@@ -79,7 +79,7 @@ m1k3@asdf:/mnt/c/Users/asdf$ curl https://get.docker.com/ | sh
 m1k3@asdf:/mnt/c/Users/asdf$ sudo service docker status
 m1k3@asdf:/mnt/c/Users/asdf$ sudo service docker start
 ```
-Then, proceed to install all the Nvidia environment – the original documentation can be found here (https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html#with-apt-ubuntu-debian):
+Then, proceed to install all the Nvidia environment – the original documentation can be found [here](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html#with-apt-ubuntu-debian):
 ```
 sudo apt-get update && sudo apt-get install -y --no-install-recommends    ca-certificates curl gnupg2
 curl -fsSL https://nvidia.github.io/libnvidia-container/gpgkey | sudo gpg --dearmor -o /usr/share/keyrings/nvidia-container-toolkit-keyring.gpg   && curl -s -L https://nvidia.github.io/libnvidia-container/stable/deb/nvidia-container-toolkit.list |     sed 's#deb [https://#deb](https://github.com/e-m-b-a/emba/wiki/LocalAI-supported-firmware-analysis/_edit#deb) [signed-by=/usr/share/keyrings/nvidia-container-toolkit-keyring.gpg] [https://#g'](https://github.com/e-m-b-a/emba/wiki/LocalAI-supported-firmware-analysis/_edit#g') |     sudo tee /etc/apt/sources.list.d/nvidia-container-toolkit.list
@@ -216,9 +216,9 @@ AI_MIN_RUNTIME="12h"
 AI_MAX_CHARS_TO_ANALYSE=5000
 ```
 
-For a first run the LOCAL_AI_IP needs to be adjusted. Additionally, EMBA needs to know which model to use via the LOCAL_AI_MODEL parameter. Finally, we have the AI_MIN_RUNTIME variable which ensures that the testing is running for at least 12h and we collect as much data from the AI as possible in this timeframe. This means that if the EMBA run will be finished earlier we request further details of the firmware from the LocalAI which results in more than 12h scanning runtime. This is a quite nice feature for tests that are running over the weekend or overnight. Just adjust this parameter to the needed runtime. If you do not need that many AI responses, you can also adjust this parameter to 30m or 1h or something like this.
-Adjust the parameters and copy the template to config/ai_config.env.
-Afterwards, it is possible to enable the enhanced AI scanning mechanism in your scanning profile with the parameter export AI_OPTION=3. In the following AI ready profiles this is already enabled by default:
+For a first run the _LOCAL_AI_IP_ needs to be adjusted. Additionally, EMBA needs to know which model to use via the _LOCAL_AI_MODEL_ parameter. Finally, we have the _AI_MIN_RUNTIME_ variable which ensures that the testing is running for at least _12h_ and we collect as much data from the AI as possible in this timeframe. This means that if the EMBA run will be finished earlier we request further details of the firmware from the LocalAI which results in more than 12h scanning runtime. This is a quite nice feature for tests that are running over the weekend or overnight. Just adjust this parameter to the needed runtime. If you do not need that many AI responses, you can also adjust this parameter to 30m or 1h or something like this.
+Adjust the parameters and copy the template to _config/ai_config.env_.
+Afterwards, it is possible to enable the enhanced AI scanning mechanism in your scanning profile with the parameter _export AI_OPTION=3_. In the following AI ready profiles this is already enabled by default:
 ```
 scan-profiles/default-scan-AI.emba
 scan-profiles/quick-scan-AI.emba
