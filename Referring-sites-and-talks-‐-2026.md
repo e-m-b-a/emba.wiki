@@ -1,10 +1,16 @@
+* Anchors that Don’t Lift: Understanding Supply Chain Driven Kernel Lock-In and Governance-Mediated Mitigation Strategies in SOHO Devices - [Paper](https://arxiv.org/html/2606.11175v1)
+
+Intro  |  Appendix
+:-------------------------:|:-------------------------:
+![image](https://github.com/user-attachments/assets/5baf7404-27cf-4837-bc50-1a4b515c78b4) | ![image](https://github.com/user-attachments/assets/02200d20-cf3e-42f8-abd1-9f237e5b5333)
+
+***
 
 * IoT Hacking: Analyzing Firmware Security with EMBA - [Article](https://hackers-arise.com/iot-hacking-analyzing-firmware-security-with-emba/)
 
 Intro  |  Summary
 :-------------------------:|:-------------------------:
 ![image](https://github.com/user-attachments/assets/59e9e3ef-870f-49cf-a6ee-880f5dbac6e1) | ![image](https://github.com/user-attachments/assets/b1bce953-4a03-481c-b170-fcb881613cbc)
-
 
 ***
 
