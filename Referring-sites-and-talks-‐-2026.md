@@ -1,3 +1,11 @@
+
+* Our Journey, from SBOM to ASSBOMB - [Troopers Security conference 2026 slides](https://www.linkedin.com/posts/priordice_our-journey-from-sbom-to-assbomb-ugcPost-7477727478241923074-v1O0/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAg0a3IB7b6KP4T_EZSJAOQHvnO2t2JhvKg)
+
+![image](https://github.com/user-attachments/assets/0d20a4f5-645b-4623-a7ea-d796ff574a65)
+
+
+***
+
 * Anchors that Don’t Lift: Understanding Supply Chain Driven Kernel Lock-In and Governance-Mediated Mitigation Strategies in SOHO Devices - [Paper](https://arxiv.org/html/2606.11175v1)
 
 Intro  |  Appendix
