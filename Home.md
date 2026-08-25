@@ -39,13 +39,18 @@ There is a wide range of software that can analyze firmware, with a focus on Lin
 - EMBArk - AMOS project presentation (July 2021) - [Youtube](https://youtu.be/8FeSpuRXvYA) _[EN]_
 - EMBA - An analyzer for embedded Linux firmware (March 2021) - [Article on medium.com](https://p4cx.medium.com/emba-b370ce503602) _[EN]_
 
-### Black Hat sessions
+### Conference Badges
 ![Black Hat Arsenal](https://img.shields.io/badge/BlackHat_Asia_2022-Arsenal-blue)
 ![Black Hat Arsenal](https://img.shields.io/badge/BlackHat_US_2022-Arsenal-blue)
+![TROOPERS 2022](https://img.shields.io/badge/TROOPERS_2022-Talk-yellow)
+![DEF CON 30 Demo Labs](https://img.shields.io/badge/DEF_CON_30-Demo_Labs-black)
 ![Black Hat Arsenal](https://img.shields.io/badge/BlackHat_Europe_2022-Arsenal-blue)
 ![Black Hat Arsenal](https://img.shields.io/badge/BlackHat_US_2023-Arsenal-blue)
+![DEF CON 30 ICS Village](https://img.shields.io/badge/DEF_CON_31-ICS_Village-black)
+![BSides Las Vegas 2023](https://img.shields.io/badge/BSides_Las_Vegas_2023-Talk-orange)
 ![Black Hat Arsenal](https://img.shields.io/badge/BlackHat_Asia_2024-Arsenal-blue)
 ![Black Hat Arsenal](https://img.shields.io/badge/BlackHat_MEA_2024-Arsenal-red.svg)
+![TROOPERS 2025](https://img.shields.io/badge/TROOPERS_2025-Talk-yellow)
 ![Black Hat Arsenal](https://img.shields.io/badge/BlackHat_US_2026-Arsenal-blue)
 
 ##### _[Languages: DE = German / EN = English]_
