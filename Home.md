@@ -46,7 +46,7 @@ There is a wide range of software that can analyze firmware, with a focus on Lin
 ![Black Hat Arsenal](https://img.shields.io/badge/BlackHat_US_2023-Arsenal-blue)
 ![Black Hat Arsenal](https://img.shields.io/badge/BlackHat_Asia_2024-Arsenal-blue)
 ![Black Hat Arsenal](https://img.shields.io/badge/BlackHat_MEA_2024-Arsenal-red.svg)
-
+![Black Hat Arsenal](https://img.shields.io/badge/BlackHat_US_2026-Arsenal-blue)
 
 ##### _[Languages: DE = German / EN = English]_
 
