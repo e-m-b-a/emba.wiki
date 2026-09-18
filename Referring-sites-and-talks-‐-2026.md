@@ -1,3 +1,15 @@
+* IoT Hacking & Security Testing Using FAT & Emba by Fresh Forensics (Douglas Habian) - [YouTube](https://www.youtube.com/live/BhLbfRjyPqE?si=_uVPiEWZgeArAvLs)
+
+<img width="427" height="323" alt="image" src="https://github.com/user-attachments/assets/be612155-cbb6-476d-98de-d0dab6ffdc77" />
+
+***
+
+* IoT Hacking & Security Testing Using Bit Pirate & Docker by Fresh Forensics (Douglas Habian) - [YouTube](https://www.youtube.com/live/OZRUcY7Okwg?si=hL14BK8gwMyeiX-W)
+
+<img width="431" height="325" alt="image" src="https://github.com/user-attachments/assets/5b619cec-9654-44a5-bf4f-44f6c29f2772" />
+
+
+***
 
 * Our Journey, from SBOM to ASSBOMB - [Troopers Security conference 2026 slides](https://www.linkedin.com/posts/priordice_our-journey-from-sbom-to-assbomb-ugcPost-7477727478241923074-v1O0/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAg0a3IB7b6KP4T_EZSJAOQHvnO2t2JhvKg)
 
