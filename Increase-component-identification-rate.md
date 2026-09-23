@@ -1,6 +1,6 @@
 ## Building the most complete firmware SBOM — and how you can help
 
-*EMBA* is designed as a complete firmware and binary analysis environment. This also means one of the goals is to answer one simple question: **"Which software components are running on this embedded device, and are they vulnerable?"** To answer this question we need to generate a SBOM which stands for software bill of materials. Building such a SBOM for firmware could get tricky. There are no `apt` meta-files on a router, no `yarn.lock` in a doorbell, and often no package manager at all. Everything has to be pieced together from fragments: package archives, lock files, in-band version strings, and the behavior of the binaries themselves.
+*EMBA* is designed as a complete firmware and binary analysis environment. This also means one of the goals is to answer one simple question: **"Which software components are running on this embedded device, and are they vulnerable?"** To answer this question we need to generate something that is called SBOM which stands for software bill of materials. Building such a SBOM for firmware could get tricky. There are no `apt` meta-files on a router, no `yarn.lock` in a doorbell, and often no package managers at all. Everything has to be pieced together from fragments: package archives, lock files, in-band version strings, and the behavior of the binaries themselves.
 
 This article explains the multi-layered detection strategy *EMBA* uses to assemble an as-complete-as-possible software inventory. It shows where the current detection gaps are, and how you can extend the detection arsenal with hand-crafted version identifiers and help keep *EMBA* competitive.
 
@@ -10,7 +10,7 @@ This article explains the multi-layered detection strategy *EMBA* uses to assemb
 
 #### 1. Package managers and their metadata
 
-When a device *does* ship a package manager, it is the most reliable source available. *EMBA* ships dedicated submodules for the formats it encounters in the field, all orchestrated by `S08_main_package_sbom.sh`:
+When a device *does* ship a package manager, it is the most reliable source available. *EMBA* ships dedicated submodules for the formats it encounters in the field, all orchestrated by the module `S08_main_package_sbom.sh`:
 
 - **Debian/Ubuntu** – `dpkg` status databases and packaged `.deb` archives
 - **OpenWRT** – `opkg` metadata and packaged `.ipk` archives
@@ -25,7 +25,7 @@ When a device *does* ship a package manager, it is the most reliable source avai
 - **C/C++** – `conanfile.txt`
 - **BSD** packages, **Windows** executable metadata, and vendor-specific XML (e.g. SINAMICS)
 
-These submodules run in parallel and write their results into a shared SBOM component store, so every entry is deduplicated across detection methods.
+These submodules run in parallel and write their results into a shared SBOM component store, so every entry is deduplicated across different detection methods.
 
 #### 2. Package archives found in the firmware
 
@@ -35,7 +35,7 @@ Even without a running package manager, firmware images frequently contain the p
 
 For everything that lacks package metadata, *EMBA* falls back to a **hand-crafted arsenal of more than 500 (currently around 530) version identifiers**. This is the heart of the detection capability for typical firmware.
 
-Every identifier lives in a dedicated JSON configuration under `config/bin_version_identifiers/` — one file per component. A typical entry (`bash.json`) looks like this:
+Every component has a dedicated JSON configuration under `config/bin_version_identifiers/` with one or multiple detection rules. A typical entry (`bash.json`) looks like this:
 
 ```json
 {
@@ -74,7 +74,8 @@ Each config carries:
 - **`licenses`** – SPDX license identifiers for SBOM / license-compliance tooling
 - **`parsing_mode`** – `normal`, but also `strict`, `zgrep`, `multi_grep` and `no_static` for special cases (let’s focus on the `normal` mode for now)
 
-During the module run of `S09_firmware_base_version_check.sh`, *EMBA* creates an archive of all printable strings from every binary. The archive is stored in the form `strings_<MD5>_<name>.txt` in the EMBA log sub-directory `s09_firmware_base_version_check/strings_bins/`. Afterwards she tests each identifier regex against the resulting string files with `grep -a -E`. Identified components are stored in CSV and json log that further supports the SBOM generation.
+During the module run of `S09_firmware_base_version_check.sh`, *EMBA* creates an archive of all printable strings from every binary. The archive is stored in the form `strings_<MD5>_<name>.txt` in the log sub-directory `s09_firmware_base_version_check/strings_bins/`. Afterwards, she tests each identifier regex against the resulting string files with `grep -a -E`. Identified components are stored in CSV and json log that further supports the SBOM generation.
+It is also possible to combine multiple grep commands like `<IDENTIFIER1>AND<IDENTIFIER2>AND<IDENTIFIER3>`. This mechanism allows to detect very weak identifiers like a version `1.2.3` in a binary that also includes some further identifiers. Very handy mechanism.
 
 #### 4. Dynamic analysis and full system emulation
 
@@ -83,7 +84,9 @@ Static strings only tell half the story. *EMBA* therefore verifies and extends i
 - **User-mode emulation** – selected binaries are executed in a QEMU user-mode environment, and version identifiers can be tested against the *live* output of the running binary.
 - **Full system emulation** boots the entire firmware, letting *EMBA* observe live services, their banners, and package behavior that no static pass can see.
 
-#### 5. What comes out the other side
+We will extend this section later on :)
+
+#### 5. The other side
 
 All sources are merged into one consolidated software inventory and emitted as a standard **CycloneDX** SBOM via the `F15_cyclonedx_sbom.sh` module. This final SBOM is covering component names, versions, vendor/maintainer, licenses, CPE identifiers, PURL identifiers and file hashes. This SBOM can be further analysed and maintained with other 3rd party tools like Dependency-Track. With the module `Q20_dependency_track_connector.sh` EMBA is able to automatically upload the final SBOM directly to dependency-track. Additionally, *EMBA*'s CVE matching and the internal vulnerability aggregation allow further vulnerability handling mechanisms to trigger. So, the *quality of the SBOM directly determines the quality of every vulnerability report that follows.*
 
@@ -107,10 +110,10 @@ The integration workflow is deliberately lightweight. [Pull request #2131](https
    ```bash
    grep -a -E "YOUR IDENTIFIER" emba_logs/s09_firmware_base_version_check/strings_bins/*
    ```
-4. **Tune it into a stable identifier** — avoid overly broad patterns; prefer the most specific string that reliably appears across versions. Hint: use the start pattern ^and end pattern $
-5. **Write the `sed` command** that transforms a match into `:vendor:product:version`. You will find plenty of examples in the existing configs in `config/bin_version_identifiers/`. (Yes, grep pattern plus `sed` extraction is a bit of double work — but for now we have to deal with it.)
-6. **Add the identifier to an existing config** (if the component is already covered) **or create a new JSON config.** I recommend to just copy one of the existing configs as a template.
-7. **Re-run your *EMBA* scan** and enjoy the new results. If something goes wrong, re-check the strings, the Docker output, and re-test it manually. *EMBA* also logs which rules a component was *already* covered by (e.g. via Debian or OpenWRT package manager) so you do not duplicate rules unnecessarily.
+4. **Tune it into a stable identifier** — avoid overly broad patterns; prefer the most specific string that reliably appears across versions. Hint: use the start pattern `^` and end pattern `$`
+5. **Write the `sed` command** that transforms a match into `:vendor:product:version`. You will find plenty of examples in the existing configs in `config/bin_version_identifiers/`. (Yes, grep pattern plus `sed` extraction is a bit of double work — but for now we have to deal with it. It is already on our Todo list)
+6. **If the component is already covered but it is not detected** you can just add the identifier to an existing config or create a new JSON config. I recommend to just copy one of the existing configs as a template.
+7. **Re-run your *EMBA* scan** and enjoy the new results. If something goes wrong, re-check the strings and a manual detection run, check the Docker output, and re-test it manually.
 
 ### Build testing data for your PR
 
