@@ -123,4 +123,4 @@ As an alternative you can also share the complete binary/firmware with us.
 
 > **IMPORTANT:** Submit your PR with the created testing data (or your binaries) attached for reproducibility — just add it to the PR as a zip file, or contact the maintainers directly.
 
-With that, you have improved the detection rate of *EMBA*. This allows *EMBA* to get better, together.
+**With that, you are now part of *EMBA* as you have improved the detection rate of *EMBA*. This allows *EMBA* to get better, together.**
