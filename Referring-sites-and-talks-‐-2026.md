@@ -1,3 +1,9 @@
+* The Best Reverse Engineering Tools in 2026 - [Article](https://www.itechguides.com/best/reverse-engineering-tools/)
+
+<img width="433" height="476" alt="image" src="https://github.com/user-attachments/assets/e471f090-cf69-4251-b31a-a800a2dc196b" />
+
+***
+
 * IoT Hacking & Security Testing Using FAT & Emba by Fresh Forensics (Douglas Habian) - [YouTube](https://www.youtube.com/live/BhLbfRjyPqE?si=_uVPiEWZgeArAvLs)
 
 <img width="427" height="323" alt="image" src="https://github.com/user-attachments/assets/be612155-cbb6-476d-98de-d0dab6ffdc77" />
