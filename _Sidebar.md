@@ -56,6 +56,7 @@
   - **[Structure](Development#structure-of-emba)**
   - **[Modules](Development#development-of-modules)**
   - **[Code quality](Development#code-quality)**
+  - **[Increase component detection rate](Increase-component-identification-rate)**
   - **[Rebuilding system-emulator environment](Rebuilding-system-emulator-environment)**
 - **[Sponsoring EMBA](https://github.com/sponsors/e-m-b-a)**
 - **[EMBA Merchandise](https://emba-firmware-analyzer.myspreadshop.de/)**
