@@ -117,10 +117,16 @@ The integration workflow is deliberately lightweight. [Pull request #2131](https
 
 ### Build testing data for your PR
 
-A rule is only as good as its test evidence. To keep the project reproducible and reviewable, please collect the matching context from your binary:
+A rule is only as good as its test evidence. To keep the project reproducible and reviewable, please collect the matching context from your binary.
+For doing this your already generated rule needs the following adoptions to work manually on your command line interface:
+* remove line start markers `^`
+* remvoe line end markers `$`
+* remove double quoting from the json grep command `\\` -> `\`
+
+Afterwards check you modified IDENTIFIER against the binary:
 
 ```bash
-grep -a -o -E ".{0,300}IDENTIFIER.{0,300}" <your-binary>
+grep -A10 -B10 -a -o -E ".{0,300}IDENTIFIER.{0,300}" <your-binary>
 ```
 As an alternative you can also share the complete binary/firmware with us.
 
