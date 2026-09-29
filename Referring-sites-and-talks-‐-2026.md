@@ -1,3 +1,9 @@
+* 7 Best Firmware Security Tools for 2026 - [Binarly article](https://www.binarly.io/articles/best-firmware-security-tools)
+
+<img width="939" height="897" alt="image" src="https://github.com/user-attachments/assets/e88dcb0e-8331-4cbc-ae23-d038f7657aff" />
+
+***
+
 * The Best Reverse Engineering Tools in 2026 - [Article](https://www.itechguides.com/best/reverse-engineering-tools/)
 
 <img width="433" height="476" alt="image" src="https://github.com/user-attachments/assets/e471f090-cf69-4251-b31a-a800a2dc196b" />
