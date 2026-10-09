@@ -34,6 +34,7 @@
   - **[Dependency Track integration](Dependency-Track-integration)**
   - **[Aggregator](Aggregator)**
   - **[Web report](Web-report)**
+    **[Interactive example report]](https://www.securefirmware.de/emba/index.html)**
 - **[Installation](Installation)**
   - **[Prerequisites](Installation#prerequisites)**
   - **[Classic](Installation#classic-installation)**
