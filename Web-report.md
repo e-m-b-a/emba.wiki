@@ -3,4 +3,6 @@ To get the HTML-based web report at the end of a testing process with *EMBA*, th
 ### Usage:
 [[images/report_usage.jpg]]
 
-You can use the web report without JavaScript enabled, but then you will not be able to resize the menu, use the buttons to scroll all the way up / down and use your arrow keys to move between pages. 
+You can use the web report without JavaScript enabled, but then you will not be able to resize the menu, use the buttons to scroll all the way up / down and use your arrow keys to move between pages.
+
+Check an interactive example report [here](https://www.securefirmware.de/emba/index.html)
