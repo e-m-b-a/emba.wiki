@@ -62,6 +62,7 @@ A: Yes.
 ### Q: *EMBA* does not detect a lot of versions, CVEs or exploits. What can I do?
 
 A: You can include missing version identifiers in the config (`config/bin_version_strings.cfg`).
+The long version with all the details is located [here](Increase-component-identification-rate)
 
 ***
 
