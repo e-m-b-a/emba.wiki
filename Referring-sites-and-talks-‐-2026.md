@@ -1,3 +1,10 @@
+* We are again the benchmark tool of choice! That's great but again they are using EMBA and do not give feedback. Make it better and give us feedback!
+
+<img width="509" height="308" alt="image" src="https://github.com/user-attachments/assets/bc61658b-8347-48b3-87a5-5660f3fcfd68" />
+
+
+***
+
 * 7 Best Firmware Security Tools for 2026 - [Binarly article](https://www.binarly.io/articles/best-firmware-security-tools)
 
 <img width="939" height="897" alt="image" src="https://github.com/user-attachments/assets/e88dcb0e-8331-4cbc-ae23-d038f7657aff" />
