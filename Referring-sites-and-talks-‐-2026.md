@@ -1,7 +1,12 @@
+* Short LinkedIn article from Marcel Rick-Cen and FOXGRID Industrial on [LinkedIn](https://lnkd.in/p/e2wiWsu7)
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/5632d898-6fb2-4537-9237-43c7af6eeb2d" />
+
+***
+
 * We are again the benchmark tool of choice! That's great but again they are using EMBA and do not give feedback. Make it better and give us feedback!
 
 <img width="509" height="308" alt="image" src="https://github.com/user-attachments/assets/bc61658b-8347-48b3-87a5-5660f3fcfd68" />
-
 
 ***
 
