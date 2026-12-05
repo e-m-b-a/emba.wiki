@@ -1,3 +1,9 @@
+* RelicBOM: Recovering SBOM Components from ELF Binaries Under Incomplete Reference Coverage - [Paper](https://arxiv.org/pdf/2611.41599)
+
+<img width="963" height="868" alt="image" src="https://github.com/user-attachments/assets/2f4ac3f0-3734-4e4b-a1ed-10873da39315" />
+
+***
+
 * Short LinkedIn article from Marcel Rick-Cen and FOXGRID Industrial on [LinkedIn](https://lnkd.in/p/e2wiWsu7)
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/5632d898-6fb2-4537-9237-43c7af6eeb2d" />
